@@ -1,0 +1,525 @@
+{
+ "slides": {
+  "s01": {
+   "file": "ppt/slides/slide1.xml",
+   "shapes": 45,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s02": {
+   "file": "ppt/slides/slide2.xml",
+   "shapes": 70,
+   "clicks": 3,
+   "effects": 46,
+   "transition": "morph",
+   "transition_ms": "900",
+   "links": [],
+   "morph": {
+    "matched": 33,
+    "only_previous": 1,
+    "only_this": 0
+   }
+  },
+  "s03": {
+   "file": "ppt/slides/slide3.xml",
+   "shapes": 47,
+   "clicks": 1,
+   "effects": 32,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s04": {
+   "file": "ppt/slides/slide4.xml",
+   "shapes": 37,
+   "clicks": 2,
+   "effects": 40,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s05": {
+   "file": "ppt/slides/slide5.xml",
+   "shapes": 65,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1"
+   ],
+   "morph": null
+  },
+  "s06": {
+   "file": "ppt/slides/slide6.xml",
+   "shapes": 90,
+   "clicks": 2,
+   "effects": 146,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s07": {
+   "file": "ppt/slides/slide7.xml",
+   "shapes": 46,
+   "clicks": 1,
+   "effects": 2,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1"
+   ],
+   "morph": null
+  },
+  "s08": {
+   "file": "ppt/slides/slide8.xml",
+   "shapes": 25,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A5"
+   ],
+   "morph": null
+  },
+  "s09": {
+   "file": "ppt/slides/slide9.xml",
+   "shapes": 45,
+   "clicks": 1,
+   "effects": 10,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A3"
+   ],
+   "morph": null
+  },
+  "s10": {
+   "file": "ppt/slides/slide10.xml",
+   "shapes": 153,
+   "clicks": 2,
+   "effects": 138,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s11": {
+   "file": "ppt/slides/slide11.xml",
+   "shapes": 158,
+   "clicks": 1,
+   "effects": 74,
+   "transition": "morph",
+   "transition_ms": "700",
+   "links": [
+    "A2"
+   ],
+   "morph": {
+    "matched": 68,
+    "only_previous": 0,
+    "only_this": 36
+   }
+  },
+  "s12": {
+   "file": "ppt/slides/slide12.xml",
+   "shapes": 54,
+   "clicks": 2,
+   "effects": 10,
+   "transition": "morph",
+   "transition_ms": "1000",
+   "links": [
+    "A2"
+   ],
+   "morph": {
+    "matched": 26,
+    "only_previous": 78,
+    "only_this": 0
+   }
+  },
+  "s13": {
+   "file": "ppt/slides/slide13.xml",
+   "shapes": 83,
+   "clicks": 2,
+   "effects": 15,
+   "transition": "morph",
+   "transition_ms": "1000",
+   "links": [],
+   "morph": {
+    "matched": 12,
+    "only_previous": 14,
+    "only_this": 39
+   }
+  },
+  "s14": {
+   "file": "ppt/slides/slide14.xml",
+   "shapes": 41,
+   "clicks": 3,
+   "effects": 36,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s15": {
+   "file": "ppt/slides/slide15.xml",
+   "shapes": 36,
+   "clicks": 3,
+   "effects": 24,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A3"
+   ],
+   "morph": null
+  },
+  "s16": {
+   "file": "ppt/slides/slide16.xml",
+   "shapes": 33,
+   "clicks": 1,
+   "effects": 22,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s17": {
+   "file": "ppt/slides/slide17.xml",
+   "shapes": 48,
+   "clicks": 2,
+   "effects": 68,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A2"
+   ],
+   "morph": null
+  },
+  "s18": {
+   "file": "ppt/slides/slide18.xml",
+   "shapes": 34,
+   "clicks": 3,
+   "effects": 18,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A3"
+   ],
+   "morph": null
+  },
+  "s19": {
+   "file": "ppt/slides/slide19.xml",
+   "shapes": 77,
+   "clicks": 1,
+   "effects": 21,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s20": {
+   "file": "ppt/slides/slide20.xml",
+   "shapes": 29,
+   "clicks": 2,
+   "effects": 14,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [],
+   "morph": null
+  },
+  "s21": {
+   "file": "ppt/slides/slide21.xml",
+   "shapes": 35,
+   "clicks": 1,
+   "effects": 14,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A4"
+   ],
+   "morph": null
+  },
+  "s22": {
+   "file": "ppt/slides/slide22.xml",
+   "shapes": 33,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A6"
+   ],
+   "morph": null
+  },
+  "s23": {
+   "file": "ppt/slides/slide23.xml",
+   "shapes": 35,
+   "clicks": 1,
+   "effects": 8,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A6"
+   ],
+   "morph": null
+  },
+  "s24": {
+   "file": "ppt/slides/slide24.xml",
+   "shapes": 59,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "morph": null
+  },
+  "A1": {
+   "file": "ppt/slides/slide25.xml",
+   "shapes": 30,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "s07"
+   ],
+   "morph": null
+  },
+  "A2": {
+   "file": "ppt/slides/slide26.xml",
+   "shapes": 116,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "s12"
+   ],
+   "morph": null
+  },
+  "A3": {
+   "file": "ppt/slides/slide27.xml",
+   "shapes": 21,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1",
+    "A2",
+    "A4",
+    "A5",
+    "A6",
+    "s18"
+   ],
+   "morph": null
+  },
+  "A4": {
+   "file": "ppt/slides/slide28.xml",
+   "shapes": 14,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A5",
+    "A6",
+    "s21"
+   ],
+   "morph": null
+  },
+  "A5": {
+   "file": "ppt/slides/slide29.xml",
+   "shapes": 22,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A6",
+    "s08"
+   ],
+   "morph": null
+  },
+  "A6": {
+   "file": "ppt/slides/slide30.xml",
+   "shapes": 17,
+   "clicks": 0,
+   "effects": 0,
+   "transition": "fade",
+   "transition_ms": "400",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "s23"
+   ],
+   "morph": null
+  }
+ },
+ "main_talk_clicks": 34,
+ "custom_shows": {
+  "Full talk 11:00": [
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18",
+   "s19",
+   "s20",
+   "s21",
+   "s22",
+   "s23",
+   "s24"
+  ],
+  "Short route 7:30": [
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s06",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s14",
+   "s15",
+   "s18",
+   "s20",
+   "s23",
+   "s24"
+  ]
+ },
+ "sections": {
+  "Question": [
+   "s01",
+   "s02",
+   "s03",
+   "s04"
+  ],
+  "Benchmark": [
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09"
+  ],
+  "Regimes": [
+   "s10",
+   "s11",
+   "s12"
+  ],
+  "Decision value": [
+   "s13",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18"
+  ],
+  "Transfer": [
+   "s19",
+   "s20",
+   "s21"
+  ],
+  "Conclusion": [
+   "s22",
+   "s23",
+   "s24"
+  ],
+  "Questions (A1\u2013A6)": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6"
+  ]
+ },
+ "backup_inbound": {
+  "A1": [
+   "s05",
+   "s07",
+   "s24"
+  ],
+  "A2": [
+   "s11",
+   "s12",
+   "s17",
+   "s24"
+  ],
+  "A3": [
+   "s09",
+   "s15",
+   "s18",
+   "s24"
+  ],
+  "A4": [
+   "s21",
+   "s24"
+  ],
+  "A5": [
+   "s08",
+   "s24"
+  ],
+  "A6": [
+   "s22",
+   "s23",
+   "s24"
+  ]
+ },
+ "libreoffice_roundtrip": {
+  "on_click_groups": 34,
+  "entrance_effects": 358,
+  "motion_paths": 22,
+  "transitions": 390,
+  "pages": 30
+ },
+ "problems": []
+}

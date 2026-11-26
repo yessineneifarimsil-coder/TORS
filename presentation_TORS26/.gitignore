@@ -1,0 +1,8 @@
+__pycache__/
+work/src_unz/
+work/src_render/
+source/build/render/
+source/build/states/*.pptx
+source/build/prototypes/*.png
+source/build/prototypes/*.pdf
+source/build/qa/*.odp
