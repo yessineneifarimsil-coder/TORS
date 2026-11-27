@@ -1,0 +1,513 @@
+{
+ "slides": {
+  "s01": {
+   "physical": 1,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [],
+   "number": "01 / 24"
+  },
+  "s02": {
+   "physical": 2,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "morph",
+   "links": [],
+   "number": "02 / 24"
+  },
+  "s03": {
+   "physical": 3,
+   "hidden": false,
+   "clicks": 3,
+   "transition": "morph",
+   "links": [],
+   "number": "03 / 24"
+  },
+  "s04": {
+   "physical": 4,
+   "hidden": false,
+   "clicks": 1,
+   "transition": "fade",
+   "links": [],
+   "number": "04 / 24"
+  },
+  "s05": {
+   "physical": 5,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1"
+   ],
+   "number": "05 / 24"
+  },
+  "s06": {
+   "physical": 6,
+   "hidden": false,
+   "clicks": 2,
+   "transition": "fade",
+   "links": [],
+   "number": "06 / 24"
+  },
+  "s07": {
+   "physical": 7,
+   "hidden": false,
+   "clicks": 2,
+   "transition": "fade",
+   "links": [
+    "A1"
+   ],
+   "number": "07 / 24"
+  },
+  "s08": {
+   "physical": 8,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1"
+   ],
+   "number": "08 / 24"
+  },
+  "s09": {
+   "physical": 9,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A5"
+   ],
+   "number": "09 / 24"
+  },
+  "s10": {
+   "physical": 10,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A3"
+   ],
+   "number": "10 / 24"
+  },
+  "s11": {
+   "physical": 11,
+   "hidden": false,
+   "clicks": 3,
+   "transition": "fade",
+   "links": [
+    "A2"
+   ],
+   "number": "11 / 24"
+  },
+  "s12": {
+   "physical": 12,
+   "hidden": false,
+   "clicks": 2,
+   "transition": "morph",
+   "links": [
+    "A2"
+   ],
+   "number": "12 / 24"
+  },
+  "s13": {
+   "physical": 13,
+   "hidden": false,
+   "clicks": 1,
+   "transition": "fade",
+   "links": [
+    "A3"
+   ],
+   "number": "13 / 24"
+  },
+  "s14": {
+   "physical": 14,
+   "hidden": false,
+   "clicks": 1,
+   "transition": "fade",
+   "links": [],
+   "number": "14 / 24"
+  },
+  "s15": {
+   "physical": 15,
+   "hidden": false,
+   "clicks": 3,
+   "transition": "fade",
+   "links": [],
+   "number": "15 / 24"
+  },
+  "s16": {
+   "physical": 16,
+   "hidden": false,
+   "clicks": 2,
+   "transition": "fade",
+   "links": [
+    "A3"
+   ],
+   "number": "16 / 24"
+  },
+  "s17": {
+   "physical": 17,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1"
+   ],
+   "number": "17 / 24"
+  },
+  "s18": {
+   "physical": 18,
+   "hidden": false,
+   "clicks": 2,
+   "transition": "fade",
+   "links": [
+    "A3"
+   ],
+   "number": "18 / 24"
+  },
+  "s19": {
+   "physical": 19,
+   "hidden": false,
+   "clicks": 1,
+   "transition": "fade",
+   "links": [],
+   "number": "19 / 24"
+  },
+  "s20": {
+   "physical": 20,
+   "hidden": false,
+   "clicks": 2,
+   "transition": "fade",
+   "links": [
+    "A4"
+   ],
+   "number": "20 / 24"
+  },
+  "s21": {
+   "physical": 21,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A4"
+   ],
+   "number": "21 / 24"
+  },
+  "s22": {
+   "physical": 22,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A6"
+   ],
+   "number": "22 / 24"
+  },
+  "s23": {
+   "physical": 23,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [],
+   "number": "23 / 24"
+  },
+  "A1": {
+   "physical": 24,
+   "hidden": true,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "LAST",
+    "s24"
+   ],
+   "number": "A1"
+  },
+  "A2": {
+   "physical": 25,
+   "hidden": true,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "LAST",
+    "s24"
+   ],
+   "number": "A2"
+  },
+  "A3": {
+   "physical": 26,
+   "hidden": true,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1",
+    "A2",
+    "A4",
+    "A5",
+    "A6",
+    "LAST",
+    "s24"
+   ],
+   "number": "A3"
+  },
+  "A4": {
+   "physical": 27,
+   "hidden": true,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A5",
+    "A6",
+    "LAST",
+    "s24"
+   ],
+   "number": "A4"
+  },
+  "A5": {
+   "physical": 28,
+   "hidden": true,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A6",
+    "LAST",
+    "s24"
+   ],
+   "number": "A5"
+  },
+  "A6": {
+   "physical": 29,
+   "hidden": true,
+   "clicks": 0,
+   "transition": "fade",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "LAST",
+    "s24"
+   ],
+   "number": "A6"
+  },
+  "s24": {
+   "physical": 30,
+   "hidden": false,
+   "clicks": 0,
+   "transition": "morph",
+   "links": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "number": "24 / 24"
+  }
+ },
+ "cover": {
+  "logos": 4,
+  "logo_bottom_in": 1.24,
+  "title_top_in": 2.22
+ },
+ "main_talk_clicks": 25,
+ "custom_shows": {
+  "Full talk 11:00": [
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18",
+   "s19",
+   "s20",
+   "s21",
+   "s22",
+   "s23",
+   "s24"
+  ],
+  "Short route 7:30": [
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s06",
+   "s07",
+   "s09",
+   "s11",
+   "s12",
+   "s14",
+   "s15",
+   "s16",
+   "s18",
+   "s20",
+   "s23",
+   "s24"
+  ]
+ },
+ "morph_predecessors": {
+  "s02": [
+   {
+    "show": "Full talk 11:00",
+    "predecessor": "s01",
+    "matched_objects": 3
+   },
+   {
+    "show": "Short route 7:30",
+    "predecessor": "s01",
+    "matched_objects": 3
+   },
+   {
+    "show": "ordinary slideshow (hidden annexes skipped)",
+    "predecessor": "s01",
+    "matched_objects": 3
+   }
+  ],
+  "s03": [
+   {
+    "show": "Full talk 11:00",
+    "predecessor": "s02",
+    "matched_objects": 3
+   },
+   {
+    "show": "Short route 7:30",
+    "predecessor": "s02",
+    "matched_objects": 3
+   },
+   {
+    "show": "ordinary slideshow (hidden annexes skipped)",
+    "predecessor": "s02",
+    "matched_objects": 3
+   }
+  ],
+  "s12": [
+   {
+    "show": "Full talk 11:00",
+    "predecessor": "s11",
+    "matched_objects": 26
+   },
+   {
+    "show": "Short route 7:30",
+    "predecessor": "s11",
+    "matched_objects": 26
+   },
+   {
+    "show": "ordinary slideshow (hidden annexes skipped)",
+    "predecessor": "s11",
+    "matched_objects": 26
+   }
+  ],
+  "s24": [
+   {
+    "show": "Full talk 11:00",
+    "predecessor": "s23",
+    "matched_objects": 3
+   },
+   {
+    "show": "Short route 7:30",
+    "predecessor": "s23",
+    "matched_objects": 3
+   },
+   {
+    "show": "ordinary slideshow (hidden annexes skipped)",
+    "predecessor": "s23",
+    "matched_objects": 3
+   }
+  ]
+ },
+ "sections": {
+  "Opening": [
+   "s01",
+   "s02"
+  ],
+  "1 Problem": [
+   "s03",
+   "s04"
+  ],
+  "2 Experimental design": [
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s10"
+  ],
+  "3 Policy regimes": [
+   "s11",
+   "s12",
+   "s13"
+  ],
+  "4 Decision value": [
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18"
+  ],
+  "5 Generalisation": [
+   "s19",
+   "s20",
+   "s21",
+   "s22"
+  ],
+  "6 Conclusion": [
+   "s23"
+  ],
+  "Annex A1\u2013A6 (hidden)": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6"
+  ],
+  "Closing": [
+   "s24"
+  ]
+ },
+ "libreoffice_import": {
+  "on_click_groups": 25,
+  "motion_paths": 22,
+  "pages": 30,
+  "hidden_pages": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ]
+ },
+ "problems": []
+}

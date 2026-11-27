@@ -1,0 +1,2707 @@
+{
+ "s01": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s02": {
+  "transition": [
+   "morph",
+   900
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s03": {
+  "transition": [
+   "morph",
+   900
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "read1680",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "flow1680",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "queue1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "queue2",
+     "kind": "fade",
+     "delay": 60,
+     "dur": 500
+    },
+    {
+     "name": "queue3",
+     "kind": "fade",
+     "delay": 120,
+     "dur": 500
+    },
+    {
+     "name": "queue4",
+     "kind": "fade",
+     "delay": 180,
+     "dur": 500
+    },
+    {
+     "name": "queue5",
+     "kind": "fade",
+     "delay": 240,
+     "dur": 500
+    },
+    {
+     "name": "queue6",
+     "kind": "fade",
+     "delay": 300,
+     "dur": 500
+    },
+    {
+     "name": "queue_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "bar_title",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bsym_SP",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blab_SP",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bar_SP",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 800
+    },
+    {
+     "name": "bval_SP",
+     "kind": "fade",
+     "delay": 600,
+     "dur": 500
+    },
+    {
+     "name": "bsym_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blab_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bar_DTT",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 800
+    },
+    {
+     "name": "bval_DTT",
+     "kind": "fade",
+     "delay": 600,
+     "dur": 500
+    },
+    {
+     "name": "bar_axis",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt100",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt200",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt300",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt400",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt500",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ],
+   "3": [
+    {
+     "name": "question",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s04": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "lvl2_card",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "lvl2_title",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "veh",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "veh_arrow",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "assign_sym",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "assign_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_h0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_h1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_h2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_h3",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_a",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_b",
+     "kind": "wipe_left",
+     "delay": 200,
+     "dur": 500
+    },
+    {
+     "name": "r_c",
+     "kind": "wipe_left",
+     "delay": 400,
+     "dur": 500
+    },
+    {
+     "name": "r_O",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_D",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r_note",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s05": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s06": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "pc_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "psym_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pname_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pfull_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pobj_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_h00",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_h01",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_h02",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_h20",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_h21",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_h22",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vu0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vl0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vu1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vl1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vu2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vl2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vu3",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_vl3",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_od",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j00",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j01",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j02",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j03",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j11",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j12",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j13",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j20",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j21",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j22",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_j23",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_nodeO",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "m1_nodeD",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "route_DTT0",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "route_DTT1",
+     "kind": "wipe_left",
+     "delay": 120,
+     "dur": 500
+    },
+    {
+     "name": "route_DTT2",
+     "kind": "wipe_left",
+     "delay": 240,
+     "dur": 500
+    },
+    {
+     "name": "route_DTT3",
+     "kind": "wipe_left",
+     "delay": 360,
+     "dur": 500
+    },
+    {
+     "name": "route_DTT4",
+     "kind": "wipe_left",
+     "delay": 480,
+     "dur": 500
+    },
+    {
+     "name": "note_DTT",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "pc_TECO10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "psym_TECO10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pname_TECO10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pfull_TECO10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pobj_TECO10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "al_bar0",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "al_bar1",
+     "kind": "wipe_left",
+     "delay": 100,
+     "dur": 500
+    },
+    {
+     "name": "al_bar2",
+     "kind": "wipe_left",
+     "delay": 200,
+     "dur": 500
+    },
+    {
+     "name": "al_ref",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "al_limit",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "al_ref_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "al_lim_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "note_TECO10",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s07": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "reslabNone",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "reslabU",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "reslabC",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "reslabL",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk7200",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk7201",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk7202",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk7203",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk12000",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk12001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk12002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk12003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk16800",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk16801",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk16802",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blk16803",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "siglabNoneBalanced",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabNoneArterial",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabUBalanced",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabUArterial",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabCBalanced",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabCArterial",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabLBalanced",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "siglabLArterial",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D006",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D006",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D009",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D009",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D010",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D010",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D011",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D011",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D012",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D012",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D013",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D013",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D014",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D014",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D015",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D015",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D016",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D016",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D017",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D017",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D018",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D018",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D019",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D019",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D020",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D020",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D021",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D021",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D022",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D022",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D023",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D023",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_cell_D024",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "g7_id_D024",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "equation",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s08": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s09": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s10": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s11": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "!!cell_D001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D001",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!tie_D002",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D003",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!tie_D004",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!unc_D005",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D006",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D006",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D006",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D006",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!tie_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D017",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D017",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D017",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D017",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D018",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D018",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D018",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D018",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D019",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D019",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D019",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D019",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D020",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D020",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D020",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D020",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D021",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D021",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D021",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D021",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D022",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D022",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D022",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D022",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D023",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D023",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D023",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D023",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D024",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D024",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D024",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D024",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "summary1",
+     "kind": "fade",
+     "delay": 900,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "!!cell_D009",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D009",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D009",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D009",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D010",
+     "kind": "fade",
+     "delay": 70,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D010",
+     "kind": "fade",
+     "delay": 70,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D010",
+     "kind": "fade",
+     "delay": 70,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D010",
+     "kind": "fade",
+     "delay": 70,
+     "dur": 500
+    },
+    {
+     "name": "!!tie_D010",
+     "kind": "fade",
+     "delay": 70,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D011",
+     "kind": "fade",
+     "delay": 140,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D011",
+     "kind": "fade",
+     "delay": 140,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D011",
+     "kind": "fade",
+     "delay": 140,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D011",
+     "kind": "fade",
+     "delay": 140,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D012",
+     "kind": "fade",
+     "delay": 210,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D012",
+     "kind": "fade",
+     "delay": 210,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D012",
+     "kind": "fade",
+     "delay": 210,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D012",
+     "kind": "fade",
+     "delay": 210,
+     "dur": 500
+    },
+    {
+     "name": "!!tie_D012",
+     "kind": "fade",
+     "delay": 210,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D013",
+     "kind": "fade",
+     "delay": 280,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D013",
+     "kind": "fade",
+     "delay": 280,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D013",
+     "kind": "fade",
+     "delay": 280,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D013",
+     "kind": "fade",
+     "delay": 280,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D014",
+     "kind": "fade",
+     "delay": 350,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D014",
+     "kind": "fade",
+     "delay": 350,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D014",
+     "kind": "fade",
+     "delay": 350,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D014",
+     "kind": "fade",
+     "delay": 350,
+     "dur": 500
+    },
+    {
+     "name": "!!unc_D014",
+     "kind": "fade",
+     "delay": 350,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D015",
+     "kind": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D015",
+     "kind": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D015",
+     "kind": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D015",
+     "kind": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "!!cell_D016",
+     "kind": "fade",
+     "delay": 490,
+     "dur": 500
+    },
+    {
+     "name": "!!id_D016",
+     "kind": "fade",
+     "delay": 490,
+     "dur": 500
+    },
+    {
+     "name": "!!sym_D016",
+     "kind": "fade",
+     "delay": 490,
+     "dur": 500
+    },
+    {
+     "name": "!!lab_D016",
+     "kind": "fade",
+     "delay": 490,
+     "dur": 500
+    },
+    {
+     "name": "!!tie_D016",
+     "kind": "fade",
+     "delay": 490,
+     "dur": 500
+    },
+    {
+     "name": "summary2",
+     "kind": "fade",
+     "delay": 700,
+     "dur": 500
+    }
+   ],
+   "3": [
+    {
+     "name": "hl_D007",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hl_D008",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hl_D015",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hl_D016",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hl_D023",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hl_D024",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s12": {
+  "transition": [
+   "morph",
+   1000
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "oc_bal_line",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 600
+    },
+    {
+     "name": "oc_bal_m0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "oc_bal_m1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "oc_bal_lab",
+     "kind": "fade",
+     "delay": 300,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "oc_art_line",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 600
+    },
+    {
+     "name": "oc_art_m0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "oc_art_m1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "oc_art_lab",
+     "kind": "fade",
+     "delay": 300,
+     "dur": 500
+    },
+    {
+     "name": "exc_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "exc_line",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "exc_m0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "exc_m1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "exc_text",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "takeaway",
+     "kind": "fade",
+     "delay": 400,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s13": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "branch1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "blab1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "spband1",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "dttband1",
+     "kind": "wipe_left",
+     "delay": 200,
+     "dur": 500
+    },
+    {
+     "name": "bsp1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bspl1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bdtt1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bdttl1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "split1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "splitlab1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pt1_720",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "ptl1_720",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pt1_1200",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "ptl1_1200",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pt1_1680",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "ptl1_1680",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "obs1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "obs1_t0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "obs1_t1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "obslab1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "exc",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "exc_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s14": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "!!cell_D009",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 2.3000000000000003
+    },
+    {
+     "name": "!!id_D009",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 2.3000000000000003
+    },
+    {
+     "name": "!!rep1_D009",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 2.3000000000000003
+    },
+    {
+     "name": "!!rep2_D009",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 2.3000000000000003
+    },
+    {
+     "name": "!!rep3_D009",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 2.3000000000000003
+    },
+    {
+     "name": "count",
+     "kind": "fade",
+     "delay": 800,
+     "dur": 500
+    },
+    {
+     "name": "repeat",
+     "kind": "fade",
+     "delay": 1200,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s15": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "r2set_bar",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r2set_t1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r2set_t2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r4set_bar",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r4set_t1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "r4set_t2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "landed_ring",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "landed_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "sets_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "bar_axis",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt0",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bt2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bar_title",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "bar_SP",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 700
+    },
+    {
+     "name": "barval_SP",
+     "kind": "fade",
+     "delay": 400,
+     "dur": 500
+    },
+    {
+     "name": "bar_DTT",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 700
+    },
+    {
+     "name": "barval_DTT",
+     "kind": "fade",
+     "delay": 400,
+     "dur": 500
+    },
+    {
+     "name": "bar_TECO10",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 700
+    },
+    {
+     "name": "barval_TECO10",
+     "kind": "fade",
+     "delay": 400,
+     "dur": 500
+    }
+   ],
+   "3": [
+    {
+     "name": "best_line",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "gap_bar",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "gap_t1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "gap_t2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "gap_leader",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "gap_val",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "gap_formula",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s16": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "vbar_R4",
+     "kind": "wipe_up",
+     "delay": 0,
+     "dur": 800
+    },
+    {
+     "name": "vval_R4",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "vlab_R4",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "vval_R5",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "vlab_R5",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "guide",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "rec_bar",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "rec_t1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "rec_t2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "rec_val",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pct",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "pct_lab",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "formula",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hits",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s17": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s18": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "equal_cost",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "low_R2",
+     "kind": "fade",
+     "delay": 400,
+     "dur": 500
+    },
+    {
+     "name": "low_R4",
+     "kind": "fade",
+     "delay": 400,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "namediff",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s19": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "ho_cell_D017",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D017",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D018",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D018",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D019",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D019",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D020",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D020",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D021",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D021",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D022",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D022",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D023",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D023",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_cell_D024",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "ho_id_D024",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "rowlab_moving",
+     "kind": "motion",
+     "delay": 0,
+     "dur": 1000,
+     "dx_in": 0.0,
+     "dy_in": 1.2000000000000002
+    },
+    {
+     "name": "count",
+     "kind": "fade",
+     "delay": 900,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s20": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {
+   "1": [
+    {
+     "name": "hl1",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hb1",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 800
+    },
+    {
+     "name": "hv1",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    },
+    {
+     "name": "takeaway",
+     "kind": "fade",
+     "delay": 600,
+     "dur": 500
+    }
+   ],
+   "2": [
+    {
+     "name": "hl2",
+     "kind": "fade",
+     "delay": 0,
+     "dur": 500
+    },
+    {
+     "name": "hb2",
+     "kind": "wipe_left",
+     "delay": 0,
+     "dur": 800
+    },
+    {
+     "name": "hv2",
+     "kind": "fade",
+     "delay": 500,
+     "dur": 500
+    }
+   ]
+  },
+  "hidden": false
+ },
+ "s21": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s22": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "s23": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": false
+ },
+ "A1": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": true
+ },
+ "A2": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": true
+ },
+ "A3": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": true
+ },
+ "A4": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": true
+ },
+ "A5": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": true
+ },
+ "A6": {
+  "transition": [
+   "fade",
+   400
+  ],
+  "clicks": {},
+  "hidden": true
+ },
+ "s24": {
+  "transition": [
+   "morph",
+   1000
+  ],
+  "clicks": {},
+  "hidden": false
+ }
+}
