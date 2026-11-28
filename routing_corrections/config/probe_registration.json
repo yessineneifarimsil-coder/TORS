@@ -1,0 +1,52 @@
+{
+  "code_sha256": "92532b9530065946b0a7500bda30cff7a44e449d075f1b649665478c07116c38",
+  "contexts": [
+    "D001",
+    "D006",
+    "D017",
+    "D022"
+  ],
+  "gates": {
+    "replay": "Original-route clone equals original trip within 1e-6 g and exactly equal seconds",
+    "screen": "Across 8 context-seed panels: median Spearman >=0.5 and mean relative CO2 selection regret <=0.10. Research screens, not literature standards. Otherwise MODIFY observer; no main release."
+  },
+  "purpose": "Validate route ordering on a fixed route replay, not full-adoption policy performance",
+  "routes": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24",
+    "P25",
+    "P26",
+    "P27",
+    "P28",
+    "P29"
+  ],
+  "runs": 232,
+  "seeds": [
+    8101,
+    8102
+  ],
+  "tag_rule": "first primary request at or after 900 s",
+  "utc": "2026-09-19T21:47:57.725253+00:00"
+}

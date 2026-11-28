@@ -1,0 +1,18 @@
+{
+ "runs": 144,
+ "validated": 144,
+ "contexts": 16,
+ "seeds": [
+  "8201",
+  "8202",
+  "8203"
+ ],
+ "policies": [
+  "DTT",
+  "SP",
+  "TECO10"
+ ],
+ "paired_blocks": 48,
+ "blocks_with_unequal_cohort": [],
+ "problems": []
+}

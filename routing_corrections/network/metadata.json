@@ -1,0 +1,1958 @@
+{
+  "edges": {
+    "C0_C1": {
+      "from": "C0",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 50,
+      "to": "C1"
+    },
+    "C0_L0": {
+      "from": "C0",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "L0"
+    },
+    "C0_U0": {
+      "from": "C0",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "U0"
+    },
+    "C1_C0": {
+      "from": "C1",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 50,
+      "to": "C0"
+    },
+    "C1_CR": {
+      "from": "C1",
+      "lanes": 1,
+      "requested_length_m": 150,
+      "speed_kmh": 50,
+      "to": "CR"
+    },
+    "C1_L1": {
+      "from": "C1",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "L1"
+    },
+    "C1_U1": {
+      "from": "C1",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "U1"
+    },
+    "C2_C1": {
+      "from": "C2",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 50,
+      "to": "C1"
+    },
+    "C2_C3": {
+      "from": "C2",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 50,
+      "to": "C3"
+    },
+    "C2_L2": {
+      "from": "C2",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "L2"
+    },
+    "C2_U2": {
+      "from": "C2",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "U2"
+    },
+    "C3_C2": {
+      "from": "C3",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 50,
+      "to": "C2"
+    },
+    "C3_L3": {
+      "from": "C3",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "L3"
+    },
+    "C3_U3": {
+      "from": "C3",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "U3"
+    },
+    "CR_C2": {
+      "from": "CR",
+      "lanes": 1,
+      "requested_length_m": 250,
+      "speed_kmh": 50,
+      "to": "C2"
+    },
+    "L0_C0": {
+      "from": "L0",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C0"
+    },
+    "L0_L1": {
+      "from": "L0",
+      "lanes": 2,
+      "requested_length_m": 400,
+      "speed_kmh": 60,
+      "to": "L1"
+    },
+    "L1_C1": {
+      "from": "L1",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C1"
+    },
+    "L1_L0": {
+      "from": "L1",
+      "lanes": 2,
+      "requested_length_m": 400,
+      "speed_kmh": 60,
+      "to": "L0"
+    },
+    "L1_LR": {
+      "from": "L1",
+      "lanes": 2,
+      "requested_length_m": 150,
+      "speed_kmh": 60,
+      "to": "LR"
+    },
+    "L1_S1": {
+      "from": "L1",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "S1"
+    },
+    "L2_C2": {
+      "from": "L2",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C2"
+    },
+    "L2_L1": {
+      "from": "L2",
+      "lanes": 2,
+      "requested_length_m": 400,
+      "speed_kmh": 60,
+      "to": "L1"
+    },
+    "L2_L3": {
+      "from": "L2",
+      "lanes": 2,
+      "requested_length_m": 400,
+      "speed_kmh": 60,
+      "to": "L3"
+    },
+    "L2_S2": {
+      "from": "L2",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "S2"
+    },
+    "L3_C3": {
+      "from": "L3",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C3"
+    },
+    "L3_L2": {
+      "from": "L3",
+      "lanes": 2,
+      "requested_length_m": 400,
+      "speed_kmh": 60,
+      "to": "L2"
+    },
+    "LR_L2": {
+      "from": "LR",
+      "lanes": 2,
+      "requested_length_m": 250,
+      "speed_kmh": 60,
+      "to": "L2"
+    },
+    "N1_U1": {
+      "from": "N1",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "U1"
+    },
+    "N2_U2": {
+      "from": "N2",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "U2"
+    },
+    "S1_L1": {
+      "from": "S1",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "L1"
+    },
+    "S2_L2": {
+      "from": "S2",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "L2"
+    },
+    "U0_C0": {
+      "from": "U0",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C0"
+    },
+    "U0_U1": {
+      "from": "U0",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 40,
+      "to": "U1"
+    },
+    "U1_C1": {
+      "from": "U1",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C1"
+    },
+    "U1_N1": {
+      "from": "U1",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "N1"
+    },
+    "U1_U0": {
+      "from": "U1",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 40,
+      "to": "U0"
+    },
+    "U1_UR": {
+      "from": "U1",
+      "lanes": 1,
+      "requested_length_m": 150,
+      "speed_kmh": 40,
+      "to": "UR"
+    },
+    "U2_C2": {
+      "from": "U2",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C2"
+    },
+    "U2_N2": {
+      "from": "U2",
+      "lanes": 1,
+      "requested_length_m": 600,
+      "speed_kmh": 40,
+      "to": "N2"
+    },
+    "U2_U1": {
+      "from": "U2",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 40,
+      "to": "U1"
+    },
+    "U2_U3": {
+      "from": "U2",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 40,
+      "to": "U3"
+    },
+    "U3_C3": {
+      "from": "U3",
+      "lanes": 1,
+      "requested_length_m": 300,
+      "speed_kmh": 40,
+      "to": "C3"
+    },
+    "U3_U2": {
+      "from": "U3",
+      "lanes": 1,
+      "requested_length_m": 400,
+      "speed_kmh": 40,
+      "to": "U2"
+    },
+    "UR_U2": {
+      "from": "UR",
+      "lanes": 1,
+      "requested_length_m": 250,
+      "speed_kmh": 40,
+      "to": "U2"
+    },
+    "sink": {
+      "from": "C3",
+      "lanes": 3,
+      "requested_length_m": 450,
+      "speed_kmh": 50,
+      "to": "D"
+    },
+    "source": {
+      "from": "O",
+      "lanes": 3,
+      "requested_length_m": 1500,
+      "speed_kmh": 50,
+      "to": "C0"
+    }
+  },
+  "internal_edge_count": 128,
+  "nodes": {
+    "C0": [
+      0,
+      0
+    ],
+    "C1": [
+      400,
+      0
+    ],
+    "C2": [
+      800,
+      0
+    ],
+    "C3": [
+      1200,
+      0
+    ],
+    "CR": [
+      550,
+      0
+    ],
+    "D": [
+      1650,
+      0
+    ],
+    "L0": [
+      0,
+      -300
+    ],
+    "L1": [
+      400,
+      -300
+    ],
+    "L2": [
+      800,
+      -300
+    ],
+    "L3": [
+      1200,
+      -300
+    ],
+    "LR": [
+      550,
+      -300
+    ],
+    "N1": [
+      400,
+      900
+    ],
+    "N2": [
+      800,
+      900
+    ],
+    "O": [
+      -1500,
+      0
+    ],
+    "S1": [
+      400,
+      -900
+    ],
+    "S2": [
+      800,
+      -900
+    ],
+    "U0": [
+      0,
+      300
+    ],
+    "U1": [
+      400,
+      300
+    ],
+    "U2": [
+      800,
+      300
+    ],
+    "U3": [
+      1200,
+      300
+    ],
+    "UR": [
+      550,
+      300
+    ]
+  },
+  "primary_od": [
+    "C0",
+    "C3"
+  ],
+  "restriction_edges": {
+    "C": "C1_CR",
+    "L": "L1_LR",
+    "U": "U1_UR"
+  },
+  "routes": 29,
+  "signals": {
+    "C0": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C1_C0",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "O",
+          "tl": "C0",
+          "to": "C0_U0",
+          "toLane": "0",
+          "via": ":C0_2_0"
+        },
+        {
+          "dir": "l",
+          "from": "C1_C0",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "o",
+          "tl": "C0",
+          "to": "C0_L0",
+          "toLane": "0",
+          "via": ":C0_3_0"
+        },
+        {
+          "dir": "r",
+          "from": "L0_C0",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "o",
+          "tl": "C0",
+          "to": "C0_C1",
+          "toLane": "0",
+          "via": ":C0_4_0"
+        },
+        {
+          "dir": "s",
+          "from": "L0_C0",
+          "fromLane": "0",
+          "linkIndex": "5",
+          "state": "o",
+          "tl": "C0",
+          "to": "C0_U0",
+          "toLane": "0",
+          "via": ":C0_5_0"
+        },
+        {
+          "dir": "s",
+          "from": "U0_C0",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "o",
+          "tl": "C0",
+          "to": "C0_L0",
+          "toLane": "0",
+          "via": ":C0_0_0"
+        },
+        {
+          "dir": "l",
+          "from": "U0_C0",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "o",
+          "tl": "C0",
+          "to": "C0_C1",
+          "toLane": "0",
+          "via": ":C0_1_0"
+        },
+        {
+          "dir": "r",
+          "from": "source",
+          "fromLane": "0",
+          "linkIndex": "6",
+          "state": "O",
+          "tl": "C0",
+          "to": "C0_L0",
+          "toLane": "0",
+          "via": ":C0_6_0"
+        },
+        {
+          "dir": "s",
+          "from": "source",
+          "fromLane": "1",
+          "linkIndex": "7",
+          "state": "O",
+          "tl": "C0",
+          "to": "C0_C1",
+          "toLane": "0",
+          "via": ":C0_7_0"
+        },
+        {
+          "dir": "l",
+          "from": "source",
+          "fromLane": "2",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "C0",
+          "to": "C0_U0",
+          "toLane": "0",
+          "via": ":C0_8_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrGgrrGGg"
+        ],
+        [
+          3,
+          "rryyrryyy"
+        ],
+        [
+          1,
+          "rrrrrrrrr"
+        ],
+        [
+          26,
+          "GgrrGGrrr"
+        ],
+        [
+          3,
+          "yyrryyrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrr"
+        ]
+      ]
+    },
+    "C1": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C0_C1",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "O",
+          "tl": "C1",
+          "to": "C1_L1",
+          "toLane": "0",
+          "via": ":C1_9_0"
+        },
+        {
+          "dir": "s",
+          "from": "C0_C1",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "O",
+          "tl": "C1",
+          "to": "C1_CR",
+          "toLane": "0",
+          "via": ":C1_10_0"
+        },
+        {
+          "dir": "l",
+          "from": "C0_C1",
+          "fromLane": "0",
+          "linkIndex": "11",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_U1",
+          "toLane": "0",
+          "via": ":C1_11_0"
+        },
+        {
+          "dir": "r",
+          "from": "C2_C1",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "O",
+          "tl": "C1",
+          "to": "C1_U1",
+          "toLane": "0",
+          "via": ":C1_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "C2_C1",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "O",
+          "tl": "C1",
+          "to": "C1_C0",
+          "toLane": "0",
+          "via": ":C1_4_0"
+        },
+        {
+          "dir": "l",
+          "from": "C2_C1",
+          "fromLane": "0",
+          "linkIndex": "5",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_L1",
+          "toLane": "0",
+          "via": ":C1_5_0"
+        },
+        {
+          "dir": "r",
+          "from": "L1_C1",
+          "fromLane": "0",
+          "linkIndex": "6",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_CR",
+          "toLane": "0",
+          "via": ":C1_6_0"
+        },
+        {
+          "dir": "s",
+          "from": "L1_C1",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_U1",
+          "toLane": "0",
+          "via": ":C1_7_0"
+        },
+        {
+          "dir": "l",
+          "from": "L1_C1",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_C0",
+          "toLane": "0",
+          "via": ":C1_8_0"
+        },
+        {
+          "dir": "r",
+          "from": "U1_C1",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_C0",
+          "toLane": "0",
+          "via": ":C1_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "U1_C1",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_L1",
+          "toLane": "0",
+          "via": ":C1_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "U1_C1",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "C1",
+          "to": "C1_CR",
+          "toLane": "0",
+          "via": ":C1_2_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrGGgrrrGGg"
+        ],
+        [
+          3,
+          "rrryyyrrryyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgrrrGGgrrr"
+        ],
+        [
+          3,
+          "yyyrrryyyrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ]
+      ]
+    },
+    "C2": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C3_C2",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "O",
+          "tl": "C2",
+          "to": "C2_U2",
+          "toLane": "0",
+          "via": ":C2_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "C3_C2",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "O",
+          "tl": "C2",
+          "to": "C2_C1",
+          "toLane": "0",
+          "via": ":C2_4_0"
+        },
+        {
+          "dir": "l",
+          "from": "C3_C2",
+          "fromLane": "0",
+          "linkIndex": "5",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_L2",
+          "toLane": "0",
+          "via": ":C2_5_0"
+        },
+        {
+          "dir": "r",
+          "from": "CR_C2",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "O",
+          "tl": "C2",
+          "to": "C2_L2",
+          "toLane": "0",
+          "via": ":C2_9_0"
+        },
+        {
+          "dir": "s",
+          "from": "CR_C2",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "O",
+          "tl": "C2",
+          "to": "C2_C3",
+          "toLane": "0",
+          "via": ":C2_10_0"
+        },
+        {
+          "dir": "l",
+          "from": "CR_C2",
+          "fromLane": "0",
+          "linkIndex": "11",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_U2",
+          "toLane": "0",
+          "via": ":C2_11_0"
+        },
+        {
+          "dir": "r",
+          "from": "L2_C2",
+          "fromLane": "0",
+          "linkIndex": "6",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_C3",
+          "toLane": "0",
+          "via": ":C2_6_0"
+        },
+        {
+          "dir": "s",
+          "from": "L2_C2",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_U2",
+          "toLane": "0",
+          "via": ":C2_7_0"
+        },
+        {
+          "dir": "l",
+          "from": "L2_C2",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_C1",
+          "toLane": "0",
+          "via": ":C2_8_0"
+        },
+        {
+          "dir": "r",
+          "from": "U2_C2",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_C1",
+          "toLane": "0",
+          "via": ":C2_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "U2_C2",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_L2",
+          "toLane": "0",
+          "via": ":C2_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "U2_C2",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "C2",
+          "to": "C2_C3",
+          "toLane": "0",
+          "via": ":C2_2_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrGGgrrrGGg"
+        ],
+        [
+          3,
+          "rrryyyrrryyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgrrrGGgrrr"
+        ],
+        [
+          3,
+          "yyyrrryyyrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ]
+      ]
+    },
+    "C3": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C2_C3",
+          "fromLane": "0",
+          "linkIndex": "6",
+          "state": "O",
+          "tl": "C3",
+          "to": "C3_L3",
+          "toLane": "0",
+          "via": ":C3_6_0"
+        },
+        {
+          "dir": "s",
+          "from": "C2_C3",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "O",
+          "tl": "C3",
+          "to": "sink",
+          "toLane": "0",
+          "via": ":C3_7_0"
+        },
+        {
+          "dir": "s",
+          "from": "C2_C3",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "O",
+          "tl": "C3",
+          "to": "sink",
+          "toLane": "1",
+          "via": ":C3_7_1"
+        },
+        {
+          "dir": "s",
+          "from": "C2_C3",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "O",
+          "tl": "C3",
+          "to": "sink",
+          "toLane": "2",
+          "via": ":C3_7_2"
+        },
+        {
+          "dir": "l",
+          "from": "C2_C3",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "O",
+          "tl": "C3",
+          "to": "C3_U3",
+          "toLane": "0",
+          "via": ":C3_10_0"
+        },
+        {
+          "dir": "r",
+          "from": "L3_C3",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "o",
+          "tl": "C3",
+          "to": "sink",
+          "toLane": "0",
+          "via": ":C3_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "L3_C3",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "o",
+          "tl": "C3",
+          "to": "C3_U3",
+          "toLane": "0",
+          "via": ":C3_4_0"
+        },
+        {
+          "dir": "l",
+          "from": "L3_C3",
+          "fromLane": "0",
+          "linkIndex": "5",
+          "state": "o",
+          "tl": "C3",
+          "to": "C3_C2",
+          "toLane": "0",
+          "via": ":C3_5_0"
+        },
+        {
+          "dir": "r",
+          "from": "U3_C3",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "C3",
+          "to": "C3_C2",
+          "toLane": "0",
+          "via": ":C3_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "U3_C3",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "o",
+          "tl": "C3",
+          "to": "C3_L3",
+          "toLane": "0",
+          "via": ":C3_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "U3_C3",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "C3",
+          "to": "sink",
+          "toLane": "2",
+          "via": ":C3_2_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrrrrGGGGg"
+        ],
+        [
+          3,
+          "rrrrrryyyyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgGGgrrrrr"
+        ],
+        [
+          3,
+          "yyyyyyrrrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrr"
+        ]
+      ]
+    },
+    "L0": {
+      "connections": [
+        {
+          "dir": "l",
+          "from": "C0_L0",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "L0",
+          "to": "L0_L1",
+          "toLane": "0",
+          "via": ":L0_0_0"
+        },
+        {
+          "dir": "l",
+          "from": "C0_L0",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "O",
+          "tl": "L0",
+          "to": "L0_L1",
+          "toLane": "1",
+          "via": ":L0_0_1"
+        },
+        {
+          "dir": "r",
+          "from": "L1_L0",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "O",
+          "tl": "L0",
+          "to": "L0_C0",
+          "toLane": "0",
+          "via": ":L0_2_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrG"
+        ],
+        [
+          3,
+          "rry"
+        ],
+        [
+          1,
+          "rrr"
+        ],
+        [
+          26,
+          "ggr"
+        ],
+        [
+          3,
+          "yyr"
+        ],
+        [
+          1,
+          "rrr"
+        ]
+      ]
+    },
+    "L1": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C1_L1",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_L0",
+          "toLane": "0",
+          "via": ":L1_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "C1_L1",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_S1",
+          "toLane": "0",
+          "via": ":L1_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "C1_L1",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_LR",
+          "toLane": "1",
+          "via": ":L1_2_0"
+        },
+        {
+          "dir": "r",
+          "from": "L0_L1",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "O",
+          "tl": "L1",
+          "to": "L1_S1",
+          "toLane": "0",
+          "via": ":L1_10_0"
+        },
+        {
+          "dir": "s",
+          "from": "L0_L1",
+          "fromLane": "0",
+          "linkIndex": "11",
+          "state": "O",
+          "tl": "L1",
+          "to": "L1_LR",
+          "toLane": "0",
+          "via": ":L1_11_0"
+        },
+        {
+          "dir": "s",
+          "from": "L0_L1",
+          "fromLane": "1",
+          "linkIndex": "12",
+          "state": "O",
+          "tl": "L1",
+          "to": "L1_LR",
+          "toLane": "1",
+          "via": ":L1_11_1"
+        },
+        {
+          "dir": "l",
+          "from": "L0_L1",
+          "fromLane": "1",
+          "linkIndex": "13",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_C1",
+          "toLane": "0",
+          "via": ":L1_13_0"
+        },
+        {
+          "dir": "r",
+          "from": "L2_L1",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "O",
+          "tl": "L1",
+          "to": "L1_C1",
+          "toLane": "0",
+          "via": ":L1_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "L2_L1",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "O",
+          "tl": "L1",
+          "to": "L1_L0",
+          "toLane": "0",
+          "via": ":L1_4_0"
+        },
+        {
+          "dir": "s",
+          "from": "L2_L1",
+          "fromLane": "1",
+          "linkIndex": "5",
+          "state": "O",
+          "tl": "L1",
+          "to": "L1_L0",
+          "toLane": "1",
+          "via": ":L1_4_1"
+        },
+        {
+          "dir": "l",
+          "from": "L2_L1",
+          "fromLane": "1",
+          "linkIndex": "6",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_S1",
+          "toLane": "0",
+          "via": ":L1_6_0"
+        },
+        {
+          "dir": "r",
+          "from": "S1_L1",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_LR",
+          "toLane": "0",
+          "via": ":L1_7_0"
+        },
+        {
+          "dir": "s",
+          "from": "S1_L1",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_C1",
+          "toLane": "0",
+          "via": ":L1_8_0"
+        },
+        {
+          "dir": "l",
+          "from": "S1_L1",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "o",
+          "tl": "L1",
+          "to": "L1_L0",
+          "toLane": "1",
+          "via": ":L1_9_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrGGGgrrrGGGg"
+        ],
+        [
+          3,
+          "rrryyyyrrryyyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgrrrrGGgrrrr"
+        ],
+        [
+          3,
+          "yyyrrrryyyrrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrrrr"
+        ]
+      ]
+    },
+    "L2": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C2_L2",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_L1",
+          "toLane": "0",
+          "via": ":L2_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "C2_L2",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_S2",
+          "toLane": "0",
+          "via": ":L2_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "C2_L2",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_L3",
+          "toLane": "1",
+          "via": ":L2_2_0"
+        },
+        {
+          "dir": "r",
+          "from": "L3_L2",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "O",
+          "tl": "L2",
+          "to": "L2_C2",
+          "toLane": "0",
+          "via": ":L2_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "L3_L2",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "O",
+          "tl": "L2",
+          "to": "L2_L1",
+          "toLane": "0",
+          "via": ":L2_4_0"
+        },
+        {
+          "dir": "s",
+          "from": "L3_L2",
+          "fromLane": "1",
+          "linkIndex": "5",
+          "state": "O",
+          "tl": "L2",
+          "to": "L2_L1",
+          "toLane": "1",
+          "via": ":L2_4_1"
+        },
+        {
+          "dir": "l",
+          "from": "L3_L2",
+          "fromLane": "1",
+          "linkIndex": "6",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_S2",
+          "toLane": "0",
+          "via": ":L2_6_0"
+        },
+        {
+          "dir": "r",
+          "from": "LR_L2",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "O",
+          "tl": "L2",
+          "to": "L2_S2",
+          "toLane": "0",
+          "via": ":L2_10_0"
+        },
+        {
+          "dir": "s",
+          "from": "LR_L2",
+          "fromLane": "0",
+          "linkIndex": "11",
+          "state": "O",
+          "tl": "L2",
+          "to": "L2_L3",
+          "toLane": "0",
+          "via": ":L2_11_0"
+        },
+        {
+          "dir": "s",
+          "from": "LR_L2",
+          "fromLane": "1",
+          "linkIndex": "12",
+          "state": "O",
+          "tl": "L2",
+          "to": "L2_L3",
+          "toLane": "1",
+          "via": ":L2_11_1"
+        },
+        {
+          "dir": "l",
+          "from": "LR_L2",
+          "fromLane": "1",
+          "linkIndex": "13",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_C2",
+          "toLane": "0",
+          "via": ":L2_13_0"
+        },
+        {
+          "dir": "r",
+          "from": "S2_L2",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_L3",
+          "toLane": "0",
+          "via": ":L2_7_0"
+        },
+        {
+          "dir": "s",
+          "from": "S2_L2",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_C2",
+          "toLane": "0",
+          "via": ":L2_8_0"
+        },
+        {
+          "dir": "l",
+          "from": "S2_L2",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "o",
+          "tl": "L2",
+          "to": "L2_L1",
+          "toLane": "1",
+          "via": ":L2_9_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrGGGgrrrGGGg"
+        ],
+        [
+          3,
+          "rrryyyyrrryyyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgrrrrGGgrrrr"
+        ],
+        [
+          3,
+          "yyyrrrryyyrrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrrrr"
+        ]
+      ]
+    },
+    "L3": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C3_L3",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "L3",
+          "to": "L3_L2",
+          "toLane": "0",
+          "via": ":L3_0_0"
+        },
+        {
+          "dir": "r",
+          "from": "C3_L3",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "O",
+          "tl": "L3",
+          "to": "L3_L2",
+          "toLane": "1",
+          "via": ":L3_0_1"
+        },
+        {
+          "dir": "l",
+          "from": "L2_L3",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "O",
+          "tl": "L3",
+          "to": "L3_C3",
+          "toLane": "0",
+          "via": ":L3_2_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrg"
+        ],
+        [
+          3,
+          "rry"
+        ],
+        [
+          1,
+          "rrr"
+        ],
+        [
+          26,
+          "GGr"
+        ],
+        [
+          3,
+          "yyr"
+        ],
+        [
+          1,
+          "rrr"
+        ]
+      ]
+    },
+    "U0": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C0_U0",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "O",
+          "tl": "U0",
+          "to": "U0_U1",
+          "toLane": "0",
+          "via": ":U0_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "U1_U0",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "U0",
+          "to": "U0_C0",
+          "toLane": "0",
+          "via": ":U0_0_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "gr"
+        ],
+        [
+          3,
+          "yr"
+        ],
+        [
+          1,
+          "rr"
+        ],
+        [
+          26,
+          "rG"
+        ],
+        [
+          3,
+          "ry"
+        ],
+        [
+          1,
+          "rr"
+        ]
+      ]
+    },
+    "U1": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C1_U1",
+          "fromLane": "0",
+          "linkIndex": "6",
+          "state": "O",
+          "tl": "U1",
+          "to": "U1_UR",
+          "toLane": "0",
+          "via": ":U1_6_0"
+        },
+        {
+          "dir": "s",
+          "from": "C1_U1",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "O",
+          "tl": "U1",
+          "to": "U1_N1",
+          "toLane": "0",
+          "via": ":U1_7_0"
+        },
+        {
+          "dir": "l",
+          "from": "C1_U1",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_U0",
+          "toLane": "0",
+          "via": ":U1_8_0"
+        },
+        {
+          "dir": "r",
+          "from": "N1_U1",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "U1",
+          "to": "U1_U0",
+          "toLane": "0",
+          "via": ":U1_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "N1_U1",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "O",
+          "tl": "U1",
+          "to": "U1_C1",
+          "toLane": "0",
+          "via": ":U1_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "N1_U1",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_UR",
+          "toLane": "0",
+          "via": ":U1_2_0"
+        },
+        {
+          "dir": "r",
+          "from": "U0_U1",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_C1",
+          "toLane": "0",
+          "via": ":U1_9_0"
+        },
+        {
+          "dir": "s",
+          "from": "U0_U1",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_UR",
+          "toLane": "0",
+          "via": ":U1_10_0"
+        },
+        {
+          "dir": "l",
+          "from": "U0_U1",
+          "fromLane": "0",
+          "linkIndex": "11",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_N1",
+          "toLane": "0",
+          "via": ":U1_11_0"
+        },
+        {
+          "dir": "r",
+          "from": "U2_U1",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_N1",
+          "toLane": "0",
+          "via": ":U1_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "U2_U1",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_U0",
+          "toLane": "0",
+          "via": ":U1_4_0"
+        },
+        {
+          "dir": "l",
+          "from": "U2_U1",
+          "fromLane": "0",
+          "linkIndex": "5",
+          "state": "o",
+          "tl": "U1",
+          "to": "U1_C1",
+          "toLane": "0",
+          "via": ":U1_5_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrGGgrrrGGg"
+        ],
+        [
+          3,
+          "rrryyyrrryyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgrrrGGgrrr"
+        ],
+        [
+          3,
+          "yyyrrryyyrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ]
+      ]
+    },
+    "U2": {
+      "connections": [
+        {
+          "dir": "r",
+          "from": "C2_U2",
+          "fromLane": "0",
+          "linkIndex": "6",
+          "state": "O",
+          "tl": "U2",
+          "to": "U2_U3",
+          "toLane": "0",
+          "via": ":U2_6_0"
+        },
+        {
+          "dir": "s",
+          "from": "C2_U2",
+          "fromLane": "0",
+          "linkIndex": "7",
+          "state": "O",
+          "tl": "U2",
+          "to": "U2_N2",
+          "toLane": "0",
+          "via": ":U2_7_0"
+        },
+        {
+          "dir": "l",
+          "from": "C2_U2",
+          "fromLane": "0",
+          "linkIndex": "8",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_U1",
+          "toLane": "0",
+          "via": ":U2_8_0"
+        },
+        {
+          "dir": "r",
+          "from": "N2_U2",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "U2",
+          "to": "U2_U1",
+          "toLane": "0",
+          "via": ":U2_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "N2_U2",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "O",
+          "tl": "U2",
+          "to": "U2_C2",
+          "toLane": "0",
+          "via": ":U2_1_0"
+        },
+        {
+          "dir": "l",
+          "from": "N2_U2",
+          "fromLane": "0",
+          "linkIndex": "2",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_U3",
+          "toLane": "0",
+          "via": ":U2_2_0"
+        },
+        {
+          "dir": "r",
+          "from": "U3_U2",
+          "fromLane": "0",
+          "linkIndex": "3",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_N2",
+          "toLane": "0",
+          "via": ":U2_3_0"
+        },
+        {
+          "dir": "s",
+          "from": "U3_U2",
+          "fromLane": "0",
+          "linkIndex": "4",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_U1",
+          "toLane": "0",
+          "via": ":U2_4_0"
+        },
+        {
+          "dir": "l",
+          "from": "U3_U2",
+          "fromLane": "0",
+          "linkIndex": "5",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_C2",
+          "toLane": "0",
+          "via": ":U2_5_0"
+        },
+        {
+          "dir": "r",
+          "from": "UR_U2",
+          "fromLane": "0",
+          "linkIndex": "9",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_C2",
+          "toLane": "0",
+          "via": ":U2_9_0"
+        },
+        {
+          "dir": "s",
+          "from": "UR_U2",
+          "fromLane": "0",
+          "linkIndex": "10",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_U3",
+          "toLane": "0",
+          "via": ":U2_10_0"
+        },
+        {
+          "dir": "l",
+          "from": "UR_U2",
+          "fromLane": "0",
+          "linkIndex": "11",
+          "state": "o",
+          "tl": "U2",
+          "to": "U2_N2",
+          "toLane": "0",
+          "via": ":U2_11_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rrrGGgrrrGGg"
+        ],
+        [
+          3,
+          "rrryyyrrryyy"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ],
+        [
+          26,
+          "GGgrrrGGgrrr"
+        ],
+        [
+          3,
+          "yyyrrryyyrrr"
+        ],
+        [
+          1,
+          "rrrrrrrrrrrr"
+        ]
+      ]
+    },
+    "U3": {
+      "connections": [
+        {
+          "dir": "l",
+          "from": "C3_U3",
+          "fromLane": "0",
+          "linkIndex": "0",
+          "state": "O",
+          "tl": "U3",
+          "to": "U3_U2",
+          "toLane": "0",
+          "via": ":U3_0_0"
+        },
+        {
+          "dir": "r",
+          "from": "U2_U3",
+          "fromLane": "0",
+          "linkIndex": "1",
+          "state": "O",
+          "tl": "U3",
+          "to": "U3_C3",
+          "toLane": "0",
+          "via": ":U3_1_0"
+        }
+      ],
+      "phases": [
+        [
+          26,
+          "rG"
+        ],
+        [
+          3,
+          "ry"
+        ],
+        [
+          1,
+          "rr"
+        ],
+        [
+          26,
+          "gr"
+        ],
+        [
+          3,
+          "yr"
+        ],
+        [
+          1,
+          "rr"
+        ]
+      ]
+    }
+  }
+}

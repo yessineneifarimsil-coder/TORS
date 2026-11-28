@@ -1,0 +1,3032 @@
+{
+  "run_manifest": [
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D001_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D001_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D001_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D001_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D001_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D001_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D001",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D001_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D001_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D001_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D002_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D002_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D002_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D002_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D002_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D002_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D002",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D002_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D002_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D002_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D003_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D003_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D003_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D003_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D003_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D003_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D003",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D003_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D003_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D003_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D004_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D004_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D004_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D004_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D004_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D004_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D004",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D004_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D004_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D004_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D005_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D005_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D005_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D005_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D005_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D005_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D005",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D005_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D005_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D005_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D006_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D006_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D006_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D006_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D006_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D006_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D006",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D006_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D006_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D006_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D007_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D007_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D007_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D007_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D007_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D007_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D007",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D007_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D007_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D007_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D008_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D008_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D008_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D008_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D008_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D008_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D008",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D008_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D008_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D008_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D009_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D009_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D009_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D009_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D009_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D009_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D009",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D009_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D009_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D009_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D010_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D010_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D010_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D010_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D010_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D010_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D010",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D010_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D010_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D010_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D011_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D011_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D011_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D011_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D011_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D011_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D011",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D011_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D011_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D011_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D012_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D012_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D012_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D012_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D012_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D012_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D012",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D012_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D012_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D012_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D013_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D013_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D013_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D013_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D013_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D013_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D013",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D013_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D013_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D013_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D014_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D014_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D014_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D014_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D014_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D014_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D014",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D014_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D014_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D014_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D015_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D015_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D015_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D015_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D015_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D015_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D015",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D015_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D015_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D015_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D016_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D016_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D016_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D016_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D016_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D016_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D016",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D016_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D016_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D016_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D017_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D017_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D017_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D017_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D017_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D017_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D017",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D017_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D017_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D017_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D018_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D018_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D018_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D018_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D018_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D018_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D018",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D018_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D018_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D018_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D019_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D019_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D019_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D019_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D019_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D019_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D019",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D019_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D019_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D019_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D020_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D020_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D020_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D020_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D020_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D020_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D020",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D020_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D020_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D020_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D021_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D021_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D021_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D021_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D021_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D021_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D021",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D021_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D021_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D021_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D022_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D022_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D022_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D022_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D022_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D022_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D022",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D022_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D022_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D022_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D023_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D023_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D023_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D023_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D023_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D023_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D023",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D023_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D023_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D023_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "SP",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D024_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D024_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D024_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8101,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "SP",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D024_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D024_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D024_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8102,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "SP",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "DTT",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D024",
+      "error": null,
+      "policy": "ECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D024_a05",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D024_a10",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    },
+    {
+      "context": "D024_a15",
+      "error": null,
+      "policy": "TECO",
+      "seed": 8103,
+      "valid": true
+    }
+  ],
+  "runs": 432,
+  "utc": "2026-09-19T21:41:47.490842+00:00",
+  "valid": 432,
+  "wall_s": 258.384115501
+}

@@ -1,0 +1,812 @@
+{
+ "batch": "extension_replay_D014_20261128T232323Z",
+ "reproduced": true,
+ "worst_abs_diff_summary_and_csv": 0.0,
+ "runs": {
+  "D014__s8101__SP": {
+   "primary.n": {
+    "replay": 611,
+    "historical": 611,
+    "abs_diff": 0
+   },
+   "primary.time_s": {
+    "replay": 423.2945990180033,
+    "historical": 423.2945990180033,
+    "abs_diff": 0.0
+   },
+   "primary.co2_g": {
+    "replay": 1193.5987409136178,
+    "historical": 1193.5987409136178,
+    "abs_diff": 0.0
+   },
+   "primary.p95_s": {
+    "replay": 487.0,
+    "historical": 487.0,
+    "abs_diff": 0.0
+   },
+   "primary.insertion_mean_s": {
+    "replay": 0.3322422258592471,
+    "historical": 0.3322422258592471,
+    "abs_diff": 0.0
+   },
+   "primary.insertion_max_s": {
+    "replay": 4.0,
+    "historical": 4.0,
+    "abs_diff": 0.0
+   },
+   "primary.co2_total_g": {
+    "replay": 729288.8306982205,
+    "historical": 729288.8306982205,
+    "abs_diff": 0.0
+   },
+   "primary.journey_total_s": {
+    "replay": 258633.0,
+    "historical": 258633.0,
+    "abs_diff": 0.0
+   },
+   "primary.waiting_mean_s": {
+    "replay": 152.87561374795416,
+    "historical": 152.87561374795416,
+    "abs_diff": 0.0
+   },
+   "background.n": {
+    "replay": 378,
+    "historical": 378,
+    "abs_diff": 0
+   },
+   "background.time_s": {
+    "replay": 246.98677248677248,
+    "historical": 246.98677248677248,
+    "abs_diff": 0.0
+   },
+   "background.co2_g": {
+    "replay": 607.6499770611385,
+    "historical": 607.6499770611385,
+    "abs_diff": 0.0
+   },
+   "background.p95_s": {
+    "replay": 273.0,
+    "historical": 273.0,
+    "abs_diff": 0.0
+   },
+   "background.insertion_mean_s": {
+    "replay": 0.03439153439153439,
+    "historical": 0.03439153439153439,
+    "abs_diff": 0.0
+   },
+   "background.insertion_max_s": {
+    "replay": 1.0,
+    "historical": 1.0,
+    "abs_diff": 0.0
+   },
+   "background.co2_total_g": {
+    "replay": 229691.69132911038,
+    "historical": 229691.69132911038,
+    "abs_diff": 0.0
+   },
+   "background.journey_total_s": {
+    "replay": 93361.0,
+    "historical": 93361.0,
+    "abs_diff": 0.0
+   },
+   "background.waiting_mean_s": {
+    "replay": 72.3994708994709,
+    "historical": 72.3994708994709,
+    "abs_diff": 0.0
+   },
+   "network_cohort.n": {
+    "replay": 989,
+    "historical": 989,
+    "abs_diff": 0
+   },
+   "network_cohort.time_s": {
+    "replay": 355.90899898887767,
+    "historical": 355.90899898887767,
+    "abs_diff": 0.0
+   },
+   "network_cohort.co2_g": {
+    "replay": 969.6466350124681,
+    "historical": 969.6466350124681,
+    "abs_diff": 0.0
+   },
+   "network_cohort.p95_s": {
+    "replay": 484.0,
+    "historical": 484.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.insertion_mean_s": {
+    "replay": 0.21840242669362994,
+    "historical": 0.21840242669362994,
+    "abs_diff": 0.0
+   },
+   "network_cohort.insertion_max_s": {
+    "replay": 4.0,
+    "historical": 4.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.co2_total_g": {
+    "replay": 958980.5220273309,
+    "historical": 958980.5220273309,
+    "abs_diff": 0.0
+   },
+   "network_cohort.journey_total_s": {
+    "replay": 351994.0,
+    "historical": 351994.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.waiting_mean_s": {
+    "replay": 122.11729019211324,
+    "historical": 122.11729019211324,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.n": {
+    "replay": 1345,
+    "historical": 1345,
+    "abs_diff": 0
+   },
+   "all_vehicles.time_s": {
+    "replay": 341.6349442379182,
+    "historical": 341.6349442379182,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.co2_g": {
+    "replay": 921.2931950775305,
+    "historical": 921.2931950775305,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.p95_s": {
+    "replay": 480.79999999999995,
+    "historical": 480.79999999999995,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.insertion_mean_s": {
+    "replay": 0.2617100371747212,
+    "historical": 0.2617100371747212,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.insertion_max_s": {
+    "replay": 6.0,
+    "historical": 6.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.co2_total_g": {
+    "replay": 1239139.3473792786,
+    "historical": 1239139.3473792786,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.journey_total_s": {
+    "replay": 459499.0,
+    "historical": 459499.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.waiting_mean_s": {
+    "replay": 108.85650557620818,
+    "historical": 108.85650557620818,
+    "abs_diff": 0.0
+   },
+   "valid": {
+    "replay": true,
+    "historical": true,
+    "equal": true
+   },
+   "teleports": {
+    "replay": 0,
+    "historical": 0,
+    "equal": true
+   },
+   "collisions": {
+    "replay": 0,
+    "historical": 0,
+    "equal": true
+   },
+   "all_requests": {
+    "replay": 1345,
+    "historical": 1345,
+    "equal": true
+   },
+   "all_completed": {
+    "replay": 1345,
+    "historical": 1345,
+    "equal": true
+   },
+   "demand_sha256": {
+    "replay": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+    "historical": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+    "equal": true
+   },
+   "route_counts": {
+    "replay": {
+     "P01": 611
+    },
+    "historical": {
+     "P01": 611
+    },
+    "equal": true
+   },
+   "missing": {
+    "replay": 0,
+    "historical": 0
+   },
+   "observer.mass_relative_error": {
+    "replay": 0.0012111445670263074,
+    "historical": 0.0012111445670263074
+   },
+   "observer.max_formula_relative_error": {
+    "replay": 6.94499907908663e-07,
+    "historical": 6.94499907908663e-07
+   },
+   "canonical_csv": {
+    "n": {
+     "replay": 611,
+     "csv": 611.0,
+     "abs_diff": 0.0
+    },
+    "time_s": {
+     "replay": 423.2945990180033,
+     "csv": 423.2945990180033,
+     "abs_diff": 0.0
+    },
+    "co2_g": {
+     "replay": 1193.5987409136178,
+     "csv": 1193.5987409136178,
+     "abs_diff": 0.0
+    },
+    "p95_s": {
+     "replay": 487.0,
+     "csv": 487.0,
+     "abs_diff": 0.0
+    },
+    "insertion_s": {
+     "replay": 0.3322422258592471,
+     "csv": 0.3322422258592471,
+     "abs_diff": 0.0
+    }
+   },
+   "trips": {
+    "same_ids": true,
+    "same_routes": true,
+    "max_abs_diff_journey_co2_insertion": 0.0
+   }
+  },
+  "D014__s8101__DTT": {
+   "primary.n": {
+    "replay": 611,
+    "historical": 611,
+    "abs_diff": 0
+   },
+   "primary.time_s": {
+    "replay": 426.18657937806876,
+    "historical": 426.18657937806876,
+    "abs_diff": 0.0
+   },
+   "primary.co2_g": {
+    "replay": 1122.7014383744122,
+    "historical": 1122.7014383744122,
+    "abs_diff": 0.0
+   },
+   "primary.p95_s": {
+    "replay": 822.0,
+    "historical": 822.0,
+    "abs_diff": 0.0
+   },
+   "primary.insertion_mean_s": {
+    "replay": 0.3322422258592471,
+    "historical": 0.3322422258592471,
+    "abs_diff": 0.0
+   },
+   "primary.insertion_max_s": {
+    "replay": 4.0,
+    "historical": 4.0,
+    "abs_diff": 0.0
+   },
+   "primary.co2_total_g": {
+    "replay": 685970.5788467658,
+    "historical": 685970.5788467658,
+    "abs_diff": 0.0
+   },
+   "primary.journey_total_s": {
+    "replay": 260400.0,
+    "historical": 260400.0,
+    "abs_diff": 0.0
+   },
+   "primary.waiting_mean_s": {
+    "replay": 139.911620294599,
+    "historical": 139.911620294599,
+    "abs_diff": 0.0
+   },
+   "background.n": {
+    "replay": 378,
+    "historical": 378,
+    "abs_diff": 0
+   },
+   "background.time_s": {
+    "replay": 246.98677248677248,
+    "historical": 246.98677248677248,
+    "abs_diff": 0.0
+   },
+   "background.co2_g": {
+    "replay": 607.6499770611385,
+    "historical": 607.6499770611385,
+    "abs_diff": 0.0
+   },
+   "background.p95_s": {
+    "replay": 273.0,
+    "historical": 273.0,
+    "abs_diff": 0.0
+   },
+   "background.insertion_mean_s": {
+    "replay": 0.03439153439153439,
+    "historical": 0.03439153439153439,
+    "abs_diff": 0.0
+   },
+   "background.insertion_max_s": {
+    "replay": 1.0,
+    "historical": 1.0,
+    "abs_diff": 0.0
+   },
+   "background.co2_total_g": {
+    "replay": 229691.69132911038,
+    "historical": 229691.69132911038,
+    "abs_diff": 0.0
+   },
+   "background.journey_total_s": {
+    "replay": 93361.0,
+    "historical": 93361.0,
+    "abs_diff": 0.0
+   },
+   "background.waiting_mean_s": {
+    "replay": 72.3994708994709,
+    "historical": 72.3994708994709,
+    "abs_diff": 0.0
+   },
+   "network_cohort.n": {
+    "replay": 989,
+    "historical": 989,
+    "abs_diff": 0
+   },
+   "network_cohort.time_s": {
+    "replay": 357.69565217391306,
+    "historical": 357.69565217391306,
+    "abs_diff": 0.0
+   },
+   "network_cohort.co2_g": {
+    "replay": 925.8465825843035,
+    "historical": 925.8465825843035,
+    "abs_diff": 0.0
+   },
+   "network_cohort.p95_s": {
+    "replay": 775.5999999999999,
+    "historical": 775.5999999999999,
+    "abs_diff": 0.0
+   },
+   "network_cohort.insertion_mean_s": {
+    "replay": 0.21840242669362994,
+    "historical": 0.21840242669362994,
+    "abs_diff": 0.0
+   },
+   "network_cohort.insertion_max_s": {
+    "replay": 4.0,
+    "historical": 4.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.co2_total_g": {
+    "replay": 915662.2701758762,
+    "historical": 915662.2701758762,
+    "abs_diff": 0.0
+   },
+   "network_cohort.journey_total_s": {
+    "replay": 353761.0,
+    "historical": 353761.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.waiting_mean_s": {
+    "replay": 114.108190091001,
+    "historical": 114.108190091001,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.n": {
+    "replay": 1345,
+    "historical": 1345,
+    "abs_diff": 0
+   },
+   "all_vehicles.time_s": {
+    "replay": 342.94869888475836,
+    "historical": 342.94869888475836,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.co2_g": {
+    "replay": 889.0863163775643,
+    "historical": 889.0863163775643,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.p95_s": {
+    "replay": 703.9999999999998,
+    "historical": 703.9999999999998,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.insertion_mean_s": {
+    "replay": 0.2617100371747212,
+    "historical": 0.2617100371747212,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.insertion_max_s": {
+    "replay": 6.0,
+    "historical": 6.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.co2_total_g": {
+    "replay": 1195821.095527824,
+    "historical": 1195821.095527824,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.journey_total_s": {
+    "replay": 461266.0,
+    "historical": 461266.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.waiting_mean_s": {
+    "replay": 102.96728624535316,
+    "historical": 102.96728624535316,
+    "abs_diff": 0.0
+   },
+   "valid": {
+    "replay": true,
+    "historical": true,
+    "equal": true
+   },
+   "teleports": {
+    "replay": 0,
+    "historical": 0,
+    "equal": true
+   },
+   "collisions": {
+    "replay": 0,
+    "historical": 0,
+    "equal": true
+   },
+   "all_requests": {
+    "replay": 1345,
+    "historical": 1345,
+    "equal": true
+   },
+   "all_completed": {
+    "replay": 1345,
+    "historical": 1345,
+    "equal": true
+   },
+   "demand_sha256": {
+    "replay": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+    "historical": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+    "equal": true
+   },
+   "route_counts": {
+    "replay": {
+     "P01": 338,
+     "P19": 182,
+     "P29": 91
+    },
+    "historical": {
+     "P01": 338,
+     "P19": 182,
+     "P29": 91
+    },
+    "equal": true
+   },
+   "missing": {
+    "replay": 0,
+    "historical": 0
+   },
+   "observer.mass_relative_error": {
+    "replay": 0.0012207289164111953,
+    "historical": 0.0012207289164111953
+   },
+   "observer.max_formula_relative_error": {
+    "replay": 6.94499907908663e-07,
+    "historical": 6.94499907908663e-07
+   },
+   "canonical_csv": {
+    "n": {
+     "replay": 611,
+     "csv": 611.0,
+     "abs_diff": 0.0
+    },
+    "time_s": {
+     "replay": 426.18657937806876,
+     "csv": 426.18657937806876,
+     "abs_diff": 0.0
+    },
+    "co2_g": {
+     "replay": 1122.7014383744122,
+     "csv": 1122.7014383744122,
+     "abs_diff": 0.0
+    },
+    "p95_s": {
+     "replay": 822.0,
+     "csv": 822.0,
+     "abs_diff": 0.0
+    },
+    "insertion_s": {
+     "replay": 0.3322422258592471,
+     "csv": 0.3322422258592471,
+     "abs_diff": 0.0
+    }
+   },
+   "trips": {
+    "same_ids": true,
+    "same_routes": true,
+    "max_abs_diff_journey_co2_insertion": 0.0
+   }
+  },
+  "D014_a10__s8101__TECO": {
+   "primary.n": {
+    "replay": 611,
+    "historical": 611,
+    "abs_diff": 0
+   },
+   "primary.time_s": {
+    "replay": 363.51227495908347,
+    "historical": 363.51227495908347,
+    "abs_diff": 0.0
+   },
+   "primary.co2_g": {
+    "replay": 970.9383140392359,
+    "historical": 970.9383140392359,
+    "abs_diff": 0.0
+   },
+   "primary.p95_s": {
+    "replay": 657.5,
+    "historical": 657.5,
+    "abs_diff": 0.0
+   },
+   "primary.insertion_mean_s": {
+    "replay": 0.3322422258592471,
+    "historical": 0.3322422258592471,
+    "abs_diff": 0.0
+   },
+   "primary.insertion_max_s": {
+    "replay": 4.0,
+    "historical": 4.0,
+    "abs_diff": 0.0
+   },
+   "primary.co2_total_g": {
+    "replay": 593243.3098779732,
+    "historical": 593243.3098779732,
+    "abs_diff": 0.0
+   },
+   "primary.journey_total_s": {
+    "replay": 222106.0,
+    "historical": 222106.0,
+    "abs_diff": 0.0
+   },
+   "primary.waiting_mean_s": {
+    "replay": 96.0114566284779,
+    "historical": 96.0114566284779,
+    "abs_diff": 0.0
+   },
+   "background.n": {
+    "replay": 378,
+    "historical": 378,
+    "abs_diff": 0
+   },
+   "background.time_s": {
+    "replay": 254.05555555555554,
+    "historical": 254.05555555555554,
+    "abs_diff": 0.0
+   },
+   "background.co2_g": {
+    "replay": 626.9551690978521,
+    "historical": 626.9551690978521,
+    "abs_diff": 0.0
+   },
+   "background.p95_s": {
+    "replay": 315.44999999999993,
+    "historical": 315.44999999999993,
+    "abs_diff": 0.0
+   },
+   "background.insertion_mean_s": {
+    "replay": 0.03439153439153439,
+    "historical": 0.03439153439153439,
+    "abs_diff": 0.0
+   },
+   "background.insertion_max_s": {
+    "replay": 1.0,
+    "historical": 1.0,
+    "abs_diff": 0.0
+   },
+   "background.co2_total_g": {
+    "replay": 236989.05391898812,
+    "historical": 236989.05391898812,
+    "abs_diff": 0.0
+   },
+   "background.journey_total_s": {
+    "replay": 96033.0,
+    "historical": 96033.0,
+    "abs_diff": 0.0
+   },
+   "background.waiting_mean_s": {
+    "replay": 78.5952380952381,
+    "historical": 78.5952380952381,
+    "abs_diff": 0.0
+   },
+   "network_cohort.n": {
+    "replay": 989,
+    "historical": 989,
+    "abs_diff": 0
+   },
+   "network_cohort.time_s": {
+    "replay": 321.6774519716886,
+    "historical": 321.6774519716886,
+    "abs_diff": 0.0
+   },
+   "network_cohort.co2_g": {
+    "replay": 839.4664952446525,
+    "historical": 839.4664952446525,
+    "abs_diff": 0.0
+   },
+   "network_cohort.p95_s": {
+    "replay": 604.0,
+    "historical": 604.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.insertion_mean_s": {
+    "replay": 0.21840242669362994,
+    "historical": 0.21840242669362994,
+    "abs_diff": 0.0
+   },
+   "network_cohort.insertion_max_s": {
+    "replay": 4.0,
+    "historical": 4.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.co2_total_g": {
+    "replay": 830232.3637969613,
+    "historical": 830232.3637969613,
+    "abs_diff": 0.0
+   },
+   "network_cohort.journey_total_s": {
+    "replay": 318139.0,
+    "historical": 318139.0,
+    "abs_diff": 0.0
+   },
+   "network_cohort.waiting_mean_s": {
+    "replay": 89.35490394337715,
+    "historical": 89.35490394337715,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.n": {
+    "replay": 1345,
+    "historical": 1345,
+    "abs_diff": 0
+   },
+   "all_vehicles.time_s": {
+    "replay": 316.4639405204461,
+    "historical": 316.4639405204461,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.co2_g": {
+    "replay": 825.5696573597836,
+    "historical": 825.5696573597836,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.p95_s": {
+    "replay": 536.0,
+    "historical": 536.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.insertion_mean_s": {
+    "replay": 0.2617100371747212,
+    "historical": 0.2617100371747212,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.insertion_max_s": {
+    "replay": 6.0,
+    "historical": 6.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.co2_total_g": {
+    "replay": 1110391.189148909,
+    "historical": 1110391.189148909,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.journey_total_s": {
+    "replay": 425644.0,
+    "historical": 425644.0,
+    "abs_diff": 0.0
+   },
+   "all_vehicles.waiting_mean_s": {
+    "replay": 84.76579925650557,
+    "historical": 84.76579925650557,
+    "abs_diff": 0.0
+   },
+   "valid": {
+    "replay": true,
+    "historical": true,
+    "equal": true
+   },
+   "teleports": {
+    "replay": 0,
+    "historical": 0,
+    "equal": true
+   },
+   "collisions": {
+    "replay": 0,
+    "historical": 0,
+    "equal": true
+   },
+   "all_requests": {
+    "replay": 1345,
+    "historical": 1345,
+    "equal": true
+   },
+   "all_completed": {
+    "replay": 1345,
+    "historical": 1345,
+    "equal": true
+   },
+   "demand_sha256": {
+    "replay": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+    "historical": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+    "equal": true
+   },
+   "route_counts": {
+    "replay": {
+     "P01": 462,
+     "P09": 20,
+     "P19": 104,
+     "P27": 25
+    },
+    "historical": {
+     "P01": 462,
+     "P09": 20,
+     "P19": 104,
+     "P27": 25
+    },
+    "equal": true
+   },
+   "missing": {
+    "replay": 0,
+    "historical": 0
+   },
+   "observer.mass_relative_error": {
+    "replay": 0.0013275956996416827,
+    "historical": 0.0013275956996416827
+   },
+   "observer.max_formula_relative_error": {
+    "replay": 6.94499907908663e-07,
+    "historical": 6.94499907908663e-07
+   },
+   "canonical_csv": {
+    "n": {
+     "replay": 611,
+     "csv": 611.0,
+     "abs_diff": 0.0
+    },
+    "time_s": {
+     "replay": 363.51227495908347,
+     "csv": 363.51227495908347,
+     "abs_diff": 0.0
+    },
+    "co2_g": {
+     "replay": 970.9383140392359,
+     "csv": 970.9383140392359,
+     "abs_diff": 0.0
+    },
+    "p95_s": {
+     "replay": 657.5,
+     "csv": 657.5,
+     "abs_diff": 0.0
+    },
+    "insertion_s": {
+     "replay": 0.3322422258592471,
+     "csv": 0.3322422258592471,
+     "abs_diff": 0.0
+    }
+   },
+   "trips": {
+    "same_ids": true,
+    "same_routes": true,
+    "max_abs_diff_journey_co2_insertion": 0.0
+   }
+  }
+ }
+}

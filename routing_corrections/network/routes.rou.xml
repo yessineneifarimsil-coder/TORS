@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="DEFAULT_VEHTYPE" accel="2.6" decel="4.5" emergencyDecel="9" sigma="0" tau="1" length="5" minGap="2.5" maxSpeed="30" speedFactor="1" speedDev="0" emissionClass="HBEFA3/PC_G_EU4" carFollowModel="Krauss" />
+  <route id="P01" edges="source C0_C1 C1_CR CR_C2 C2_C3 sink" />
+  <route id="P02" edges="source C0_C1 C1_CR CR_C2 C2_L2 L2_L3 L3_C3 sink" />
+  <route id="P03" edges="source C0_C1 C1_CR CR_C2 C2_U2 U2_U3 U3_C3 sink" />
+  <route id="P04" edges="source C0_C1 C1_L1 L1_LR LR_L2 L2_C2 C2_C3 sink" />
+  <route id="P05" edges="source C0_C1 C1_L1 L1_LR LR_L2 L2_C2 C2_U2 U2_U3 U3_C3 sink" />
+  <route id="P06" edges="source C0_C1 C1_L1 L1_LR LR_L2 L2_L3 L3_C3 sink" />
+  <route id="P07" edges="source C0_C1 C1_U1 U1_UR UR_U2 U2_C2 C2_C3 sink" />
+  <route id="P08" edges="source C0_C1 C1_U1 U1_UR UR_U2 U2_C2 C2_L2 L2_L3 L3_C3 sink" />
+  <route id="P09" edges="source C0_C1 C1_U1 U1_UR UR_U2 U2_U3 U3_C3 sink" />
+  <route id="P10" edges="source C0_L0 L0_L1 L1_C1 C1_CR CR_C2 C2_C3 sink" />
+  <route id="P11" edges="source C0_L0 L0_L1 L1_C1 C1_CR CR_C2 C2_L2 L2_L3 L3_C3 sink" />
+  <route id="P12" edges="source C0_L0 L0_L1 L1_C1 C1_CR CR_C2 C2_U2 U2_U3 U3_C3 sink" />
+  <route id="P13" edges="source C0_L0 L0_L1 L1_C1 C1_U1 U1_UR UR_U2 U2_C2 C2_C3 sink" />
+  <route id="P14" edges="source C0_L0 L0_L1 L1_C1 C1_U1 U1_UR UR_U2 U2_C2 C2_L2 L2_L3 L3_C3 sink" />
+  <route id="P15" edges="source C0_L0 L0_L1 L1_C1 C1_U1 U1_UR UR_U2 U2_U3 U3_C3 sink" />
+  <route id="P16" edges="source C0_L0 L0_L1 L1_LR LR_L2 L2_C2 C2_C1 C1_U1 U1_UR UR_U2 U2_U3 U3_C3 sink" />
+  <route id="P17" edges="source C0_L0 L0_L1 L1_LR LR_L2 L2_C2 C2_C3 sink" />
+  <route id="P18" edges="source C0_L0 L0_L1 L1_LR LR_L2 L2_C2 C2_U2 U2_U3 U3_C3 sink" />
+  <route id="P19" edges="source C0_L0 L0_L1 L1_LR LR_L2 L2_L3 L3_C3 sink" />
+  <route id="P20" edges="source C0_U0 U0_U1 U1_C1 C1_CR CR_C2 C2_C3 sink" />
+  <route id="P21" edges="source C0_U0 U0_U1 U1_C1 C1_CR CR_C2 C2_L2 L2_L3 L3_C3 sink" />
+  <route id="P22" edges="source C0_U0 U0_U1 U1_C1 C1_CR CR_C2 C2_U2 U2_U3 U3_C3 sink" />
+  <route id="P23" edges="source C0_U0 U0_U1 U1_C1 C1_L1 L1_LR LR_L2 L2_C2 C2_C3 sink" />
+  <route id="P24" edges="source C0_U0 U0_U1 U1_C1 C1_L1 L1_LR LR_L2 L2_C2 C2_U2 U2_U3 U3_C3 sink" />
+  <route id="P25" edges="source C0_U0 U0_U1 U1_C1 C1_L1 L1_LR LR_L2 L2_L3 L3_C3 sink" />
+  <route id="P26" edges="source C0_U0 U0_U1 U1_UR UR_U2 U2_C2 C2_C1 C1_L1 L1_LR LR_L2 L2_L3 L3_C3 sink" />
+  <route id="P27" edges="source C0_U0 U0_U1 U1_UR UR_U2 U2_C2 C2_C3 sink" />
+  <route id="P28" edges="source C0_U0 U0_U1 U1_UR UR_U2 U2_C2 C2_L2 L2_L3 L3_C3 sink" />
+  <route id="P29" edges="source C0_U0 U0_U1 U1_UR UR_U2 U2_U3 U3_C3 sink" />
+  <route id="NS1" edges="N1_U1 U1_C1 C1_L1 L1_S1" />
+  <route id="SN1" edges="S1_L1 L1_C1 C1_U1 U1_N1" />
+  <route id="NS2" edges="N2_U2 U2_C2 C2_L2 L2_S2" />
+  <route id="SN2" edges="S2_L2 L2_C2 C2_U2 U2_N2" />
+</routes>

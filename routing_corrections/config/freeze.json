@@ -1,0 +1,25 @@
+{
+  "execution_revision": 3,
+  "gate_sha256": "fbc077673a71e4a079d7f52a851df769651f882dbca7a55c17c7e696bf51379e",
+  "hashes": {
+    "config/contexts.json": "2386df1656bcde51dc0ac3d070501c3de320a4515ee6816060850204b335b14c",
+    "config/protocol.json": "35d90fd1438ad72f50332b36a62321caf845c6bfec952426e2ee165a58b4febf",
+    "network/metadata.json": "d91a102cda7bfaf3c801551b91782d3d327f83ff5e3b5ae90f0ebea3fcd13e81",
+    "network/network.net.xml": "5539033a7aa9a5c9877f875f0a1396d728221761ec260275347e88cfc5554936",
+    "network/routes.json": "00aca59dbef9778a033cdbcdc65a003ae91aeeab3b02e01c1c7578bba3f19bd7",
+    "network/routes.rou.xml": "49c0537a8e2134a1bcc06ec910d2f7ac1cad1dec4f0a0f977eedc0b3a563c7c2",
+    "run.py": "d6473afaec8566d1ba566711a0fe427030affdb537285f089ea2585d30b4033e",
+    "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/common.py": "7fc043db566c35f0636ed434030404bd97ac9ffee8e8f2f61aafe9ba111cdb76",
+    "src/demand.py": "4a9bcee0e9bed6275888626d3a3caf21e3dc0e0a4ea4626a23b822417d0d2cdf",
+    "src/design.py": "75a4e200e83dc6941bbb76cf1375429cbdf99d6e0b43c76d2ba12a234eaf2287",
+    "src/network.py": "5c6166acd1a071daaacebbd874ea5fec54951d52bf2eb02f620ac856df1fcd3b",
+    "src/observer.py": "491a196fd312985469f54ee76bcf19bb290de3583e9c9ad2596713b20b845740",
+    "src/simulation.py": "78143b3bac8626cdbccee6728b462ac0634c7cd20b1a7d4def11e2bcc230fa7f"
+  },
+  "python": "3.12.14",
+  "status": "FROZEN after engineering before main outcomes",
+  "sumo": "Eclipse SUMO sumo 1.25.0",
+  "system": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "utc": "2026-09-16T14:07:53.423987+00:00"
+}

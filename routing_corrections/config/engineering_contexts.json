@@ -1,0 +1,218 @@
+[
+  {
+    "bg": 200,
+    "id": "E001",
+    "location": "None",
+    "q": 720,
+    "ratio": 1.0,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E002",
+    "location": "None",
+    "q": 720,
+    "ratio": 1.0,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E003",
+    "location": "U",
+    "q": 720,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E004",
+    "location": "U",
+    "q": 720,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E005",
+    "location": "C",
+    "q": 720,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E006",
+    "location": "C",
+    "q": 720,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E007",
+    "location": "L",
+    "q": 720,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E008",
+    "location": "L",
+    "q": 720,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E009",
+    "location": "None",
+    "q": 1200,
+    "ratio": 1.0,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E010",
+    "location": "None",
+    "q": 1200,
+    "ratio": 1.0,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E011",
+    "location": "U",
+    "q": 1200,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E012",
+    "location": "U",
+    "q": 1200,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E013",
+    "location": "C",
+    "q": 1200,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E014",
+    "location": "C",
+    "q": 1200,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E015",
+    "location": "L",
+    "q": 1200,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E016",
+    "location": "L",
+    "q": 1200,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E017",
+    "location": "None",
+    "q": 1680,
+    "ratio": 1.0,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E018",
+    "location": "None",
+    "q": 1680,
+    "ratio": 1.0,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E019",
+    "location": "U",
+    "q": 1680,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E020",
+    "location": "U",
+    "q": 1680,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E021",
+    "location": "C",
+    "q": 1680,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E022",
+    "location": "C",
+    "q": 1680,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E023",
+    "location": "L",
+    "q": 1680,
+    "ratio": 0.35,
+    "signal": "Balanced",
+    "split": "engineering"
+  },
+  {
+    "bg": 200,
+    "id": "E024",
+    "location": "L",
+    "q": 1680,
+    "ratio": 0.35,
+    "signal": "Arterial",
+    "split": "engineering"
+  }
+]

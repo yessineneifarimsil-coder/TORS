@@ -1,13 +1,20 @@
 """Section 4: freeze the selectors on the 24 historical contexts BEFORE any new simulation is observed.
-Input: frozen/historical_runs_local_copy.csv (copy of routing_regime_study/analysis/runs.csv; its correspondence
-with the archived analysis/development_runs.csv is NOT established, see BLOCKED.md). Output: frozen/predictions.json."""
-import csv, datetime, hashlib, json, os, statistics as st
+Input: canonical ../routing_corrections/analysis/development_runs.csv (SHA-256 352047...c215). Run in the pinned
+environment (Python 3.12.14, NumPy 2.3.5, scikit-learn 1.8.0). Output: frozen/predictions.json, compared with
+inputs_package/verification/predictions_archive.csv."""
+import csv, datetime, hashlib, json, os, statistics as st, sys
 import numpy as np, sklearn
 from sklearn.tree import DecisionTreeRegressor
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-src = os.path.join(H, "frozen", "historical_runs_local_copy.csv")
+src = os.path.join(os.path.dirname(H), "routing_corrections", "analysis", "development_runs.csv")
+EXPECTED = "352047846021381db597e6e74dbe30201cfbfe50c6b4920f14c6016963e6c215"
+assert hashlib.sha256(open(src, "rb").read()).hexdigest() == EXPECTED, "canonical table hash mismatch"
 POL, RES = ["SP", "DTT", "TECO10"], ["None", "U", "C", "L"]
-rows = [r for r in csv.DictReader(open(src)) if r["policy"] in POL]
+rows = []
+for r in csv.DictReader(open(src)):
+    if r["setting"] in POL:
+        rows.append(dict(ctx=r["context"], policy=r["setting"], seed=r["seed"], demand=r["q"], restr=r["location"],
+                         signal=r["signal"], time=r["time_s"], co2=r["co2_g"]))
 assert len(rows) == 216, len(rows)
 g = {}
 for r in rows:
@@ -48,9 +55,9 @@ out = dict(created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(ti
            note="Frozen before any extension simulation was run; none has been run.",
            input=dict(file=os.path.relpath(src, H), sha256=hashlib.sha256(open(src, "rb").read()).hexdigest(),
                       archived_development_runs_sha256_expected="352047846021381db597e6e74dbe30201cfbfe50c6b4920f14c6016963e6c215",
-                      correspondence_with_archive="NOT ESTABLISHED (archive not available)"),
+                      reduced_table_sha256_1b51699f_matches_canonical="yes, 432/432 (inputs_package/verification)"),
            versions=dict(numpy=np.__version__, sklearn=sklearn.__version__,
-                         sklearn_archived="1.8.0 (installed version differs)"),
+                         python=sys.version.split()[0], python_path=sys.executable),
            references=dict(Tref=Tref, CO2ref=Eref), fixed_policy=fixed,
            simple_rule_cells={f"{s}|{['<=960','(960,1440]','>1440'][k]}": p for (s, k), p in cell.items()},
            predictions=new)
@@ -59,3 +66,14 @@ for s in ("Balanced", "Arterial"):
     sel = [e for e in new if e["signal"] == s]
     print(s, {m: sorted({e[m] for e in sel}) for m in ("R2", "R4_SP_DTT", "R4_full", "simple_rule3")})
 print("fixed:", fixed, "| cells:", out["simple_rule_cells"])
+
+arch = list(csv.DictReader(open(os.path.join(H, "inputs_package", "verification", "predictions_archive.csv"))))
+mis = []
+for a in arch:
+    e = [x for x in new if x["demand"] == int(a["demand_veh_h"]) and x["restr"] == a["location"] and x["signal"] == a["signal"]][0]
+    for k_new, k_arch in (("fixed", "fixed"), ("R2", "R2"), ("R4_SP_DTT", "R4_SP_DTT"), ("R4_full", "R4_full"), ("simple_rule3", "simple_three")):
+        if e[k_new] != a[k_arch]:
+            mis.append((e["context"], k_new, e[k_new], a[k_arch]))
+out["comparison_with_predictions_archive"] = dict(cases=len(arch), mismatches=mis)
+json.dump(out, open(os.path.join(H, "frozen", "predictions.json"), "w"), indent=1)
+print("archive comparison:", len(arch), "cases,", len(mis), "mismatches")

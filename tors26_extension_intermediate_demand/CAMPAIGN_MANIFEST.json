@@ -1,0 +1,85 @@
+{
+ "created_utc": "2026-11-28T23:26:13+00:00",
+ "environment": {
+  "python": "3.12.14",
+  "python_path": "/home/user/venv_tors26/bin/python",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "sumo": "SUMO 1.25.0"
+ },
+ "inputs": {
+  "development_runs_csv": "352047846021381db597e6e74dbe30201cfbfe50c6b4920f14c6016963e6c215",
+  "network": "5539033a7aa9a5c9877f875f0a1396d728221761ec260275347e88cfc5554936",
+  "code": {
+   "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "src/common.py": "7fc043db566c35f0636ed434030404bd97ac9ffee8e8f2f61aafe9ba111cdb76",
+   "src/demand.py": "4a9bcee0e9bed6275888626d3a3caf21e3dc0e0a4ea4626a23b822417d0d2cdf",
+   "src/design.py": "75a4e200e83dc6941bbb76cf1375429cbdf99d6e0b43c76d2ba12a234eaf2287",
+   "src/network.py": "5c6166acd1a071daaacebbd874ea5fec54951d52bf2eb02f620ac856df1fcd3b",
+   "src/observer.py": "491a196fd312985469f54ee76bcf19bb290de3583e9c9ad2596713b20b845740",
+   "src/simulation.py": "ec0930da9ccf9724be3bb9228e64ba793e864348dbefa3ac7c566641f40d7e61"
+  },
+  "protocol": "35d90fd1438ad72f50332b36a62321caf845c6bfec952426e2ee165a58b4febf",
+  "demand_manifests": {
+   "q1080_b200_s8201.json": "ab3e97dab44bc6a48bb7a12f58ee4bad84f9ba23df7e2c2c754b5464b50eec99",
+   "q1080_b200_s8202.json": "9888ca1a5f4bfa217460a409e7a94773c504940aaa4656cddf5c05206cbf1768",
+   "q1080_b200_s8203.json": "c557c3516c5a6a71a0e788e671c828d9f704f1458999553d3a4b071fbd4d2293",
+   "q1200_b200_s8101.json": "139155735fa4e9f9c5822d7460d6e3c973d6141f923c07c2cfdfea4938abdf53",
+   "q1320_b200_s8201.json": "41abbd94dfb1cc1a68b3554425ca171c9fc98d61ad53ba436bde6533f36c0636",
+   "q1320_b200_s8202.json": "6a8b5cce5a09c464afd6ae4893c0797de4850fc19aa33a137f86c689f07dd765",
+   "q1320_b200_s8203.json": "5486cca1406b18728e20ff75684d0f910bc4bf2eefb90ac4f7900b3bd2d74576"
+  },
+  "package_SHA256SUMS_verified": "76/76"
+ },
+ "frozen_predictions": {
+  "file": "frozen/predictions.json",
+  "sha256": "6cfe8097b9926e83d62ff381e98c41e6bded2eb3e1c491023b81486f342c9d38",
+  "created_utc": "2026-11-28T23:22:56+00:00",
+  "archive_mismatches": 0,
+  "frozen_before_campaign": true
+ },
+ "matrix": {
+  "file": "matrix/matrix_144.csv",
+  "sha256": "c16b0c49fdc78ea940c80af7a3e45221696db1702c0baee4668b17dd63ff17f7",
+  "runs": 144,
+  "contexts": 16,
+  "seeds": [
+   8201,
+   8202,
+   8203
+  ]
+ },
+ "replay_D014": "extension_replay_D014_20261128T232323Z",
+ "replay_reproduced": true,
+ "campaign": {
+  "batch": "extension_intermediate_demand",
+  "validation": {
+   "runs": 144,
+   "validated": 144,
+   "contexts": 16,
+   "seeds": [
+    "8201",
+    "8202",
+    "8203"
+   ],
+   "policies": [
+    "DTT",
+    "SP",
+    "TECO10"
+   ],
+   "paired_blocks": 48,
+   "blocks_with_unequal_cohort": [],
+   "problems": []
+  }
+ },
+ "rerun": [
+  "python scripts/freeze_selectors.py",
+  "python scripts/launch.py --stage replay",
+  "python scripts/compare_replay.py",
+  "python scripts/launch.py --stage campaign --workers 4  # a new --batch name forces fresh runs",
+  "python scripts/validate_runs.py",
+  "python scripts/analyse.py"
+ ]
+}

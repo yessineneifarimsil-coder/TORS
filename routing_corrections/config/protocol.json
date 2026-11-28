@@ -1,0 +1,88 @@
+{
+  "bootstrap": "resample whole repetition-index blocks jointly across contexts and policies; 2000 draws; fixed model/scales; not population CI",
+  "ceiling_s": 9000,
+  "created_utc": "2026-09-16T14:00:30.266859+00:00",
+  "emission_class": "HBEFA3/PC_G_EU4",
+  "engineering_gate": {
+    "collision": 0,
+    "emission_mass_relative_error_max": 0.01,
+    "missing": 0,
+    "native_formula_relative_error_max": 0.0001,
+    "teleport": 0
+  },
+  "near_best_tolerance": 0.02,
+  "observer_window_s": 60,
+  "p95_gate": {
+    "drop_if_all": {
+      "identical_rank_fraction_at_least": 0.95,
+      "spearman_at_least": 0.95,
+      "winner_change_fraction_below": 0.05
+    }
+  },
+  "policies": [
+    "SP",
+    "DTT",
+    "ECO",
+    "TECO"
+  ],
+  "profiles": {
+    "Balanced": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "Environment-heavy": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "Tail-heavy": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "Time-heavy": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "request_end_s": 2400,
+  "restriction_end_s": 1200,
+  "restriction_start_s": 600,
+  "route_assignment": "requested departure; pre-trip; no en-route rerouting",
+  "scales": "equal-weight mean of training context-policy criterion means",
+  "seed_families": {
+    "test": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
+    ],
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ]
+  },
+  "status": "reconstructed protocol v3 before new execution; previous unsaved batch unavailable",
+  "step_s": 1,
+  "time_allowance": 0.1,
+  "tree": {
+    "criterion": "squared_error",
+    "max_depth": 3,
+    "min_samples_leaf": 8,
+    "random_state": 42
+  },
+  "warmup_s": 600
+}

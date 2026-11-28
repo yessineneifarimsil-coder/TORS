@@ -1,0 +1,41 @@
+{
+  "allowances": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "code_hashes": {
+    "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/common.py": "7fc043db566c35f0636ed434030404bd97ac9ffee8e8f2f61aafe9ba111cdb76",
+    "src/demand.py": "4a9bcee0e9bed6275888626d3a3caf21e3dc0e0a4ea4626a23b822417d0d2cdf",
+    "src/design.py": "75a4e200e83dc6941bbb76cf1375429cbdf99d6e0b43c76d2ba12a234eaf2287",
+    "src/network.py": "5c6166acd1a071daaacebbd874ea5fec54951d52bf2eb02f620ac856df1fcd3b",
+    "src/observer.py": "491a196fd312985469f54ee76bcf19bb290de3583e9c9ad2596713b20b845740",
+    "src/simulation.py": "ec0930da9ccf9724be3bb9228e64ba793e864348dbefa3ac7c566641f40d7e61"
+  },
+  "comparison": "same causal observer and paired manifest; TECO allowances are sensitivity settings, not six proposed final policies",
+  "contexts": 24,
+  "gates": {
+    "accounting": "complete cohorts; no collision/teleport; native mass discrepancy <=1%; native estimator algebra error <=1e-4",
+    "headroom": "Development only: report mean/max oracle gap and near-best sweeps 0.01/0.02/0.05 fixed-reference cost units. No economically meaningful threshold is claimed without preferences. No model fitted unless observer gate passes and reproducible non-negligible gaps exist.",
+    "next_stage": "A failed predictive screen triggers MODIFY; do not launch the main matrix or train ML.",
+    "predictive_screen": "Research tolerance, not a literature standard: CO2 WAPE <=25%, absolute signed aggregate bias <=10%, each demand stratum WAPE <=35%. Also compare to causal free-flow default forecast. Passing is necessary, not sufficient; counterfactual route-order validation still needed."
+  },
+  "network_sha256": "5539033a7aa9a5c9877f875f0a1396d728221761ec260275347e88cfc5554936",
+  "routing_settings": 6,
+  "runs": 432,
+  "seeds": [
+    8101,
+    8102,
+    8103
+  ],
+  "status": "DEVELOPMENT ONLY; main run and ML fitting blocked pending scientific gates",
+  "tasks_sha256": "f72a6d5518465b190571526389364b8f52c483e870a96cef9ffa8b9058808c92",
+  "topology": "existing 3x4 engineering candidate, unchanged; not winner-selected",
+  "utc": "2026-09-19T21:37:29.100924+00:00",
+  "validation_targets": [
+    "assigned route predicted CO2 versus realized in-network trip CO2",
+    "assigned route predicted in-network time versus actual duration",
+    "TECO predicted constraint feasibility; realized duration relative to predicted bound, not an unobserved realized-fastest counterfactual"
+  ]
+}

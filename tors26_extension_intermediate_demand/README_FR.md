@@ -1,23 +1,16 @@
 # Extension TORS’26 — demandes intermédiaires (1 080 et 1 320 véh/h)
 
-## État : BLOQUÉ avant le rejeu D014. Aucune simulation n’a été exécutée.
+## État (mis à jour le 2026-11-28) : TERMINÉ
 
-**Composant manquant.** Le projet `routing_corrections` et l’archive `Routing_Research_Reproducibility.zip` sont
-introuvables à tous les endroits cherchés :
-- ce conteneur et le dépôt `TORS` (`development.py`, `src/simulation.py`, `src/demand.py`, `network/`, `config/*.json`, `demand/q1200_b200_s8101.json`, `results/development/` et `analysis/development_runs.csv` sont tous absents) ;
-- votre Google Drive ;
-- les dossiers d’ordinateur partagés (aucun).
+Le blocage précédent est levé : `TORS26_Routing_Corrections_Inputs.zip` contient le projet `routing_corrections/`.
 
-SUMO 1.25.0 est installable ici, mais sans le réseau archivé, le moteur et le générateur de demande, une
-simulation ne serait pas celle du protocole. Je n’en ai donc lancé aucune.
+- **Rejeu D014** (graine 8101, SP/DTT/TECO10) : reproduit à l'identique, écart nul (`results/replay_D014_comparison.md`).
+- **Campagne** : 144 / 144 runs validés (`results/runs_144.csv`, `results/validation_144.json`).
+- **Résultats** : `results/context_table.csv`, `results/paired_sp_teco10.csv`, `results/summary.json`, `figures/fig_sp_teco10_gap.{pdf,png}`.
+- **Synthèse** : `SYNTHESE_FR.md` ; paragraphe d'article : `RESULTS_PARAGRAPH_EN.md` ; manifeste : `CAMPAIGN_MANIFEST.json`.
+- **Gel** refait depuis la table canonique (SHA `3520478…c215`), dans l'environnement épinglé (Python 3.12.14, NumPy 2.3.5, scikit-learn 1.8.0, SUMO 1.25.0). L'ancien gel provisoire est conservé sous `frozen/predictions_provisional_local_copy_2026-11-28.json`.
 
-| Élément | Statut |
-|---|---|
-| Rejeu D014 (graine 8101, SP/DTT/TECO10) | **non exécuté** (réseau, moteur et manifeste absents) |
-| 144 simulations | **0 / 144 validées** |
-| Sélecteurs gelés avant test (section 4) | **fait** : `frozen/predictions.json` |
-| Matrice des 144 runs + liste du rejeu | **faite** : `matrix/` |
-| Lanceur, analyse et figure | **prêts** : `scripts/` (analyse testée sur des données synthétiques non conservées) |
+La section ci-dessous décrit l'état au commit f2da4dd et reste valable pour la méthode.
 
 ## Ce qui a été fait
 

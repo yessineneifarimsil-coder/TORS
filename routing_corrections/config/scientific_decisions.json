@@ -1,0 +1,36 @@
+{
+  "TECO_development_allowances": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "TECO_final_allowance": null,
+  "created_utc": "2026-09-20T16:41:07.983914+00:00",
+  "evidence_namespace": "routing_corrections",
+  "held_out_main_executed": false,
+  "inherited_protocol_scope": "config/protocol.json is the simulation configuration inherited for completed development runs; its old planned three-criterion profiles are NOT the corrected scientific release",
+  "main_released": false,
+  "new_ML_fitted": false,
+  "normalization": "Current development diagnostic references are not final main training references",
+  "primary_criteria": [
+    "time_s",
+    "co2_g"
+  ],
+  "primary_method": "Fixed-reference additive cost; our disclosed adaptation of additive value",
+  "profiles": {
+    "Balanced": [
+      0.5,
+      0.5
+    ],
+    "Environment-heavy": [
+      0.25,
+      0.75
+    ],
+    "Time-heavy": [
+      0.75,
+      0.25
+    ]
+  },
+  "reason": "MODIFY OBSERVER; MAIN EXPERIMENT BLOCKED",
+  "secondary_method": "Kosijer2012 VIKOR variant with capped DQ and full stability condition"
+}

@@ -1,0 +1,9 @@
+{
+  "connector_assumption": "shortest legal internal connector where lane-level alternatives exist",
+  "cycle_s": 60,
+  "legal_paths": true,
+  "primary_paths": 29,
+  "protected_conflicts": [],
+  "signal_offsets_s": 0,
+  "signalized_junctions": 12
+}

@@ -1,0 +1,7346 @@
+[
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a05",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a10",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a15",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a05",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a10",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a15",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a05",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a10",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D001",
+      "bg": 200,
+      "id": "D001_a15",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a05",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a10",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a15",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a05",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a10",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a15",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a05",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a10",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D002",
+      "bg": 200,
+      "id": "D002_a15",
+      "location": "None",
+      "q": 720,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a05",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a10",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a15",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a05",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a10",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a15",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a05",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a10",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D003",
+      "bg": 200,
+      "id": "D003_a15",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a05",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a10",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a15",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a05",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a10",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a15",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a05",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a10",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D004",
+      "bg": 200,
+      "id": "D004_a15",
+      "location": "U",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a05",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a10",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a15",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a05",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a10",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a15",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a05",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a10",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D005",
+      "bg": 200,
+      "id": "D005_a15",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a05",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a10",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a15",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a05",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a10",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a15",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a05",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a10",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D006",
+      "bg": 200,
+      "id": "D006_a15",
+      "location": "C",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a05",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a10",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a15",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a05",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a10",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a15",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a05",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a10",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D007",
+      "bg": 200,
+      "id": "D007_a15",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a05",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a10",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a15",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a05",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a10",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a15",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a05",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a10",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D008",
+      "bg": 200,
+      "id": "D008_a15",
+      "location": "L",
+      "q": 720,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a05",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a10",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a15",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a05",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a10",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a15",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a05",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a10",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D009",
+      "bg": 200,
+      "id": "D009_a15",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a05",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a10",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a15",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a05",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a10",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a15",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a05",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a10",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D010",
+      "bg": 200,
+      "id": "D010_a15",
+      "location": "None",
+      "q": 1200,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a05",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a10",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a15",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a05",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a10",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a15",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a05",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a10",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D011",
+      "bg": 200,
+      "id": "D011_a15",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a05",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a10",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a15",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a05",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a10",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a15",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a05",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a10",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D012",
+      "bg": 200,
+      "id": "D012_a15",
+      "location": "U",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a05",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a10",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a15",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a05",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a10",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a15",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a05",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a10",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D013",
+      "bg": 200,
+      "id": "D013_a15",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a05",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a10",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a15",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a05",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a10",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a15",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a05",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a10",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D014",
+      "bg": 200,
+      "id": "D014_a15",
+      "location": "C",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a05",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a10",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a15",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a05",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a10",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a15",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a05",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a10",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D015",
+      "bg": 200,
+      "id": "D015_a15",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a05",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a10",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a15",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a05",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a10",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a15",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a05",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a10",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D016",
+      "bg": 200,
+      "id": "D016_a15",
+      "location": "L",
+      "q": 1200,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a05",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a10",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a15",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a05",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a10",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a15",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a05",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a10",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D017",
+      "bg": 200,
+      "id": "D017_a15",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a05",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a10",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a15",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a05",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a10",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a15",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a05",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a10",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D018",
+      "bg": 200,
+      "id": "D018_a15",
+      "location": "None",
+      "q": 1680,
+      "ratio": 1.0,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a05",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a10",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a15",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a05",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a10",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a15",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a05",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a10",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D019",
+      "bg": 200,
+      "id": "D019_a15",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a05",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a10",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a15",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a05",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a10",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a15",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a05",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a10",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D020",
+      "bg": 200,
+      "id": "D020_a15",
+      "location": "U",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a05",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a10",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a15",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a05",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a10",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a15",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a05",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a10",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D021",
+      "bg": 200,
+      "id": "D021_a15",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a05",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a10",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a15",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a05",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a10",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a15",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a05",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a10",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D022",
+      "bg": 200,
+      "id": "D022_a15",
+      "location": "C",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a05",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a10",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a15",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a05",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a10",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a15",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a05",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a10",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D023",
+      "bg": 200,
+      "id": "D023_a15",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Balanced",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a05",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a10",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a15",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8101,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a05",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a10",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a15",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8102,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "SP",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "DTT",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "ECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.05,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a05",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.1,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a10",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ],
+  [
+    {
+      "allowance": 0.15,
+      "base_context": "D024",
+      "bg": 200,
+      "id": "D024_a15",
+      "location": "L",
+      "q": 1680,
+      "ratio": 0.35,
+      "signal": "Arterial",
+      "split": "development"
+    },
+    8103,
+    "TECO",
+    "development",
+    "libsumo"
+  ]
+]
