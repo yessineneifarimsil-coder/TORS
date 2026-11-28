@@ -1,0 +1,286 @@
+{
+ "created_utc": "2026-11-28T22:54:31+00:00",
+ "note": "Frozen before any extension simulation was run; none has been run.",
+ "input": {
+  "file": "frozen/historical_runs_local_copy.csv",
+  "sha256": "1b51699f56b109b186be5e9f05b2898c6c57feeb504cbb7e949badc0cc521a45",
+  "archived_development_runs_sha256_expected": "352047846021381db597e6e74dbe30201cfbfe50c6b4920f14c6016963e6c215",
+  "correspondence_with_archive": "NOT ESTABLISHED (archive not available)"
+ },
+ "versions": {
+  "numpy": "2.4.6",
+  "sklearn": "1.9.0",
+  "sklearn_archived": "1.8.0 (installed version differs)"
+ },
+ "references": {
+  "Tref": 542.8443345247481,
+  "CO2ref": 1263.5148273965992
+ },
+ "fixed_policy": "DTT",
+ "simple_rule_cells": {
+  "Balanced|<=960": "SP",
+  "Balanced|(960,1440]": "DTT",
+  "Balanced|>1440": "DTT",
+  "Arterial|<=960": "SP",
+  "Arterial|(960,1440]": "TECO10",
+  "Arterial|>1440": "DTT"
+ },
+ "predictions": [
+  {
+   "context": "E001",
+   "demand": 1080,
+   "restr": "None",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E002",
+   "demand": 1080,
+   "restr": "None",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E003",
+   "demand": 1080,
+   "restr": "U",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E004",
+   "demand": 1080,
+   "restr": "U",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E005",
+   "demand": 1080,
+   "restr": "C",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E006",
+   "demand": 1080,
+   "restr": "C",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E007",
+   "demand": 1080,
+   "restr": "L",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E008",
+   "demand": 1080,
+   "restr": "L",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E009",
+   "demand": 1320,
+   "restr": "None",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E010",
+   "demand": 1320,
+   "restr": "None",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E011",
+   "demand": 1320,
+   "restr": "U",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E012",
+   "demand": 1320,
+   "restr": "U",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E013",
+   "demand": 1320,
+   "restr": "C",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E014",
+   "demand": 1320,
+   "restr": "C",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  },
+  {
+   "context": "E015",
+   "demand": 1320,
+   "restr": "L",
+   "signal": "Balanced",
+   "fixed": "DTT",
+   "R2": "DTT",
+   "R4_full": "DTT",
+   "R4_SP_DTT": "DTT",
+   "simple_rule3": "DTT",
+   "R4_predicted_cost": {
+    "SP": 1.408399,
+    "DTT": 0.887477,
+    "TECO10": 0.929051
+   }
+  },
+  {
+   "context": "E016",
+   "demand": 1320,
+   "restr": "L",
+   "signal": "Arterial",
+   "fixed": "DTT",
+   "R2": "SP",
+   "R4_full": "TECO10",
+   "R4_SP_DTT": "SP",
+   "simple_rule3": "TECO10",
+   "R4_predicted_cost": {
+    "SP": 0.660657,
+    "DTT": 0.73697,
+    "TECO10": 0.631795
+   }
+  }
+ ]
+}
