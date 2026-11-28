@@ -30,7 +30,7 @@
 | A3 | title | A3 · All six selection methods | 34 | 6.09 | 12.1 | 1 |
 | A4 | title | A4 · Demand holdouts and baselines | 34 | 7.6 | 12.1 | 1 |
 | A5 | title | A5 · Weights and emission estimator | 34 | 7.63 | 12.1 | 1 |
-| A6 | title | A6 · Scope and next validation | 34 | 6.23 | 12.1 | 1 |
+| A6 | title | A6 · Intermediate-demand validation | 34 | 7.78 | 12.1 | 1 |
 | s24 | thanks | Thank you for your attention | 58 | 10.46 | 12.13 | 1 |
 
 Largest title width / box width: 0.96 (≤ 1.00 means one line).

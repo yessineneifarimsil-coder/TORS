@@ -66,10 +66,11 @@ FULL = {
 "s21": "Pooled over the three holdouts: fixed D-T-T zero point zero three, the tree zero point zero seven six, and the "
        "fixed policy fitted inside each fold zero point two two. The tree beats what the training levels would fix, and "
        "trails the policy named with hindsight.",
-"s22": "The evidence covers three sampled levels on one network. Beyond that range, a fixed fallback is the next test; "
-       "on another network, the procedure transfers, the numbers do not.",
+"s22": "Frozen, the selectors were checked at two new levels, ten-eighty and thirteen-twenty, with a hundred and "
+       "forty-four new runs: they still beat fixed D-T-T. Beyond this range, a fixed fallback is the next test; on "
+       "another network, the numbers must be estimated again.",
 "s23": "So the preferred policy depends on the regime. Inside the grid, two fitted splits recover most of the value of "
-       "switching. At an unseen high demand, the tree lost to fixed D-T-T. Test the next regime before trusting a "
+       "switching, and they still do at the two validation levels. At an unseen high demand, the tree lost to fixed D-T-T. Test the next regime before trusting a "
        "selector there.",
 "s24": "Thank you for your attention. I'm happy to take questions.",
 }
@@ -149,10 +150,12 @@ BACKUP = {
        "Mostly not: within a context they correlate at about zero point nine six. Moving the time weight from zero to one "
        "keeps seventy-eight to eighty-two percent of the headroom and changes no selector decision. The emission "
        "estimator has a small average error but ordered routes correctly in only three of eight probe panels."),
-"A6": ("Would these results hold on a real network?",
-       "The numbers do not generalise; the procedure does. This is one synthetic mesh with one primary O-D, three demand "
-       "levels, three seeds, routing at departure and full compliance. Next: a finer demand grid, at one hundred and "
-       "forty-four extra runs here, a calibrated multi-O-D network, partial compliance, and a simulated fallback."),
+"A6": ("Does the selector hold between the tested demand levels?",
+       "We froze the selectors on the original twenty-four contexts and simulated sixteen new ones at ten-eighty and "
+       "thirteen-twenty vehicles per hour, a hundred and forty-four runs with new seeds. Every adaptive selector stays well "
+       "below fixed D-T-T, about zero point zero one against zero point zero five. Access to TECO-ten changes eight "
+       "decisions but only two outcomes: under the central restriction it is worse at ten-eighty and better at "
+       "thirteen-twenty, where D-T-T is still best. The simple lookup rule makes exactly the tree's choices."),
 }
 
 FR = [

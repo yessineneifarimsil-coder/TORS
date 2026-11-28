@@ -51,7 +51,7 @@ INITIAL = {
  "s19": "Grid with the 1,680 row framed; empty test band.",
  "s20": "Training levels stated; named fixed DTT at 0 on the common axis.",
  "s21": "Three pooled bars and the two comparator definitions. Static.",
- "s22": "Demand axis with three sampled points, untested zones and next steps. Static.",
+ "s22": "Demand axis: three fitting levels, two validation levels (144 runs), untested zones and next steps. Static.",
  "s23": "Three findings, the network with its regime labels, scope line. Static.",
  "s24": "Morph from 23: the network’s O–D line becomes the closing line; thank-you text, logos, A1–A6 index. Static."}
 
@@ -150,7 +150,8 @@ MAP = [("01 title (logos below the title, dark)", "01 Cover", "logo band on top,
        ("23 operating range + 22 transfer", "22", "merged: three sampled points, untested zones, next tests"),
        ("24 conclusion + thanks", "23 Conclusion", "findings, network, scope line"),
        ("— (thanks shared the conclusion)", "24 Thank you", "dedicated closing: exact thank-you line, O–D line, logos, A1–A6 index"),
-       ("A1–A6", "A1–A6", "short titles (‘A4 · Demand holdouts and baselines’); hidden; back + closing links")]
+       ("A1–A6", "A1–A6", "short titles (‘A4 · Demand holdouts and baselines’); hidden; back + closing links"),
+       ("A6 scope (first redesign)", "A6 Intermediate-demand validation", "replaced by the 144-run extension with frozen selectors; scope now on 22")]
 P = ["# TORS’26 redesign · production notes", "",
      "Output directory: `presentation_TORS26_redesign/`. Deliverables: `TORS26_Conference_Redesigned.pptx`, "
      "`TORS26_Conference_Redesigned_Static.pdf`, `TORS26_Redesign_Rehearsal.md`, this file, and "

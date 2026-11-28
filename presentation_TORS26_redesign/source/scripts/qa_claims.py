@@ -21,6 +21,8 @@ for c in sorted({k[0] for k in agg}):
     corrs.append(stt.correlation(t, e))
 r_within = stt.mean(corrs)
 RUN, UNIT = "runs.csv → numbers.json", "runs.csv → verify_unit_sensitivity.py"
+EXTS = "extension runs_144.csv → analyse.py (summary.json)"
+EXT = json.load(open(os.path.join(ROOT, "data", "extension_summary.json")))
 ARCH = "archived draft routing_regime_study/final/src/p6b.tex (sensitivity table)"
 ARCH2 = "routing_regime_study/SUPERVISOR_PACKAGE/FINAL_MANUSCRIPT/main.tex (emission estimator)"
 th = json.loads(N["thresholds_seen"]["R2"][0])
@@ -71,8 +73,8 @@ claims = [
     ("s20", "Fixed TECO10", "Fixed " + LO["1680"]["fold_sbs"], RUN), ("s20", "TECO10 in 4 of 8", f"TECO10 in {LO['1680']['n_teco10']} of 8", RUN),
     ("s21", "0.03018", f5(LP["dtt"]), RUN), ("s21", "0.07649", f5(LP["tree"]), RUN), ("s21", "0.22359", f5(LP["fold_sbs"]), RUN),
     ("s21", "DTT, DTT, TECO10", ", ".join(LO[q]["fold_sbs"] for q in ("720", "1200", "1680")), RUN),
-    ("s23", "79.9%", f"{L['R4']['captured']:.1f}%", RUN), ("s23", "−13.00 s", f"−{PH['d_time']:.2f} s", RUN),
-    ("s23", "−30.71 g", f"−{PH['d_co2']:.2f} g", RUN), ("s23", "0.14856", f5(LO["1680"]["tree"]), RUN),
+    ("s23", "79.9%", f"{L['R4']['captured']:.1f}%", RUN),
+    ("s23", "0.14856", f5(LO["1680"]["tree"]), RUN),
     ("A2", "6 of 8", f"{N['n_brackets_fully_resolved']} of 8", RUN),
     ("A2", "D005, D014", ", ".join(sorted(k for k, v in N["margins"].items() if not v["resolved"])), RUN),
     ("A2", "D002, D004, D008, D010, D012, D016", ", ".join(sorted(N["ties"])), RUN),
@@ -91,7 +93,12 @@ claims = [
     ("A5", "78.1% to", "78.1% to", ARCH), ("A5", "81.7%", "81.7%", ARCH), ("A5", "(D011)", "(D011)", ARCH2),
     ("A5", "2 of 24 preferred", "2 of 24", ARCH), ("A5", "WAPE", "WAPE 14.71%", ARCH2), ("A5", "−0.32%", "−0.315% rounded", ARCH2),
     ("A5", "3 of 8 panels", "3 of 8 panels", ARCH2), ("A5", "21.62%", "21.62%", ARCH2),
-    ("A6", "60.8%, 67.7% and 90.2%", "60.8%, 67.7%, 90.2%", ARCH), ("A6", "144 extra", f"{2 * 8 * 6 * 3} extra", "2 × 8 × 6 × 3"),
+    ("A6", "0.04977", f5(EXT["all_16"]["fixed"]["mean_regret"]), EXTS), ("A6", "0.01298", f5(EXT["all_16"]["R2"]["mean_regret"]), EXTS),
+    ("A6", "0.00995", f5(EXT["all_16"]["R4_full"]["mean_regret"]), EXTS), ("A6", "14 / 16", f"{EXT['all_16']['R2']['lowest_cost']} / 16", EXTS),
+    ("A6", "13 / 16", f"{EXT['all_16']['R4_full']['lowest_cost']} / 16", EXTS), ("A6", "8 / 16", f"{EXT['all_16']['fixed']['lowest_cost']} / 16", EXTS),
+    ("A6", "tie exactly in 6 of 8", f"tie exactly in {sum(1 for v in EXT['sp_minus_teco10_by_context'].values() if v['mean_dJ'] == 0)} of 8", EXTS),
+    ("A6", "144 runs, all valid", "144 runs, all valid" if EXT["complete_paired_blocks"] == 16 else "PARTIAL", EXTS),
+    ("s22", "144 new runs", "144 new runs", EXTS),
 ]
 prs = Presentation(os.path.join(ROOT, "build", "TORS26_Final_States.pptx"))
 txt = {}
@@ -106,7 +113,7 @@ for lb, s in zip(PHYS, prs.slides):
 out, bad = [], 0
 for lb, shown, rec, src in claims:
     present = shown in txt[lb]
-    agree = (src not in (RUN, UNIT)) or shown.replace("−", "-") == rec.replace("−", "-") or rec in shown
+    agree = (src not in (RUN, UNIT, EXTS)) or shown.replace("−", "-") == rec.replace("−", "-") or rec in shown
     ok = present and agree
     bad += not ok
     out.append(f"| {lb} | {shown} | {rec} | {src} | {'OK' if ok else ('NOT ON SLIDE' if not present else 'MISMATCH')} |")

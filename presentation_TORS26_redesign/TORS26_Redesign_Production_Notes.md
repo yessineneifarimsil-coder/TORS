@@ -53,6 +53,7 @@ No other images. The network drawings are editable schematics redrawn from the m
 | 24 conclusion + thanks | 23 Conclusion | findings, network, scope line |
 | — (thanks shared the conclusion) | 24 Thank you | dedicated closing: exact thank-you line, O–D line, logos, A1–A6 index |
 | A1–A6 | A1–A6 | short titles (‘A4 · Demand holdouts and baselines’); hidden; back + closing links |
+| A6 scope (first redesign) | A6 Intermediate-demand validation | replaced by the 144-run extension with frozen selectors; scope now on 22 |
 
 ## 3. Selected design prototypes
 
@@ -198,7 +199,7 @@ All comparisons are rendered at the same size in `source/build/prototype_*.jpg`;
 
 ### 22 / 24 · What the evidence covers, and what comes next
 
-- Fade 0.4 s · initial state: Demand axis with three sampled points, untested zones and next steps. Static.
+- Fade 0.4 s · initial state: Demand axis: three fitting levels, two validation levels (144 runs), untested zones and next steps. Static.
 - No clicks.
 
 ### 23 / 24 · The preferred policy depends on the regime
@@ -254,7 +255,7 @@ Slide 14 and 20 use Fade because their predecessor differs between the two shows
 | pptx skill `validate.py` on both decks | passed |
 | Package QA (`qa_package.py`): 30 slides, physical order, annexes hidden, IDs and animation node IDs unique, timing and build targets present, click counts = script cues (full and short), numbers lower-right on all 30 slides, ‘Outline’ on 02, exact thank-you text on 24, logos above the title on 01, links (talk → annex, A1–A6 bar, back = last viewed, closing 24), custom shows end on 24, Morph predecessors, sections, notes | 0 problems |
 | LibreOffice import (pptx → odp) | 25 click groups, 22 motion paths, 30 pages, hidden pages [24, 25, 26, 27, 28, 29] |
-| Claims vs recomputed data (`qa_claims.py`) | 94 of 94 claims OK. |
+| Claims vs recomputed data (`qa_claims.py`) | 99 of 99 claims OK. |
 | Title fit with Caladea/Carlito (`qa_titles.py`) | Largest title width / box width: 0.96 (≤ 1.00 means one line). A4 title: one line. |
 | Every final slide rendered and inspected; key initial and intermediate builds rendered (`storyboard_*.jpg`) | done; fixes in §7 |
 | Static PDF | 30 pages in physical order, thank-you page last, chapter bookmarks with a *24 · Thank you* entry, 63 internal links incl. a jump from page 23 to page 30; fonts embedded (Caladea/Carlito) |

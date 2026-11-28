@@ -8,6 +8,9 @@ from pptlib import (C, POLCOL, POLCOL_L, POLCOL_D, HEAD, BODY, box, text, line, 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 N = json.load(open(os.path.join(ROOT, "data", "numbers.json")))
 U = json.load(open(os.path.join(ROOT, "data", "unit_sensitivity.json")))
+EXT = json.load(open(os.path.join(ROOT, "data", "extension_summary.json")))
+import csv as _csv
+EXT_PAIRED = list(_csv.DictReader(open(os.path.join(ROOT, "data", "extension_paired_sp_teco10.csv"))))
 ASSETS = os.path.join(ROOT, "assets")
 L, WIN, TIES, MARG, CTX = N["ladder"], N["winners"], N["ties"], N["margins"], N["context_table"]
 PH, LODO, LODOP = N["physical"], N["lodo"], N["lodo_pooled"]
@@ -947,18 +950,20 @@ def s21(D):
 def s22(D):
     D.slide("s22")
     header(D, 22, "What the evidence covers, and what comes next",
-           src="Scope of the evaluation. The fallback and the new-network evaluation are proposals; they were not "
-               "simulated.", annex="A6")
+           src="Scope of the evaluation. Validation levels: 144 runs with new seeds, selectors frozen beforehand. The "
+               "fallback and the new-network evaluation are proposals.", annex="A6")
     X0, X1, QM = 1.4, 12.4, 2400
     def X(q): return X0 + q / QM * (X1 - X0)
     y = 3.75
     line(D, X0, y, X1, y, C["grey2"], 1.5, arrow=True, name="axis")
     for q in (0, 600, 1800, 2400):
         text(D, X(q) - 0.45, y + 0.14, 0.9, 0.3, f"{q:,}", size=13, color=C["grey2"], align="c", name=f"tk{q}")
-    text(D, X0, y + 0.85, X1 - X0, 0.32, "scheduled demand on this network (veh/h)", size=16, color=C["grey"], align="c",
+    text(D, X0, y + 0.85, X1 - X0, 0.32, [[("teal: levels used to fit", {"color": TEAL, "bold": True}),
+                                           ("   ·   ", {}), ("coral: validation levels, 144 new runs", {"color": C["coral"], "bold": True}),
+                                           ("   ·   demand on this network (veh/h)", {})]], size=15, color=C["grey"], align="c",
          name="axlab")
-    text(D, X(720), 2.25, X(1680) - X(720), 0.8, [[("tested at three sampled levels", {"bold": True})],
-                                                  [("between them the rule interpolates", {"size": 15})]], size=19,
+    text(D, X(720), 2.25, X(1680) - X(720), 0.8, [[("three levels to fit, two to validate", {"bold": True})],
+                                                  [("frozen selectors held up at 1,080 and 1,320", {"size": 15})]], size=19,
          color=C["white"], fill=TEAL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.25, align="c", anchor="m",
          name="tested_band")
     for nm, a, b in (("below", 0, 720), ("above", 1680, 2400)):
@@ -968,6 +973,9 @@ def s22(D):
         line(D, X(q), 3.05, X(q), y - 0.18, TEAL, 1.25, dash=MSO_LINE.DASH, name=f"tl{q}")
         box(D, X(q) - 0.17, y - 0.17, 0.34, 0.34, fill=TEAL, shape=MSO_SHAPE.OVAL, name=f"pt{q}")
         text(D, X(q) - 0.6, y + 0.42, 1.2, 0.38, f"{q:,}", size=19, bold=True, color=NAVY, align="c", name=f"ql{q}")
+    for q in (1080, 1320):
+        box(D, X(q) - 0.13, y - 0.13, 0.26, 0.26, fill=C["coral"], shape=MSO_SHAPE.OVAL, name=f"pv{q}")
+        text(D, X(q) - 0.5, y - 0.56, 1.0, 0.34, f"{q:,}", size=16, bold=True, color=C["coral"], align="c", name=f"qv{q}")
     for k, (t, b, col, fill) in enumerate((
             ("Outside the tested range", "test a fallback to a fixed reference policy", C["dtt_d"], C["dtt_l"]),
             ("Another network", "re-run the procedure: contexts, score, regret, held-out tests", NAVY, C["tile"]),
@@ -981,10 +989,10 @@ def s22(D):
 def s23(D):
     D.slide("s23")
     header(D, 23, "The preferred policy depends on the regime",
-           src="Scope: one synthetic signalised network, one primary O–D pair, three tested demand levels, three paired "
-               "seeds.")
+           src="Scope: one synthetic signalised network, one primary O–D pair, three demand levels to fit and two to "
+               "validate, three paired seeds each.")
     finds = [("Regimes", "SP at 720 veh/h, DTT at 1,680 veh/h, a mixed middle level; signal timing moves the change."),
-             ("Decision value", "two fitted splits recover 79.9% of the decision headroom: −13.00 s and −30.71 g per vehicle."),
+             ("Decision value", "two splits recover 79.9% of the headroom; frozen, they still beat fixed DTT at two new demands."),
              ("Transfer limit", "at an unseen 1,680 veh/h, the tree lost to fixed DTT (0.14856 against 0).")]
     for k, (a, b) in enumerate(finds):
         y = 1.75 + k * 1.42
@@ -1027,7 +1035,7 @@ def s24(D):
 # ------------------------------------------------------------------ annexes
 ANNEX_TITLE = {"A1": "Paired design and cohort", "A2": "Regime map and uncertainty", "A3": "All six selection methods",
                "A4": "Demand holdouts and baselines", "A5": "Weights and emission estimator",
-               "A6": "Scope and next validation"}
+               "A6": "Intermediate-demand validation"}
 
 
 def aheader(D, code, question):
@@ -1220,22 +1228,52 @@ def a5(D):
 
 def a6(D):
     D.slide("A6", hidden=True)
-    aheader(D, "A6", "Would these results hold on a real network?")
-    card(D, 0.6, 2.0, 5.95, 4.85, name="lc")
-    text(D, 0.85, 2.1, 5.5, 0.45, "What this benchmark is", size=20, bold=True, color=C["teal_d"], name="lt")
-    text(D, 0.85, 2.6, 5.5, 4.2, ["One synthetic 3 × 4 signalised mesh, one primary O–D pair, 29 legal routes",
-                                  "Three demand levels, 480 veh/h apart; three paired seeds",
-                                  "Homogeneous fleet (HBEFA3, petrol Euro 4 passenger car)",
-                                  "Routing at departure, full compliance, announced restriction",
-                                  "Seed-block check (context and seed held out): 60.8%, 67.7% and 90.2% of headroom"],
-         size=17, color=INK, after=9, name="lb")
-    card(D, 6.78, 2.0, 5.95, 4.85, fill=C["tile"], name="rc")
-    text(D, 7.03, 2.1, 5.5, 0.45, "Next validation experiments", size=20, bold=True, color=NAVY, name="rt")
-    text(D, 7.03, 2.6, 5.5, 4.2, ["A finer demand grid: two intermediate levels = 144 extra runs on this network",
-                                  "A calibrated network with several O–D pairs and its own contexts",
-                                  "Partial compliance and en-route rerouting",
-                                  "A declared operating range, with the fallback simulated outside it"],
-         size=17, color=INK, after=9, name="rb")
+    aheader(D, "A6", "Does the selector hold between the tested demand levels?")
+    # left: paired SP - TECO10 gap under arterial priority
+    card(D, 0.6, 2.0, 6.55, 4.85, name="lc")
+    text(D, 0.85, 2.08, 6.1, 0.42, [[("J(SP) − J(TECO10)", {"bold": True}), (", arterial priority (> 0 favours TECO10)", {"size": 14, "color": C["grey"]})]],
+         size=18, color=NAVY, name="lt")
+    y0, y1, vmin, vmax = 2.85, 5.85, -0.10, 0.15
+    Y = lambda v: y1 - (v - vmin) / (vmax - vmin) * (y1 - y0)
+    for k, q in enumerate((1080, 1320)):
+        x0 = 1.55 + k * 2.85
+        text(D, x0, 2.5, 2.6, 0.3, f"{q:,} veh/h", size=15, bold=True, color=NAVY, align="c", name=f"pq{q}")
+        line(D, x0, Y(0), x0 + 2.6, Y(0), C["grey2"], 1.0, dash=MSO_LINE.DASH, name=f"zero{q}")
+        for i, r in enumerate(("None", "U", "C", "L")):
+            x = x0 + 0.33 + i * 0.65
+            v = [float(e["dJ_SP_minus_TECO10"]) for e in EXT_PAIRED if int(e["demand"]) == q and e["restr"] == r]
+            for jx, vv in enumerate(v):
+                box(D, x - 0.07 + (jx - 1) * 0.08, Y(vv) - 0.07, 0.14, 0.14, fill=C["teco"], shape=MSO_SHAPE.OVAL,
+                    name=f"pd{q}{r}{jx}")
+            m = sum(v) / len(v)
+            line(D, x - 0.2, Y(m), x + 0.2, Y(m), NAVY, 2.5, name=f"pm{q}{r}")
+            text(D, x - 0.32, 5.92, 0.64, 0.3, {"None": "none", "U": "upper", "C": "central", "L": "lower"}[r], size=12,
+                 color=C["grey"], align="c", name=f"pr{q}{r}")
+    for v in (-0.1, 0, 0.1):
+        text(D, 0.68, Y(v) - 0.14, 0.8, 0.28, f"{v:+.1f}" if v else "0", size=12, color=C["grey"], align="r", name=f"py{v}")
+    text(D, 0.85, 6.25, 6.1, 0.55, "Dots: 3 paired seeds; bar: context mean. SP and TECO10 tie exactly in 6 of 8 contexts.",
+         size=14, color=INK, name="lnote")
+    # right: frozen selectors on the 16 new contexts
+    text(D, 7.4, 2.0, 5.3, 0.42, "Frozen selectors, 16 new contexts", size=19, bold=True, color=C["teal_d"], name="rt")
+    from pptx.util import Pt
+    from pptlib import rgb
+    A = EXT["all_16"]
+    rows = [["Selector", "Mean regret", "Lowest-cost"]] + [[lab, f5(A[k]["mean_regret"]), f"{A[k]['lowest_cost']} / 16"]
+            for lab, k in (("Fixed DTT", "fixed"), ("R2 (SP or DTT)", "R2"), ("R4 restricted to SP, DTT", "R4_SP_DTT"),
+                           ("R4 (SP, DTT, TECO10)", "R4_full"), ("Lookup rule, 3 policies", "simple_rule3"))]
+    tb = D.s.shapes.add_table(len(rows), 3, int(7.4 * 914400), int(2.5 * 914400), int(5.33 * 914400), int(2.6 * 914400)).table
+    for j, wv in enumerate((2.6, 1.3, 1.43)):
+        tb.columns[j].width = int(wv * 914400)
+    for i, r in enumerate(rows):
+        for j, val in enumerate(r):
+            cl = tb.cell(i, j); cl.text = val
+            run = cl.text_frame.paragraphs[0].runs[0]
+            run.font.size = Pt(15); run.font.name = BODY; run.font.bold = (i == 0)
+            run.font.color.rgb = rgb(C["white"] if i == 0 else INK)
+            cl.fill.solid(); cl.fill.fore_color.rgb = rgb(NAVY if i == 0 else (C["tile"] if i % 2 == 0 else C["white"]))
+    text(D, 7.4, 5.25, 5.33, 1.6, ["1,080 and 1,320 veh/h, 4 restrictions × 2 plans, seeds 8201–8203: 144 runs, all valid.",
+                                   "Access to TECO10 changes 8 decisions but 2 outcomes: worse at 1,080 (central), better "
+                                   "at 1,320 (central), where DTT is still best."], size=14, color=INK, after=4, name="rnote")
 
 
 TALK = [f"s{i:02d}" for i in range(1, 25)]

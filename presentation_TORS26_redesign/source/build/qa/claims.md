@@ -62,8 +62,6 @@ Within-context time–CO₂ correlation from runs.csv: mean r = 0.956.
 | s21 | 0.22359 | 0.22359 | runs.csv → numbers.json | OK |
 | s21 | DTT, DTT, TECO10 | DTT, DTT, TECO10 | runs.csv → numbers.json | OK |
 | s23 | 79.9% | 79.9% | runs.csv → numbers.json | OK |
-| s23 | −13.00 s | −13.00 s | runs.csv → numbers.json | OK |
-| s23 | −30.71 g | −30.71 g | runs.csv → numbers.json | OK |
 | s23 | 0.14856 | 0.14856 | runs.csv → numbers.json | OK |
 | A2 | 6 of 8 | 6 of 8 | runs.csv → numbers.json | OK |
 | A2 | D005, D014 | D005, D014 | runs.csv → numbers.json | OK |
@@ -96,7 +94,14 @@ Within-context time–CO₂ correlation from runs.csv: mean r = 0.956.
 | A5 | −0.32% | −0.315% rounded | routing_regime_study/SUPERVISOR_PACKAGE/FINAL_MANUSCRIPT/main.tex (emission estimator) | OK |
 | A5 | 3 of 8 panels | 3 of 8 panels | routing_regime_study/SUPERVISOR_PACKAGE/FINAL_MANUSCRIPT/main.tex (emission estimator) | OK |
 | A5 | 21.62% | 21.62% | routing_regime_study/SUPERVISOR_PACKAGE/FINAL_MANUSCRIPT/main.tex (emission estimator) | OK |
-| A6 | 60.8%, 67.7% and 90.2% | 60.8%, 67.7%, 90.2% | archived draft routing_regime_study/final/src/p6b.tex (sensitivity table) | OK |
-| A6 | 144 extra | 288 extra | 2 × 8 × 6 × 3 | OK |
+| A6 | 0.04977 | 0.04977 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | 0.01298 | 0.01298 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | 0.00995 | 0.00995 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | 14 / 16 | 14 / 16 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | 13 / 16 | 13 / 16 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | 8 / 16 | 8 / 16 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | tie exactly in 6 of 8 | tie exactly in 6 of 8 | extension runs_144.csv → analyse.py (summary.json) | OK |
+| A6 | 144 runs, all valid | 144 runs, all valid | extension runs_144.csv → analyse.py (summary.json) | OK |
+| s22 | 144 new runs | 144 new runs | extension runs_144.csv → analyse.py (summary.json) | OK |
 
-94 of 94 claims OK.
+99 of 99 claims OK.

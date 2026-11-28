@@ -11,7 +11,7 @@ File: `TORS26_Conference_Redesigned.pptx`. Slide numbers below are the visible n
 
 **Timing is estimated, not measured live**: 110 spoken words per minute, plus 1 s per click, 2.5 s per pause and 1.5 s per slide change. Rehearse twice aloud with a stopwatch and trim slides 05, 08 or 17 first if the full route runs long.
 
-Estimated totals: full route **10:18** (1016 words, 25 clicks; target 10:15–10:30) · short route **6:46** (650 words, 23 clicks; target 6:45–7:00).
+Estimated totals: full route **10:30** (1039 words, 25 clicks; target 10:15–10:30) · short route **6:46** (650 words, 23 clicks; target 6:45–7:00).
 
 ## 1. Full route
 
@@ -38,9 +38,9 @@ Estimated totals: full route **10:18** (1016 words, 25 clicks; target 10:15–10
 | 19 | A harder test: hold out a whole demand level | 1 | 26 | 0:17 | 8:36 |
 | 20 | At an unseen 1,680 veh/h, the tree loses to fixed DTT | 2 | 40 | 0:28 | 9:04 |
 | 21 | Pooled over three demand holdouts | 0 | 46 | 0:26 | 9:30 |
-| 22 | What the evidence covers, and what comes next | 0 | 29 | 0:17 | 9:47 |
-| 23 | The preferred policy depends on the regime | 0 | 41 | 0:24 | 10:11 |
-| 24 | Thank you for your attention | 0 | 10 | 0:07 | 10:18 |
+| 22 | What the evidence covers, and what comes next | 0 | 43 | 0:25 | 9:55 |
+| 23 | The preferred policy depends on the regime | 0 | 50 | 0:28 | 10:23 |
+| 24 | Thank you for your attention | 0 | 10 | 0:07 | 10:30 |
 
 ### 01 / 24 · Cover  (0:23, ends 0:23)
 
@@ -126,15 +126,15 @@ There, D-T-T is lowest everywhere, so fixed D-T-T has zero regret. [CLICK 1] The
 
 Pooled over the three holdouts: fixed D-T-T zero point zero three, the tree zero point zero seven six, and the fixed policy fitted inside each fold zero point two two. The tree beats what the training levels would fix, and trails the policy named with hindsight.
 
-### 22 / 24 · What the evidence covers, and what comes next  (0:17, ends 9:47)
+### 22 / 24 · What the evidence covers, and what comes next  (0:25, ends 9:55)
 
-The evidence covers three sampled levels on one network. Beyond that range, a fixed fallback is the next test; on another network, the procedure transfers, the numbers do not.
+Frozen, the selectors were checked at two new levels, ten-eighty and thirteen-twenty, with a hundred and forty-four new runs: they still beat fixed D-T-T. Beyond this range, a fixed fallback is the next test; on another network, the numbers must be estimated again.
 
-### 23 / 24 · The preferred policy depends on the regime  (0:24, ends 10:11)
+### 23 / 24 · The preferred policy depends on the regime  (0:28, ends 10:23)
 
-So the preferred policy depends on the regime. Inside the grid, two fitted splits recover most of the value of switching. At an unseen high demand, the tree lost to fixed D-T-T. Test the next regime before trusting a selector there.
+So the preferred policy depends on the regime. Inside the grid, two fitted splits recover most of the value of switching, and they still do at the two validation levels. At an unseen high demand, the tree lost to fixed D-T-T. Test the next regime before trusting a selector there.
 
-### 24 / 24 · Thank you for your attention  (0:07, ends 10:18)
+### 24 / 24 · Thank you for your attention  (0:07, ends 10:30)
 
 Thank you for your attention. I'm happy to take questions.
 
@@ -259,11 +259,11 @@ With seven-twenty held out the tree beats fixed D-T-T; with twelve hundred held 
 
 Mostly not: within a context they correlate at about zero point nine six. Moving the time weight from zero to one keeps seventy-eight to eighty-two percent of the headroom and changes no selector decision. The emission estimator has a small average error but ordered routes correctly in only three of eight probe panels.
 
-### A6 · Scope and next validation
+### A6 · Intermediate-demand validation
 
-*Likely question:* Would these results hold on a real network?
+*Likely question:* Does the selector hold between the tested demand levels?
 
-The numbers do not generalise; the procedure does. This is one synthetic mesh with one primary O-D, three demand levels, three seeds, routing at departure and full compliance. Next: a finer demand grid, at one hundred and forty-four extra runs here, a calibrated multi-O-D network, partial compliance, and a simulated fallback.
+We froze the selectors on the original twenty-four contexts and simulated sixteen new ones at ten-eighty and thirteen-twenty vehicles per hour, a hundred and forty-four runs with new seeds. Every adaptive selector stays well below fixed D-T-T, about zero point zero one against zero point zero five. Access to TECO-ten changes eight decisions but only two outcomes: under the central restriction it is worse at ten-eighty and better at thirteen-twenty, where D-T-T is still best. The simple lookup rule makes exactly the tree's choices.
 
 ## 4. Delivery notes
 

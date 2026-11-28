@@ -1,0 +1,162 @@
+{
+ "Balanced|None|1080": {
+  "m": 0.13454777916241326,
+  "se": 0.08210966523254291,
+  "resolved": false,
+  "signs": [
+   false,
+   true,
+   true
+  ]
+ },
+ "Balanced|None|1320": {
+  "m": 0.6397190784228299,
+  "se": 0.054258233472822076,
+  "resolved": true,
+  "signs": [
+   true,
+   true,
+   true
+  ]
+ },
+ "Balanced|U|1080": {
+  "m": 0.15064639744184447,
+  "se": 0.09149156985845586,
+  "resolved": false,
+  "signs": [
+   false,
+   true,
+   true
+  ]
+ },
+ "Balanced|U|1320": {
+  "m": 0.689022805705419,
+  "se": 0.0613109836676054,
+  "resolved": true,
+  "signs": [
+   true,
+   true,
+   true
+  ]
+ },
+ "Balanced|C|1080": {
+  "m": 0.5914567767962012,
+  "se": 0.08955523571740473,
+  "resolved": true,
+  "signs": [
+   true,
+   true,
+   true
+  ]
+ },
+ "Balanced|C|1320": {
+  "m": 0.9573984503217124,
+  "se": 0.07549359109289817,
+  "resolved": true,
+  "signs": [
+   true,
+   true,
+   true
+  ]
+ },
+ "Balanced|L|1080": {
+  "m": 0.13346026378723383,
+  "se": 0.08226673327652805,
+  "resolved": false,
+  "signs": [
+   false,
+   true,
+   true
+  ]
+ },
+ "Balanced|L|1320": {
+  "m": 0.625373932740805,
+  "se": 0.06799780272145341,
+  "resolved": true,
+  "signs": [
+   true,
+   true,
+   true
+  ]
+ },
+ "Arterial|None|1080": {
+  "m": -0.11797600136839174,
+  "se": 0.013941345064304236,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ },
+ "Arterial|None|1320": {
+  "m": -0.12813543042783163,
+  "se": 0.011552805414295056,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ },
+ "Arterial|U|1080": {
+  "m": -0.13453931184941406,
+  "se": 0.006815282385930544,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ },
+ "Arterial|U|1320": {
+  "m": -0.14531278745023357,
+  "se": 0.008190075702175887,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ },
+ "Arterial|C|1080": {
+  "m": -0.08451180586604438,
+  "se": 0.00782261469683871,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ },
+ "Arterial|C|1320": {
+  "m": 0.18277050323079938,
+  "se": 0.055088662494201225,
+  "resolved": true,
+  "signs": [
+   true,
+   true,
+   true
+  ]
+ },
+ "Arterial|L|1080": {
+  "m": -0.08422701206624417,
+  "se": 0.005776614811084797,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ },
+ "Arterial|L|1320": {
+  "m": -0.07661385271753773,
+  "se": 0.009246129837429163,
+  "resolved": true,
+  "signs": [
+   false,
+   false,
+   false
+  ]
+ }
+}
