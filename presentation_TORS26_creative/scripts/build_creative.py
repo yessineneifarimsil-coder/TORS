@@ -10,8 +10,8 @@ import notes as NOTES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = os.path.join(os.path.dirname(ROOT), "tors26_extension_intermediate_demand", "results")
-SRC = os.path.join(ROOT, "work", "v2.pptx")
-OUT = os.path.join(ROOT, "build", "TORS26_Conference_15min_Creative.pptx")
+SRC = os.environ.get("TORS_SRC") or os.path.join(ROOT, "work", "v2.pptx")
+OUT = os.environ.get("TORS_OUT") or os.path.join(ROOT, "build", "TORS26_Conference_15min_Creative.pptx")
 ONLY = None
 if "--only" in sys.argv:
     ONLY = {int(x) for x in sys.argv[sys.argv.index("--only") + 1].split(",")}

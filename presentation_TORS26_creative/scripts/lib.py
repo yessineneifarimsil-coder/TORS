@@ -243,6 +243,7 @@ def set_timing(slide, groups):
         old.getparent().remove(old)
     if not groups:
         return
+    assert_single_entrances(groups, "set_timing")
     ids = Ids(2)
     body = "".join(_group_xml(ids, g["stages"], g.get("auto", False)) for g in groups)
     bl = _bld(groups)
@@ -401,8 +402,44 @@ FILTER_KIND = {("10", "fade"): "fade", ("22", "wipe(left)"): "wipe_l", ("22", "w
                ("22", "wipe(up)"): "wipe_t", ("22", "wipe(down)"): "wipe_b", ("53", "fade"): "zoom"}
 
 
-def read_effects(slide):
-    """Existing main sequence as groups of stages of (shape, kind, delay, dur). Entrance/exit/path only."""
+DEDUP_LOG = []
+
+
+def dedupe_entrances(groups, like=None, tag=""):
+    """One entrance per object per click group. A repeated entrance is a copy unless intended; for an object listed
+    in `like` (clone -> reference object) the copy with the reference's kind and timing is kept, otherwise the first.
+    Exits and motion paths are kept as they are."""
+    like = like or {}
+    for gi, g in enumerate(groups, 1):
+        ent = [(si, ei, e) for si, st in enumerate(g["stages"]) for ei, e in enumerate(st)
+               if not (e[1] == "fade_out" or isinstance(e[1], tuple))]
+        by = {}
+        for item in ent:
+            by.setdefault(item[2][0].shape_id, []).append(item)
+        drop = set()
+        for sid, items in by.items():
+            if len(items) < 2:
+                continue
+            name = items[0][2][0].name
+            keep = items[0]
+            ref = like.get(name)
+            if ref:
+                rk = [x[2] for x in ent if x[2][0].name == ref]
+                if rk:
+                    hit = [x for x in items if x[2][1:] == rk[0][1:]]
+                    keep = hit[0] if hit else keep
+            drop |= {(x[0], x[1]) for x in items if x is not keep}
+        before = len(ent)
+        g["stages"] = [[e for ei, e in enumerate(st) if (si, ei) not in drop] for si, st in enumerate(g["stages"])]
+        g["stages"] = [st for st in g["stages"] if st]
+        if drop:
+            DEDUP_LOG.append((tag, gi, before, before - len(drop), len(by)))
+    return groups
+
+
+def read_effects(slide, dedupe=None, like=None, tag=""):
+    """Existing main sequence as groups of stages of (shape, kind, delay, dur). Entrance/exit/path only.
+    With dedupe (default), repeated entrances of one object in one click group are collapsed (dedupe_entrances)."""
     t = slide._element.find(P + "timing")
     if t is None:
         return []
@@ -437,7 +474,20 @@ def read_effects(slide):
                 st.append((byid[spid], kind, delay, dur))
             stages.append(st)
         groups.append({"auto": auto, "stages": stages})
-    return groups
+    if dedupe is None:
+        dedupe = os.environ.get("TORS_NO_DEDUPE") != "1"
+    return dedupe_entrances(groups, like, tag) if dedupe else groups
 
 
-import re  # noqa: E402
+def assert_single_entrances(groups, where=""):
+    for gi, g in enumerate(groups, 1):
+        seen = set()
+        for st in g["stages"]:
+            for shp, kind, *_ in st:
+                if kind == "fade_out" or isinstance(kind, tuple):
+                    continue
+                assert shp.shape_id not in seen, f"{where}: {shp.name} enters twice in click group {gi}"
+                seen.add(shp.shape_id)
+
+
+import os, re  # noqa: E401,E402

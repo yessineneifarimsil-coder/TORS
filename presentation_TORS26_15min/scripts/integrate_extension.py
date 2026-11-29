@@ -155,7 +155,8 @@ def clone_anim(slide, ref, new):
     """Give shape `new` the same entrance effect as `ref`, as a withEffect in the same click group."""
     t = slide._element.find(P + "timing")
     rid, nid = str(ref.shape_id), str(new.shape_id)
-    pars = [c.getparent().getparent() for c in t.iter(P + "cTn") if c.get("presetClass") == "entr"
+    # the effect's own <p:par> (not its parent list: copying the list duplicated every effect of the stage)
+    pars = [c.getparent() for c in t.iter(P + "cTn") if c.get("presetClass") == "entr"
             and any(s.get("spid") == rid for s in c.iter(P + "spTgt"))]
     assert len(pars) == 1, (ref.name, len(pars))
     src = pars[0]

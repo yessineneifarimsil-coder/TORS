@@ -11,8 +11,8 @@ import notes_morph as NM
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = os.path.join(os.path.dirname(ROOT), "tors26_extension_intermediate_demand", "results")
-SRC = os.path.join(ROOT, "TORS26_Conference_15min_Creative.pptx")
-OUT = os.path.join(ROOT, "build", "TORS26_Conference_15min_Morph_Avance.pptx")
+SRC = os.environ.get("TORS_SRC") or os.path.join(ROOT, "TORS26_Conference_15min_Creative.pptx")
+OUT = os.environ.get("TORS_OUT") or os.path.join(ROOT, "build", "TORS26_Conference_15min_Morph_Avance.pptx")
 
 S = json.load(open(os.path.join(EXT, "summary.json")))
 REG = {k: S["all_16"][k]["mean_regret"] for k in ("fixed", "R2", "R4_full", "simple_rule3")}
@@ -41,8 +41,11 @@ assert len(SL) == 25
 FONT = ImageFont.truetype("/usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf", 1000)
 
 
+from build_morph_like import LIKE
+
+
 def groups_without(slide, names):
-    gs = read_effects(slide)
+    gs = read_effects(slide, like=LIKE)
     for g in gs:
         g["stages"] = [[e for e in st if e[0].name not in names] for st in g["stages"]]
         g["stages"] = [st for st in g["stages"] if st]
@@ -183,7 +186,7 @@ def s13():
                "roundRect", fill=None, line=TEAL, lw=34925, adj=8000)
     fa = shape(s, "plan_active_art", pa.left / E - 0.04, pa.top / E - 0.04, pa.width / E + 0.08, pa.height / E + 0.08,
                "roundRect", fill=None, line=TEAL, lw=34925, adj=8000)
-    gs = read_effects(s)
+    gs = read_effects(s, like=LIKE)
     gs[0]["stages"][0] = [(fb, "fade_out", 0, 400), (fa, "fade", 100, 400)] + gs[0]["stages"][0]
     set_timing(s, gs)
     rename(sh(s, "int_pt1320"), "!!Demand1320")

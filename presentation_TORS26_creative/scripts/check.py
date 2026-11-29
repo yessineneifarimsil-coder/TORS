@@ -17,6 +17,9 @@ for s in SL:
             ns += [x.name for x in sh.shapes]
     names.append(ns)
 bad = 0
+EFFECTS = [0]
+CLICKS = [0]
+PAIRS = []
 for i, s in enumerate(SL, 1):
     x = s._element.xml
     morph = "p159:morph" in x
@@ -25,6 +28,7 @@ for i, s in enumerate(SL, 1):
     if dup:
         print(f"  slide {i}: DUPLICATE !! names {dup}"); bad += 1
     if morph and i > 1:
+        PAIRS.append(f"{i-1:02d}->{i:02d}")
         prev = {n for n in names[i - 2] if n.startswith("!!")}
         cur = set(bang)
         print(f"  morph {i-1:02d}->{i:02d}: matched {len(prev & cur)} {sorted(prev & cur)[:8]}  only-prev {len(prev - cur)}  only-new {len(cur - prev)}")
@@ -53,12 +57,23 @@ for i, s in enumerate(SL, 1):
     ct = re.findall(r'<p:cTn id="(\d+)"', x)
     if len(ct) != len(set(ct)):
         print(f"  slide {i}: duplicate cTn ids"); bad += 1
+    # repeated entrances of one object inside one click group
+    tm = s._element.find("{http://schemas.openxmlformats.org/presentationml/2006/main}timing")
+    if tm is not None:
+        Pn = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
+        mains = [c for c in tm.iter(Pn + "cTn") if c.get("nodeType") == "mainSeq"]
+        for k, g in enumerate(mains[0].find(Pn + "childTnLst") if mains else [], 1):
+            ent = [x.find(".//" + Pn + "spTgt").get("spid") for x in g.iter(Pn + "cTn") if x.get("presetClass") == "entr"]
+            if len(ent) != len(set(ent)):
+                print(f"  slide {i} click {k}: {len(ent)} entrances for {len(set(ent))} objects"); bad += 1
+            EFFECTS[0] += sum(1 for x in g.iter(Pn + "cTn") if x.get("presetClass"))
     gs = groups(s._element)
     nclick = sum(1 for a, *_ in gs if not a)
     auto = sum(1 for a, *_ in gs if a)
     h = s.notes_slide.notes_text_frame.text.split("\n")[0]
     nc = int(re.search(r"clicks: (\d+)", h).group(1))
     adv = 'advTm' in x
+    CLICKS[0] += nclick
     flag = "" if nc == nclick else "  <-- MISMATCH"
     if flag: bad += 1
     print(f"  {i:02d} clicks={nclick} auto={auto} notes={nc} advTm={adv} morph={morph}{flag}")
@@ -66,4 +81,6 @@ z = zipfile.ZipFile(f)
 p = z.read("ppt/presentation.xml").decode()
 print("custom shows", re.findall(r'custShow name="([^"]+)"', p), "slides in show", len(re.findall(r"<p:sld r:id", p)))
 print("sections", re.findall(r'section name="([^"]+)"', p))
+print("morph pairs", len(PAIRS), PAIRS)
+print("speaker clicks", CLICKS[0], "| individual effects", EFFECTS[0])
 print("problems", bad)
