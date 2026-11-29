@@ -1,0 +1,54 @@
+"""Package checks: slide count, Morph pairs (unique !! names), animation targets, click counts vs notes, custom show."""
+import re, sys, zipfile
+from collections import Counter
+from pptx import Presentation
+sys.path.insert(0, 'scripts')
+from states import groups
+f = sys.argv[1]
+prs = Presentation(f)
+SL = list(prs.slides)
+print("slides", len(SL))
+names = []
+for s in SL:
+    ns = []
+    for sh in s.shapes:
+        ns.append(sh.name)
+        if sh.shape_type == 6:
+            ns += [x.name for x in sh.shapes]
+    names.append(ns)
+bad = 0
+for i, s in enumerate(SL, 1):
+    x = s._element.xml
+    morph = "p159:morph" in x
+    bang = Counter(n for n in names[i - 1] if n.startswith("!!"))
+    dup = [n for n, c in bang.items() if c > 1]
+    if dup:
+        print(f"  slide {i}: DUPLICATE !! names {dup}"); bad += 1
+    if morph and i > 1:
+        prev = {n for n in names[i - 2] if n.startswith("!!")}
+        cur = set(bang)
+        print(f"  morph {i-1:02d}->{i:02d}: matched {sorted(prev & cur)}  only-prev {len(prev - cur)}  only-new {len(cur - prev)}")
+    ids = {sh.shape_id for sh in s.shapes}
+    for g in s.shapes:
+        if g.shape_type == 6:
+            ids |= {x.shape_id for x in g.shapes}
+    sp = {int(v) for v in re.findall(r'spid="(\d+)"', x)}
+    if not sp <= ids:
+        print(f"  slide {i}: missing animation targets {sp - ids}"); bad += 1
+    ct = re.findall(r'<p:cTn id="(\d+)"', x)
+    if len(ct) != len(set(ct)):
+        print(f"  slide {i}: duplicate cTn ids"); bad += 1
+    gs = groups(s._element)
+    nclick = sum(1 for a, _ in gs if not a)
+    auto = sum(1 for a, _ in gs if a)
+    h = s.notes_slide.notes_text_frame.text.split("\n")[0]
+    nc = int(re.search(r"clicks: (\d+)", h).group(1))
+    adv = 'advTm' in x
+    flag = "" if nc == nclick else "  <-- MISMATCH"
+    if flag: bad += 1
+    print(f"  {i:02d} clicks={nclick} auto={auto} notes={nc} advTm={adv} morph={morph}{flag}")
+z = zipfile.ZipFile(f)
+p = z.read("ppt/presentation.xml").decode()
+print("custom shows", re.findall(r'custShow name="([^"]+)"', p), "slides in show", len(re.findall(r"<p:sld r:id", p)))
+print("sections", re.findall(r'section name="([^"]+)"', p))
+print("problems", bad)
