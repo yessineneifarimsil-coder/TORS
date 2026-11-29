@@ -127,7 +127,7 @@ TAIL = {
 WORDS = lambda t: len(re.sub(r"\[[^\]]*\]", " ", t).split())
 
 
-def apply(SL):
+def apply(SL, SCRIPT=SCRIPT, TAIL=TAIL):
     old_tail = {}
     for i, s in enumerate(SL, 1):
         t = s.notes_slide.notes_text_frame.text

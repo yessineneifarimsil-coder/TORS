@@ -21,11 +21,13 @@ def groups(sld):
     out = []
     for par in main[0].find(P + "childTnLst"):
         auto = any(c.get("evt") == "onBegin" for c in par.find(P + "cTn").find(P + "stCondLst"))
-        ids = []
+        ids, ex = [], []
         for c in par.iter(P + "cTn"):
             if c.get("presetClass") == "entr":
                 ids += [x.get("spid") for x in c.iter(P + "spTgt")]
-        out.append((auto, ids))
+            if c.get("presetClass") == "exit":
+                ex += [x.get("spid") for x in c.iter(P + "spTgt")]
+        out.append((auto, ids, ex))
     return out
 
 
@@ -46,7 +48,7 @@ def main(deck, outdir, sel=None):
             continue
         sld = etree.parse(os.path.join(work, "ppt", "slides", f)).getroot()
         gs = groups(sld)
-        n_click = sum(1 for a, _ in gs if not a)
+        n_click = sum(1 for a, *_ in gs if not a)
         if not gs:
             continue
         plan.append((n, f, gs, n_click))
@@ -73,12 +75,14 @@ def main(deck, outdir, sel=None):
         path = os.path.join(work, "ppt", "slides", f)
         sld = etree.parse(path)
         root = sld.getroot()
-        shown, hidden, clicks = set(), set(), 0
-        for auto, sp in gs:
+        shown, hidden, gone, clicks = set(), set(), set(), 0
+        for auto, sp, ex in gs:
             if not auto:
                 clicks += 1
             (shown if clicks <= k else hidden).update(sp)
-        hidden -= shown
+            if clicks <= k:
+                gone.update(ex)
+        hidden = (hidden - shown) | gone
         for el in list(root.iter()):
             if el.tag.endswith("}cNvPr") and el.get("id") in hidden:
                 shp = el.getparent().getparent()

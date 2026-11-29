@@ -276,13 +276,14 @@ def append_groups(slide, groups):
     if bl is None:
         bl = parse_xml(f'<p:bldLst xmlns:p="{NS["p"]}"/>')
         t.append(bl)
-    have = {b.get("spid") for b in bl}
+    have = {(b.get("spid"), b.get("grpId")) for b in bl}
     for g in groups:
         for st in g["stages"]:
-            for shp, *_ in st:
-                if shp._element.tag == P + "sp" and str(shp.shape_id) not in have:
-                    have.add(str(shp.shape_id))
-                    bl.append(parse_xml(f'<p:bldP xmlns:p="{NS["p"]}" spid="{shp.shape_id}" grpId="0" animBg="1"/>'))
+            for shp, kind, *_ in st:
+                gid = "1" if (kind == "fade_out" or isinstance(kind, tuple)) else "0"
+                if shp._element.tag == P + "sp" and (str(shp.shape_id), gid) not in have:
+                    have.add((str(shp.shape_id), gid))
+                    bl.append(parse_xml(f'<p:bldP xmlns:p="{NS["p"]}" spid="{shp.shape_id}" grpId="{gid}" animBg="1"/>'))
 
 
 def drop_targets(slide, shapes):
@@ -342,3 +343,101 @@ def set_morph(slide, dur_ms=1000):
         anchor.addprevious(el)
     else:
         sld.append(el)
+
+
+# ------------------------------------------------------------------ v3: exits, motion paths, regrouping
+SW, SH = 13.333, 7.5
+
+
+def _path_effect(ids, spid, pts, node, delay, dur):
+    """Motion path through offsets (inches) from the layout position; pts[0] is usually (0, 0)."""
+    a, b = ids(), ids()
+    d = "M " + " L ".join(f"{x / SW:.5f} {y / SH:.5f}" for x, y in pts) + " E"
+    return (f'<p:par><p:cTn id="{a}" presetID="0" presetClass="path" presetSubtype="0" accel="30000" decel="30000" '
+            f'fill="hold" grpId="0" nodeType="{node}"><p:stCondLst><p:cond delay="{delay}"/></p:stCondLst><p:childTnLst>'
+            f'<p:animMotion origin="layout" path="{d}" pathEditMode="relative" rAng="0" ptsTypes="{"A" * len(pts)}">'
+            f'<p:cBhvr><p:cTn id="{b}" dur="{dur}" fill="hold"/><p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl>'
+            f'<p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr>'
+            f'<p:rCtr x="0" y="0"/></p:animMotion></p:childTnLst></p:cTn></p:par>')
+
+
+def _exit_effect(ids, spid, node, delay, dur):
+    a, b, c = ids(), ids(), ids()
+    return (f'<p:par><p:cTn id="{a}" presetID="10" presetClass="exit" presetSubtype="0" fill="hold" grpId="1" '
+            f'nodeType="{node}"><p:stCondLst><p:cond delay="{delay}"/></p:stCondLst><p:childTnLst><p:animEffect '
+            f'transition="out" filter="fade"><p:cBhvr><p:cTn id="{b}" dur="{dur}"/><p:tgtEl><p:spTgt spid="{spid}"/>'
+            f'</p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn id="{c}" dur="1" fill="hold"><p:stCondLst>'
+            f'<p:cond delay="{max(dur - 1, 0)}"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl>'
+            f'<p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to>'
+            f'<p:strVal val="hidden"/></p:to></p:set></p:childTnLst></p:cTn></p:par>')
+
+
+_effect_entr = _effect
+
+
+def _effect(ids, spid, kind, node, delay, dur):      # noqa: F811  (dispatch on kind)
+    if isinstance(kind, tuple) and kind[0] == "path":
+        return _path_effect(ids, spid, kind[1], node, delay, dur)
+    if kind == "fade_out":
+        return _exit_effect(ids, spid, node, delay, dur)
+    return _effect_entr(ids, spid, kind, node, delay, dur)
+
+
+def _bld(groups):                                    # noqa: F811
+    seen, out = set(), ""
+    for g in groups:
+        for st in g["stages"]:
+            for shp, kind, *_ in st:
+                if shp._element.tag != P + "sp":
+                    continue
+                gid = "1" if (kind == "fade_out" or isinstance(kind, tuple)) else "0"
+                if (shp.shape_id, gid) not in seen:
+                    seen.add((shp.shape_id, gid))
+                    out += f'<p:bldP spid="{shp.shape_id}" grpId="{gid}" animBg="1"/>'
+    return out
+
+
+FILTER_KIND = {("10", "fade"): "fade", ("22", "wipe(left)"): "wipe_l", ("22", "wipe(right)"): "wipe_r",
+               ("22", "wipe(up)"): "wipe_t", ("22", "wipe(down)"): "wipe_b", ("53", "fade"): "zoom"}
+
+
+def read_effects(slide):
+    """Existing main sequence as groups of stages of (shape, kind, delay, dur). Entrance/exit/path only."""
+    t = slide._element.find(P + "timing")
+    if t is None:
+        return []
+    byid = {}
+    for s in slide.shapes:
+        byid[s.shape_id] = s
+    main = [c for c in t.iter(P + "cTn") if c.get("nodeType") == "mainSeq"][0].find(P + "childTnLst")
+    groups = []
+    for gpar in main:
+        gctn = gpar.find(P + "cTn")
+        auto = any(c.get("evt") == "onBegin" for c in gctn.find(P + "stCondLst"))
+        stages = []
+        for spar in gctn.find(P + "childTnLst"):
+            st = []
+            for epar in [e for lst in spar.find(P + "cTn").findall(P + "childTnLst") for e in lst]:
+                c = epar.find(P + "cTn")
+                cls, pid = c.get("presetClass"), c.get("presetID")
+                spid = int(c.find(".//" + P + "spTgt").get("spid"))
+                delay = int(c.find(P + "stCondLst/" + P + "cond").get("delay"))
+                durs = [int(x.get("dur")) for x in c.iter(P + "cTn") if x.get("dur") not in (None, "1", "indefinite")]
+                dur = durs[0] if durs else 500
+                if cls == "path":
+                    m = c.find(".//" + P + "animMotion").get("path")
+                    nums = [float(v) for v in re.findall(r"-?\d+\.?\d*(?:e-?\d+)?", m)]
+                    pts = [(nums[i] * SW, nums[i + 1] * SH) for i in range(0, len(nums) - 1, 2)]
+                    kind = ("path", pts)
+                elif cls == "exit":
+                    kind = "fade_out"
+                else:
+                    f = c.find(".//" + P + "animEffect")
+                    kind = FILTER_KIND.get((pid, f.get("filter") if f is not None else ""), "fade")
+                st.append((byid[spid], kind, delay, dur))
+            stages.append(st)
+        groups.append({"auto": auto, "stages": stages})
+    return groups
+
+
+import re  # noqa: E402

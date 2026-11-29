@@ -27,7 +27,18 @@ for i, s in enumerate(SL, 1):
     if morph and i > 1:
         prev = {n for n in names[i - 2] if n.startswith("!!")}
         cur = set(bang)
-        print(f"  morph {i-1:02d}->{i:02d}: matched {sorted(prev & cur)}  only-prev {len(prev - cur)}  only-new {len(cur - prev)}")
+        print(f"  morph {i-1:02d}->{i:02d}: matched {len(prev & cur)} {sorted(prev & cur)[:8]}  only-prev {len(prev - cur)}  only-new {len(cur - prev)}")
+        # arrival objects must be visible when the slide starts; departure objects must still be visible at the end
+        byname = lambda sl: {sh.name: sh.shape_id for sh in sl.shapes}
+        g_new, g_old = groups(s._element), groups(SL[i - 2]._element)
+        entr_new = {x for _, e, _ in g_new for x in e}
+        exit_old = {x for _, _, ex in g_old for x in ex}
+        bn, bo = byname(s), byname(SL[i - 2])
+        for n in prev & cur:
+            if str(bn[n]) in entr_new:
+                print(f"    ! {n} is hidden on arrival (entrance effect on slide {i})"); bad += 1
+            if str(bo[n]) in exit_old:
+                print(f"    ! {n} has left slide {i-1} before the transition"); bad += 1
     ids = {sh.shape_id for sh in s.shapes}
     for g in s.shapes:
         if g.shape_type == 6:
@@ -35,12 +46,16 @@ for i, s in enumerate(SL, 1):
     sp = {int(v) for v in re.findall(r'spid="(\d+)"', x)}
     if not sp <= ids:
         print(f"  slide {i}: missing animation targets {sp - ids}"); bad += 1
+    multi = [c for c in s._element.iter("{http://schemas.openxmlformats.org/presentationml/2006/main}cTn")
+             if len(c.findall("{http://schemas.openxmlformats.org/presentationml/2006/main}childTnLst")) > 1]
+    if multi:
+        print(f"  slide {i}: {len(multi)} timing nodes with several childTnLst"); bad += 1
     ct = re.findall(r'<p:cTn id="(\d+)"', x)
     if len(ct) != len(set(ct)):
         print(f"  slide {i}: duplicate cTn ids"); bad += 1
     gs = groups(s._element)
-    nclick = sum(1 for a, _ in gs if not a)
-    auto = sum(1 for a, _ in gs if a)
+    nclick = sum(1 for a, *_ in gs if not a)
+    auto = sum(1 for a, *_ in gs if a)
     h = s.notes_slide.notes_text_frame.text.split("\n")[0]
     nc = int(re.search(r"clicks: (\d+)", h).group(1))
     adv = 'advTm' in x
