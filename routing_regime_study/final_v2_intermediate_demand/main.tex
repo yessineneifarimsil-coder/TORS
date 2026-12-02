@@ -665,8 +665,11 @@ central cell SP is better at 1080\,veh/h and DTT at 1320\,veh/h, both resolved, 
 exception lies in $(1080,1320]$. Under balanced timing the margin is already positive at
 1080\,veh/h in all four cells, but in three of them one of the three seeds still favours SP,
 so the resolved bracket remains $(720,1200]$; only the balanced central cell is resolved at
-1080\,veh/h, where its 720\,veh/h endpoint is the unresolved one. Both fitted R2 thresholds,
-960 and 1440\,veh/h, lie inside the narrowed intervals.
+1080\,veh/h, where its 720\,veh/h endpoint is the unresolved one. The R2 thresholds, 960 and
+1440\,veh/h, are fitted parameters of the selection rule, not estimates of these brackets, and
+the narrowed brackets contradict one of them: under arterial priority with the central
+restriction, DTT already has the lowest cost at 1320\,veh/h, below the 1440\,veh/h threshold,
+so R2 still selects SP there, with a regret of 0.183 (Section~\ref{sec:e5}).
 
 \begin{table}[htb]
 \centering\footnotesize
