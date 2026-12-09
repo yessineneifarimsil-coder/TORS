@@ -1,0 +1,634 @@
+=== slide 1 COVER
+   2 PICTURE (13) hero                     0.00  0.00 13.33  7.50 
+   3 PICTURE (13) overlay                  0.00  0.00 13.33  7.50 
+   4 TEXT_BOX (17 conf                     0.70  1.05  6.00  0.32 IC TORS'26
+   5 PLACEHOLDER  Text 0                   0.70  1.55  6.10  2.25 Context-Dependent Selection of Urban Routing Polic
+   6 TEXT_BOX (17 subtitle                 0.70  3.90  5.20  0.80 Regime effects, decision value and generalisation 
+   7 TEXT_BOX (17 authors                  0.70  5.25  6.80  0.40 Mohamed Yessine Naifar1, 2    Ahmed Frikha1    Nad
+   8 TEXT_BOX (17 affil                    0.70  5.72  6.80  0.60 1 OLID Laboratory, ISGIS, University of Sfax, Tuni
+=== slide 2 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 THE OPERATOR'S QUESTION
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Which routing policy should this network run?
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Before each traffic episode, you switch on one pol
+   5 AUTO_SHAPE ( net_0                    3.40  2.25  0.00  0.55 
+   6 AUTO_SHAPE ( net_1                    3.40  4.90  0.00  0.55 
+   7 AUTO_SHAPE ( net_2                    4.70  2.25  0.00  0.55 
+   8 AUTO_SHAPE ( net_3                    4.70  4.90  0.00  0.55 
+   9 AUTO_SHAPE ( net_4                    2.10  2.80  0.00  2.10 
+  10 AUTO_SHAPE ( net_5                    3.40  2.80  0.00  2.10 
+  11 AUTO_SHAPE ( net_6                    4.70  2.80  0.00  2.10 
+  12 AUTO_SHAPE ( net_7                    6.00  2.80  0.00  2.10 
+  13 AUTO_SHAPE ( net_8                    0.90  2.80  1.20  1.05 
+  14 AUTO_SHAPE ( net_9                    6.00  2.80  1.20  1.05 
+  15 AUTO_SHAPE ( net_10                   0.90  3.85  1.20  0.00 
+  16 AUTO_SHAPE ( net_11                   6.00  3.85  1.20  0.00 
+  17 AUTO_SHAPE ( net_12                   0.90  3.85  1.20  1.05 
+  18 AUTO_SHAPE ( net_13                   6.00  3.85  1.20  1.05 
+  19 AUTO_SHAPE ( net_14                   2.10  2.80  1.30  0.00 
+  20 AUTO_SHAPE ( net_15                   3.40  2.80  1.30  0.00 
+  21 AUTO_SHAPE ( net_16                   4.70  2.80  1.30  0.00 
+  22 AUTO_SHAPE ( net_17                   2.10  3.85  1.30  0.00 
+  23 AUTO_SHAPE ( net_18                   3.40  3.85  1.30  0.00 
+  24 AUTO_SHAPE ( net_19                   4.70  3.85  1.30  0.00 
+  25 AUTO_SHAPE ( net_20                   2.10  4.90  1.30  0.00 
+  26 AUTO_SHAPE ( net_21                   3.40  4.90  1.30  0.00 
+  27 AUTO_SHAPE ( net_22                   4.70  4.90  1.30  0.00 
+  28 AUTO_SHAPE ( net_23                   3.78  2.80  0.54  0.00 
+  29 AUTO_SHAPE ( net_24                   3.78  3.85  0.54  0.00 
+  30 AUTO_SHAPE ( net_25                   3.78  4.90  0.54  0.00 
+  31 AUTO_SHAPE ( net_26                   2.00  2.70  0.20  0.20 
+  32 AUTO_SHAPE ( net_27                   3.30  2.70  0.20  0.20 
+  33 AUTO_SHAPE ( net_28                   4.60  2.70  0.20  0.20 
+  34 AUTO_SHAPE ( net_29                   5.90  2.70  0.20  0.20 
+  35 AUTO_SHAPE ( net_30                   2.00  3.75  0.20  0.20 
+  36 AUTO_SHAPE ( net_31                   3.30  3.75  0.20  0.20 
+  37 AUTO_SHAPE ( net_32                   4.60  3.75  0.20  0.20 
+  38 AUTO_SHAPE ( net_33                   5.90  3.75  0.20  0.20 
+  39 AUTO_SHAPE ( net_34                   2.00  4.80  0.20  0.20 
+  40 AUTO_SHAPE ( net_35                   3.30  4.80  0.20  0.20 
+  41 AUTO_SHAPE ( net_36                   4.60  4.80  0.20  0.20 
+  42 AUTO_SHAPE ( net_37                   5.90  4.80  0.20  0.20 
+  43 AUTO_SHAPE ( net_38                   0.62  3.57  0.56  0.56 O
+  44 AUTO_SHAPE ( net_39                   6.92  3.57  0.56  0.56 D
+  45 TEXT_BOX (17 netlab0                  3.48  2.44  2.45  0.26 upper corridor  40 km/h · 1 lane
+  46 TEXT_BOX (17 netlab1                  3.48  3.49  2.45  0.26 central corridor  50 km/h · 1 lane
+  47 TEXT_BOX (17 netlab2                  3.48  4.54  2.45  0.26 lower corridor  60 km/h · 2 lanes
+  48 TEXT_BOX (17 netlegend                0.60  5.55  6.80  0.25 dashed: north–south cross traffic   ·   pink: cand
+  49 TEXT_BOX (17 stat0                    0.60  5.95  2.15  0.85 12 | signalised junctions
+  50 TEXT_BOX (17 stat1                    2.90  5.95  2.15  0.85 29 | legal O→D paths
+  51 TEXT_BOX (17 stat2                    5.20  5.95  2.15  0.85 3 | restriction sites, at most one active
+  52 AUTO_SHAPE ( card0                    7.85  2.00  4.88  1.15 Shortest path | minimum static route length
+  53 AUTO_SHAPE ( cardpill0                8.05  2.38  1.25  0.40 SP
+  54 AUTO_SHAPE ( card1                    7.85  3.33  4.88  1.15 Dynamic travel time | minimum travel time on the l
+  55 AUTO_SHAPE ( cardpill1                8.05  3.71  1.25  0.40 DTT
+  56 AUTO_SHAPE ( card2                    7.85  4.66  4.88  1.15 Time-constrained eco-routing | minimum estimated C
+  57 AUTO_SHAPE ( cardpill2                8.05  5.04  1.25  0.40 TECO10
+  58 TEXT_BOX (17 oneroute                 7.85  6.10  4.88  0.35 One route per vehicle, at departure; no rerouting.
+  59 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §4.1, §4.2, Table 1, Table 2, F
+  60 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 2
+=== slide 3 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 A FIRST SURPRISE
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Change only the green split, and the best policy f
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 1,200 veh/h on the primary flow  ·  lower corridor
+   5 AUTO_SHAPE ( a_bg                     0.60  2.05  5.92  3.55 
+   6 TEXT_BOX (17 a_name                   1.00  2.35  5.12  0.45 Balanced plan
+   7 TEXT_BOX (17 a_cyc                    1.00  2.95  3.00  0.25 60 s signal cycle
+   8 AUTO_SHAPE ( a_seg0                   1.00  3.23  2.22  0.50 east–west 26 s
+   9 AUTO_SHAPE ( a_seg1                   3.22  3.23  0.34  0.50 
+  10 AUTO_SHAPE ( a_seg2                   3.56  3.23  2.22  0.50 north–south 26 s
+  11 AUTO_SHAPE ( a_seg3                   5.78  3.23  0.34  0.50 
+  12 TEXT_BOX (17 a_low                    1.00  4.10  3.00  0.30 Lowest observed cost
+  13 AUTO_SHAPE ( a_win                    1.00  4.50  2.00  0.78 DTT
+  14 TEXT_BOX (17 a_margin                 3.25  4.67  3.02  0.45 SP − DTT = +0.42 cost units
+  15 AUTO_SHAPE ( b_bg                     6.81  2.05  5.92  3.55 
+  16 TEXT_BOX (17 b_name                   7.21  2.35  5.12  0.45 Arterial priority
+  17 TEXT_BOX (17 b_cyc                    7.21  2.95  3.00  0.25 60 s signal cycle
+  18 AUTO_SHAPE ( b_seg0                   7.21  3.23  3.07  0.50 east–west 36 s
+  19 AUTO_SHAPE ( b_seg1                  10.28  3.23  0.34  0.50 
+  20 AUTO_SHAPE ( b_seg2                  10.62  3.23  1.37  0.50 north–south 16 s
+  21 AUTO_SHAPE ( b_seg3                  11.99  3.23  0.34  0.50 
+  22 TEXT_BOX (17 b_low                    7.21  4.10  3.00  0.30 Lowest observed cost
+  23 AUTO_SHAPE ( b_win                    7.21  4.50  2.00  0.78 SP
+  24 TEXT_BOX (17 b_margin                 9.46  4.67  3.02  0.45 SP − DTT = −0.10 cost units
+  25 TEXT_BOX (17 question                 0.60  5.95 12.13  0.55 Which policy do you switch on, and what is switchi
+  26 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Table 3 (margins +0.4196 ± 0.03
+  27 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 3
+=== slide 4 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 THE DECISION
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 The selector picks a policy; the policy picks rout
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Only Level 1 is evaluated here. The three policies
+   5 AUTO_SHAPE ( A_bg                     0.60  2.20  3.45  3.00 
+   6 TEXT_BOX (17 A_h                      0.90  2.50  3.00  0.30 KNOWN BEFORE THE EPISODE
+   7 TEXT_BOX (17 A_list                   0.90  2.95  2.95  1.30 scheduled demand | planned restriction | signal pl
+   8 TEXT_BOX (17 A_note                   0.90  4.45  2.90  0.55 No realised travel time, queue or emission
+   9 AUTO_SHAPE ( B_arrow                  4.20  3.48  0.60  0.44 
+  10 AUTO_SHAPE ( C_arrow                  8.69  3.48  0.60  0.44 
+  11 AUTO_SHAPE ( B_bg                     4.95  2.20  3.60  3.00 
+  12 TEXT_BOX (17 B_h                      5.25  2.50  3.00  0.30 LEVEL 1
+  13 TEXT_BOX (17 B_t                      5.25  2.85  3.10  0.50 Policy selector
+  14 TEXT_BOX (17 B_d                      5.25  3.40  3.05  0.60 chooses one policy for the whole episode
+  15 AUTO_SHAPE ( B_p0                     5.25  4.40  0.85  0.40 SP
+  16 AUTO_SHAPE ( B_p1                     6.20  4.40  0.90  0.40 DTT
+  17 AUTO_SHAPE ( B_p2                     7.20  4.40  1.10  0.40 TECO10
+  18 AUTO_SHAPE ( C_bg                     9.44  2.20  3.29  3.00 
+  19 TEXT_BOX (17 C_h                      9.74  2.50  2.80  0.30 LEVEL 2
+  20 TEXT_BOX (17 C_t                      9.74  2.85  2.80  0.50 Active policy
+  21 TEXT_BOX (17 C_d                      9.74  3.40  2.75  0.90 assigns each vehicle one of the 29 legal paths, at
+  22 TEXT_BOX (17 rice                     0.60  5.65 12.13  0.45 Algorithm selection in the sense of Rice (1976): t
+  23 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §1, §3.1. Rice, J.R. (1976) The
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 4
+=== slide 5 DARK
+   2 PICTURE (13) agimg                    7.10  0.00  6.23  7.50 
+   3 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 THREE QUESTIONS
+   4 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 What this talk answers
+   5 TEXT_BOX (17 qn0                      0.60  2.10  1.20  0.90 01
+   6 TEXT_BOX (17 qt0                      1.85  2.22  4.90  0.90 Where does the preferred policy change?
+   7 TEXT_BOX (17 qn1                      0.60  3.55  1.20  0.90 02
+   8 TEXT_BOX (17 qt1                      1.85  3.67  4.90  0.90 What is adapting worth?
+   9 TEXT_BOX (17 qn2                      0.60  5.00  1.20  0.90 03
+  10 TEXT_BOX (17 qt2                      1.85  5.12  4.90  0.90 Does it hold on contexts never seen?
+  11 TEXT_BOX (17 agnote                   0.60  6.35  6.20  0.50 Measured on 432 completed SUMO simulations, with d
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 5
+=== slide 6 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 THE BENCHMARK
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 24 traffic contexts, 432 paired SUMO runs
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 A full factorial on one fixed network. Each contex
+   5 TEXT_BOX (17 blk0                     0.60  2.00  2.55  1.90 3 | demand levels | 720 · 1,200 · 1,680 veh/h
+   6 TEXT_BOX (17 blk1                     3.78  2.00  2.55  1.90 4 | restriction settings | none · upper · central 
+   7 TEXT_BOX (17 blk2                     6.96  2.00  2.55  1.90 2 | signal plans | balanced 26/26 s · arterial 36/
+   8 TEXT_BOX (17 blk3                    10.20  2.00  2.55  1.90 24 | contexts | on one 3 × 4 signalised mesh
+   9 TEXT_BOX (17 op0                      3.13  2.20  0.55  0.80 ×
+  10 TEXT_BOX (17 op1                      6.31  2.20  0.55  0.80 ×
+  11 TEXT_BOX (17 op2                      9.52  2.20  0.55  0.80 =
+  12 AUTO_SHAPE ( runs                     0.60  4.30  5.90  2.30 EVERY CONTEXT | 6 routing settings × 3 paired seed
+  13 AUTO_SHAPE ( pf_bg                    6.81  4.30  5.92  2.30 
+  14 TEXT_BOX (17 pf_h                     7.10  4.50  2.40  0.35 Decision portfolio
+  15 AUTO_SHAPE ( pf_p0                    9.35  4.48  0.85  0.38 SP
+  16 AUTO_SHAPE ( pf_p1                   10.30  4.48  0.90  0.38 DTT
+  17 AUTO_SHAPE ( pf_p2                   11.30  4.48  1.10  0.38 TECO10
+  18 TEXT_BOX (17 pf_chk                   7.10  5.00  5.40  0.32 Checks only: TECO05 · TECO15 · ECO
+  19 TEXT_BOX (17 pf_pair                  7.10  5.38  5.40  0.32 Paired: one seed gives the same demand under every
+  20 TEXT_BOX (17 pf_unit                  7.10  5.85  5.40  0.55 The unit of decision is the context: 24 instances,
+  21 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §5.1, §5.2, Tables 1–2. SUMO: L
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 6
+=== slide 7 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 THE SCORE
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 One cost for time and CO₂; regret prices a choice
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Lower is better. Fixed references keep costs compa
+   5 AUTO_SHAPE ( formula                  0.60  1.95 12.13  1.25 cost  =  ½ × journey time ÷ 542.844 s   +   ½ × ta
+   6 TEXT_BOX (17 wx_h                     0.60  3.45  5.00  0.30 Worked example · mean over the 24 contexts
+   7 TEXT_BOX (17 wx_c0                    5.20  3.45  2.00  0.30 journey time
+   8 TEXT_BOX (17 wx_c1                    7.30  3.45  2.00  0.30 CO₂ per vehicle
+   9 TEXT_BOX (17 wx_c2                    9.40  3.45  2.00  0.30 cost
+  10 AUTO_SHAPE ( r1_bg                    0.60  3.85 12.13  0.66 
+  11 TEXT_BOX (17 r1_a                     0.85  4.02  4.30  0.35 Fixed DTT in every context
+  12 TEXT_BOX (17 r1_b                     5.20  4.02  2.00  0.35 425.17 s
+  13 TEXT_BOX (17 r1_c                     7.30  4.02  2.00  0.35 1,145.36 g
+  14 TEXT_BOX (17 r1_d                     9.40  4.02  3.20  0.35 0.392 + 0.453 = 0.845
+  15 AUTO_SHAPE ( r2_bg                    0.60  4.65 12.13  0.66 
+  16 TEXT_BOX (17 r2_a                     0.85  4.82  4.30  0.35 Best policy in each context (hindsight)
+  17 TEXT_BOX (17 r2_b                     5.20  4.82  2.00  0.35 409.25 s
+  18 TEXT_BOX (17 r2_c                     7.30  4.82  2.00  0.35 1,106.12 g
+  19 TEXT_BOX (17 r2_d                     9.40  4.82  3.20  0.35 0.377 + 0.438 = 0.815
+  20 AUTO_SHAPE ( regret                   0.60  5.55 12.13  1.25 Regret of fixed DTT  =  0.845 − 0.815  =  0.030 | 
+  21 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Eq. (1), §4.3, §6.4. Costs comp
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 7
+=== slide 8 SECTION
+   2 PICTURE (13) divimg                   0.00  0.00 13.33  7.50 
+   3 PICTURE (13) overlay                  0.00  0.00 13.33  7.50 
+   4 TEXT_BOX (17 divnum                   0.70  1.55  4.00  1.70 01
+   5 PLACEHOLDER  Text 0                   0.70  3.35  6.40  1.60 Where does the preferred policy change?
+   6 TEXT_BOX (17 divsub                   0.70  5.15  6.20  1.00 Regimes of demand and signal timing
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 8
+=== slide 9 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 01 · WHERE THE PREFERENCE CHANGES
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 SP wins low, DTT wins high, the middle is mixed
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Policy with the lowest observed cost in each of th
+   5 TEXT_BOX (17 hg0                      2.15  2.10  2.12  0.30 no restriction
+   6 TEXT_BOX (17 hg1                      4.35  2.10  2.12  0.30 upper
+   7 TEXT_BOX (17 hg2                      6.55  2.10  2.12  0.30 central
+   8 TEXT_BOX (17 hg3                      8.75  2.10  2.12  0.30 lower
+   9 TEXT_BOX (17 hs0                      2.15  2.47  1.02  0.28 balanced
+  10 TEXT_BOX (17 hs1                      3.25  2.47  1.02  0.28 arterial
+  11 TEXT_BOX (17 hs2                      4.35  2.47  1.02  0.28 balanced
+  12 TEXT_BOX (17 hs3                      5.45  2.47  1.02  0.28 arterial
+  13 TEXT_BOX (17 hs4                      6.55  2.47  1.02  0.28 balanced
+  14 TEXT_BOX (17 hs5                      7.65  2.47  1.02  0.28 arterial
+  15 TEXT_BOX (17 hs6                      8.75  2.47  1.02  0.28 balanced
+  16 TEXT_BOX (17 hs7                      9.85  2.47  1.02  0.28 arterial
+  17 TEXT_BOX (17 hr0                      0.60  3.00  1.35  0.65 720 | veh/h
+  18 TEXT_BOX (17 hr1                      0.60  3.92  1.35  0.65 1,200 | veh/h
+  19 TEXT_BOX (17 hr2                      0.60  4.84  1.35  0.65 1,680 | veh/h
+  20 AUTO_SHAPE ( c0_0                     2.15  2.90  1.02  0.80 SP
+  21 AUTO_SHAPE ( c0_1                     3.25  2.90  1.02  0.80 SP
+  22 AUTO_SHAPE ( c0_2                     4.35  2.90  1.02  0.80 SP
+  23 AUTO_SHAPE ( c0_3                     5.45  2.90  1.02  0.80 SP
+  24 AUTO_SHAPE ( c0_4                     6.55  2.90  1.02  0.80 SP
+  25 AUTO_SHAPE ( c0_5                     7.65  2.90  1.02  0.80 SP
+  26 AUTO_SHAPE ( c0_6                     8.75  2.90  1.02  0.80 SP
+  27 AUTO_SHAPE ( c0_7                     9.85  2.90  1.02  0.80 SP
+  28 AUTO_SHAPE ( c1_0                     2.15  3.82  1.02  0.80 TECO10
+  29 AUTO_SHAPE ( c1_1                     3.25  3.82  1.02  0.80 SP
+  30 AUTO_SHAPE ( c1_2                     4.35  3.82  1.02  0.80 TECO10
+  31 AUTO_SHAPE ( c1_3                     5.45  3.82  1.02  0.80 SP
+  32 AUTO_SHAPE ( c1_4                     6.55  3.82  1.02  0.80 DTT
+  33 AUTO_SHAPE ( c1_5                     7.65  3.82  1.02  0.80 TECO10
+  34 AUTO_SHAPE ( c1_6                     8.75  3.82  1.02  0.80 DTT
+  35 AUTO_SHAPE ( c1_7                     9.85  3.82  1.02  0.80 SP
+  36 AUTO_SHAPE ( c2_0                     2.15  4.74  1.02  0.80 DTT
+  37 AUTO_SHAPE ( c2_1                     3.25  4.74  1.02  0.80 DTT
+  38 AUTO_SHAPE ( c2_2                     4.35  4.74  1.02  0.80 DTT
+  39 AUTO_SHAPE ( c2_3                     5.45  4.74  1.02  0.80 DTT
+  40 AUTO_SHAPE ( c2_4                     6.55  4.74  1.02  0.80 DTT
+  41 AUTO_SHAPE ( c2_5                     7.65  4.74  1.02  0.80 DTT
+  42 AUTO_SHAPE ( c2_6                     8.75  4.74  1.02  0.80 DTT
+  43 AUTO_SHAPE ( c2_7                     9.85  4.74  1.02  0.80 DTT
+  44 TEXT_BOX (17 sm0                     11.15  3.15  1.60  0.35 SP 8 of 8
+  45 TEXT_BOX (17 sm1                     11.15  3.84  1.60  0.80 SP 3 | TECO10 3 | DTT 2
+  46 TEXT_BOX (17 sm2                     11.15  4.99  1.60  0.35 DTT 8 of 8
+  47 AUTO_SHAPE ( lg_box                   2.15  5.72  0.45  0.30 
+  48 TEXT_BOX (17 lg_t                     2.72  5.74  6.00  0.30 margin SP − DTT within 2 standard errors (not reso
+  49 TEXT_BOX (17 compl                    0.60  6.25 12.13  0.45 All three policies win somewhere: the portfolio is
+  50 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Fig. 3b, §6.2, Table 3. Dashed:
+  51 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 9
+=== slide 10 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 01 · WHERE THE PREFERENCE CHANGES
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Arterial priority pushes the switch to higher dema
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Interval where SP − DTT changes sign, per restrict
+   5 AUTO_SHAPE ( balF_bg                  0.60  1.95  5.92  3.30 
+   6 TEXT_BOX (17 balF_t                   0.90  2.10  5.00  0.40 Balanced plan  26 s / 26 s
+   7 AUTO_SHAPE ( balF_g0                  2.15  2.60  0.00  2.10 
+   8 TEXT_BOX (17 balF_tk0                 1.70  4.75  0.90  0.28 720
+   9 AUTO_SHAPE ( balF_g1                  4.15  2.60  0.00  2.10 
+  10 TEXT_BOX (17 balF_tk1                 3.70  4.75  0.90  0.28 1,200
+  11 AUTO_SHAPE ( balF_g2                  6.15  2.60  0.00  2.10 
+  12 TEXT_BOX (17 balF_tk2                 5.70  4.75  0.90  0.28 1,680
+  13 TEXT_BOX (17 balF_r0                  0.90  2.71  1.20  0.30 no restriction
+  14 AUTO_SHAPE ( balB0                    2.15  2.68  2.00  0.36 SP → DTT
+  15 TEXT_BOX (17 balF_r1                  0.90  3.21  1.20  0.30 upper
+  16 AUTO_SHAPE ( balB1                    2.15  3.18  2.00  0.36 SP → DTT
+  17 TEXT_BOX (17 balF_r2                  0.90  3.71  1.20  0.30 central
+  18 AUTO_SHAPE ( balB2                    2.15  3.68  2.00  0.36 SP → DTT
+  19 TEXT_BOX (17 balF_r3                  0.90  4.21  1.20  0.30 lower
+  20 AUTO_SHAPE ( balB3                    2.15  4.18  2.00  0.36 SP → DTT
+  21 AUTO_SHAPE ( artF_bg                  6.81  1.95  5.92  3.30 
+  22 TEXT_BOX (17 artF_t                   7.11  2.10  5.00  0.40 Arterial priority  36 s / 16 s
+  23 AUTO_SHAPE ( artF_g0                  8.36  2.60  0.00  2.10 
+  24 TEXT_BOX (17 artF_tk0                 7.91  4.75  0.90  0.28 720
+  25 AUTO_SHAPE ( artF_g1                 10.36  2.60  0.00  2.10 
+  26 TEXT_BOX (17 artF_tk1                 9.91  4.75  0.90  0.28 1,200
+  27 AUTO_SHAPE ( artF_g2                 12.36  2.60  0.00  2.10 
+  28 TEXT_BOX (17 artF_tk2                11.91  4.75  0.90  0.28 1,680
+  29 TEXT_BOX (17 artF_r0                  7.11  2.71  1.20  0.30 no restriction
+  30 AUTO_SHAPE ( artB0                   10.36  2.68  2.00  0.36 SP → DTT
+  31 TEXT_BOX (17 artF_r1                  7.11  3.21  1.20  0.30 upper
+  32 AUTO_SHAPE ( artB1                   10.36  3.18  2.00  0.36 SP → DTT
+  33 TEXT_BOX (17 artF_r2                  7.11  3.71  1.20  0.30 central
+  34 AUTO_SHAPE ( artB2                    8.36  3.68  2.00  0.36 SP → DTT
+  35 TEXT_BOX (17 artF_r3                  7.11  4.21  1.20  0.30 lower
+  36 AUTO_SHAPE ( artB3                   10.36  4.18  2.00  0.36 SP → DTT
+  37 AUTO_SHAPE ( mm                       0.60  5.45 12.13  1.30 Mean margin SP − DTT at 1,200 veh/h:   +0.52 balan
+  38 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Table 3, Fig. 3a, §6.2 (mean ma
+  39 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 10
+=== slide 11 LIGHT_NARROW
+   2 PICTURE (13) qimg                     8.75  0.00  4.58  7.50 
+   3 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 01 · WHY IT FLIPS
+   4 PLACEHOLDER  Text 0                   0.60  0.62  7.70  1.10 Congestion erodes SP's distance advantage
+   5 TEXT_BOX (17 kicker                   0.60  1.38  7.80  0.55 Journey time SP minus DTT, mean over the 8 context
+   6 AUTO_SHAPE ( zero                     2.25  2.45  0.00  2.30 
+   7 TEXT_BOX (17 zero_t                   2.05  4.78  0.40  0.25 0
+   8 TEXT_BOX (17 m0_l                     0.60  2.63  1.45  0.32 720 veh/h
+   9 AUTO_SHAPE ( m0_in                    2.09  2.55  0.16  0.48 
+  10 TEXT_BOX (17 m0_v                     2.37  2.64  2.50  0.30 −17.9 s  SP faster
+  11 TEXT_BOX (17 m1_l                     0.60  3.38  1.45  0.32 1,200 veh/h
+  12 AUTO_SHAPE ( m1_in                    2.25  3.30  0.76  0.48 
+  13 AUTO_SHAPE ( m1_w                     3.01  3.30  0.16  0.48 
+  14 TEXT_BOX (17 m1_v                     3.27  3.39  1.20  0.30 +102.8 s
+  15 TEXT_BOX (17 m2_l                     0.60  4.13  1.45  0.32 1,680 veh/h
+  16 AUTO_SHAPE ( m2_in                    2.25  4.05  1.02  0.48 
+  17 AUTO_SHAPE ( m2_w                     3.27  4.05  3.94  0.48 
+  18 TEXT_BOX (17 m2_v                     7.30  4.14  1.20  0.30 +554.9 s
+  19 TEXT_BOX (17 m2_wl                    3.42  4.12  3.00  0.30 441.2 s waiting to enter
+  20 AUTO_SHAPE ( lg1                      2.25  4.98  0.25  0.20 
+  21 TEXT_BOX (17 lg1t                     2.58  4.95  1.60  0.27 in-network time
+  22 AUTO_SHAPE ( lg2                      4.20  4.98  0.25  0.20 
+  23 TEXT_BOX (17 lg2t                     4.53  4.95  2.60  0.27 waiting to enter the network
+  24 AUTO_SHAPE ( fact0                    0.60  5.50  2.50  1.25 Route length | SP is 250–288 m shorter at every le
+  25 AUTO_SHAPE ( fact1                    3.22  5.50  2.50  1.25 Speed, 720 → 1,680 veh/h | SP 37.8 → 18.3 km/h (−5
+  26 AUTO_SHAPE ( fact2                    5.84  5.50  2.50  1.25 Waiting to enter, 1,680 | SP 447.5 s  ·  DTT 6.3 s
+  27 TEXT_BOX (17 source                   0.60  6.98  7.90  0.32 Decomposition, not causal proof. Source: manuscrip
+  28 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 11
+=== slide 12 SECTION
+   2 PICTURE (13) divimg                   0.00  0.00 13.33  7.50 
+   3 PICTURE (13) overlay                  0.00  0.00 13.33  7.50 
+   4 TEXT_BOX (17 divnum                   0.70  1.55  4.00  1.70 02
+   5 PLACEHOLDER  Text 0                   0.70  3.35  6.40  1.60 What is adapting worth?
+   6 TEXT_BOX (17 divsub                   0.70  5.15  6.20  1.00 Decision regret against the best fixed policy and 
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 12
+=== slide 13 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 02 · WHAT ADAPTING IS WORTH
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Picking the right fixed policy matters most
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Mean decision regret over the 24 contexts (cost un
+   5 AUTO_SHAPE ( axis                     3.00  2.00  0.00  3.95 
+   6 TEXT_BOX (17 rb0_l                    0.60  2.20  2.20  0.32 Fixed SP
+   7 AUTO_SHAPE ( rb0_b                    3.00  2.10  6.37  0.52 
+   8 TEXT_BOX (17 rb0_v                    9.48  2.20  1.00  0.32 0.318
+   9 TEXT_BOX (17 rb1_l                    0.60  2.96  2.20  0.32 Fixed TECO10
+  10 AUTO_SHAPE ( rb1_b                    3.00  2.86  4.15  0.52 
+  11 TEXT_BOX (17 rb1_v                    7.27  2.96  1.00  0.32 0.208
+  12 TEXT_BOX (17 rb2_l                    0.60  3.72  2.20  0.32 Fixed DTT
+  13 AUTO_SHAPE ( rb2_b                    3.00  3.62  0.60  0.52 
+  14 TEXT_BOX (17 rb2_v                    3.72  3.72  1.00  0.32 0.030
+  15 TEXT_BOX (17 rb3_l                    0.60  4.48  2.20  0.32 Tree selector
+  16 AUTO_SHAPE ( rb3_b                    3.00  4.38  0.12  0.52 
+  17 TEXT_BOX (17 rb3_v                    3.24  4.48  1.00  0.32 0.006
+  18 TEXT_BOX (17 rb4_l                    0.60  5.24  2.20  0.32 Hindsight
+  19 AUTO_SHAPE ( rb4_b                    3.00  5.14  0.02  0.52 
+  20 TEXT_BOX (17 rb4_v                    3.12  5.24  1.00  0.32 0
+  21 AUTO_SHAPE ( gap                      7.60  3.60  5.13  2.10 0.288 | between the worst and the best fixed polic
+  22 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Selector: depth-3 regression tree, leave-one-conte
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 13
+=== slide 14 DARK
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 02 · WHAT ADAPTING IS WORTH
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Adapting avoids 79.9 % of fixed DTT's regret
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Same quantity, axis zoomed ×10. Leave-one-context-
+   5 AUTO_SHAPE ( axis                     2.75  2.15  0.00  2.45 
+   6 TEXT_BOX (17 zb0_l                    0.60  2.34  1.95  0.32 Fixed DTT
+   7 AUTO_SHAPE ( zb0_b                    2.75  2.25  4.10  0.50 
+   8 TEXT_BOX (17 zb0_v                    6.97  2.34  1.20  0.32 0.03018
+   9 TEXT_BOX (17 zb1_l                    0.60  3.09  1.95  0.32 Tree selector
+  10 AUTO_SHAPE ( zb1_b                    2.75  3.00  0.82  0.50 
+  11 TEXT_BOX (17 zb1_v                    3.69  3.09  1.20  0.32 0.00606
+  12 TEXT_BOX (17 zb2_l                    0.60  3.84  1.95  0.32 Hindsight
+  13 AUTO_SHAPE ( zb2_b                    2.75  3.75  0.02  0.50 
+  14 TEXT_BOX (17 zb2_v                    2.87  3.84  1.20  0.32 0
+  15 AUTO_SHAPE ( brk                      3.57  4.62  3.28  0.00 
+  16 TEXT_BOX (17 brk_t                    3.57  4.70  3.28  0.30 0.02412 avoided
+  17 TEXT_BOX (17 big                      8.55  2.00  4.20  2.10 79.9 % | of fixed DTT's regret avoided | (0.03018 
+  18 TEXT_BOX (17 big2                     8.55  4.25  4.20  0.55 21 of 24  lowest-cost choices
+  19 TEXT_BOX (17 lvl_h                    0.60  5.25  6.00  0.30 Regret by demand level: fixed DTT → tree
+  20 AUTO_SHAPE ( lvl0                     0.60  5.60  2.40  1.00 720 veh/h | 0.034 → 0
+  21 AUTO_SHAPE ( lvl1                     3.15  5.60  2.40  1.00 1,200 veh/h | 0.056 → 0.018
+  22 AUTO_SHAPE ( lvl2                     5.70  5.60  2.40  1.00 1,680 veh/h | 0 → 0
+  23 TEXT_BOX (17 caveat                   8.55  5.75  4.40  0.75 A share of decision headroom, not a 79.9 % cut in 
+  24 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §6.4, Eq. (2), Table 6, Fig. 4b
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 14
+=== slide 15 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 02 · WHAT ADAPTING IS WORTH
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Per vehicle: 13 s and 31 g less than fixed DTT
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Tree selector versus fixed DTT, measured vehicles 
+   5 AUTO_SHAPE ( A_bg                     0.60  1.95  5.92  4.00 
+   6 TEXT_BOX (17 A_h                      1.00  2.20  5.00  0.35 Mean journey time
+   7 TEXT_BOX (17 A_big                    1.00  2.60  5.30  1.15 −13.0 s   −3.06 %
+   8 TEXT_BOX (17 A_line                   1.00  3.85  5.30  0.35 fixed DTT 425.17 s  →  tree 412.17 s
+   9 AUTO_SHAPE ( A_track                  1.00  4.60  5.10  0.32 
+  10 AUTO_SHAPE ( A_fill                   1.00  4.60  4.16  0.32 
+  11 TEXT_BOX (17 A_cap                    1.00  5.05  5.20  0.55 13.00 of the 15.92 s that hindsight could gain (bo
+  12 AUTO_SHAPE ( B_bg                     6.81  1.95  5.92  4.00 
+  13 TEXT_BOX (17 B_h                      7.21  2.20  5.00  0.35 Mean tailpipe CO₂
+  14 TEXT_BOX (17 B_big                    7.21  2.60  5.30  1.15 −30.7 g   −2.68 %
+  15 TEXT_BOX (17 B_line                   7.21  3.85  5.30  0.35 fixed DTT 1,145.36 g  →  tree 1,114.64 g
+  16 AUTO_SHAPE ( B_track                  7.21  4.60  5.10  0.32 
+  17 AUTO_SHAPE ( B_fill                   7.21  4.60  3.99  0.32 
+  18 TEXT_BOX (17 B_cap                    7.21  5.05  5.20  0.55 30.71 of the 39.24 g that hindsight could gain (bo
+  19 TEXT_BOX (17 modest                   0.60  6.15 12.13  0.60 Real but modest: fixed DTT is already a strong cho
+  20 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §6.4. Attainable gains computed
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 15
+=== slide 16 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 02 · WHAT ADAPTING IS WORTH
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Two demand thresholds do as well as the tree
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Rule R2: SP below a fitted demand threshold, DTT a
+   5 TEXT_BOX (17 th0_n                    0.60  2.42  1.60  0.50 Balanced plan
+   6 AUTO_SHAPE ( th0_sp                   2.30  2.40  1.29  0.50 SP
+   7 AUTO_SHAPE ( th0_dtt                  3.59  2.40  3.01  0.50 DTT
+   8 TEXT_BOX (17 th0_v                    2.89  2.02  1.40  0.32 960 veh/h
+   9 TEXT_BOX (17 th1_n                    0.60  3.47  1.60  0.50 Arterial priority
+  10 AUTO_SHAPE ( th1_sp                   2.30  3.45  3.01  0.50 SP
+  11 AUTO_SHAPE ( th1_dtt                  5.31  3.45  1.29  0.50 DTT
+  12 TEXT_BOX (17 th1_v                    4.61  3.07  1.40  0.32 1,440 veh/h
+  13 AUTO_SHAPE ( tk0                      2.73  4.00  0.00  0.12 
+  14 TEXT_BOX (17 tkl0                     2.33  4.15  0.80  0.25 720
+  15 AUTO_SHAPE ( tk1                      4.45  4.00  0.00  0.12 
+  16 TEXT_BOX (17 tkl1                     4.05  4.15  0.80  0.25 1,200
+  17 AUTO_SHAPE ( tk2                      6.17  4.00  0.00  0.12 
+  18 TEXT_BOX (17 tkl2                     5.77  4.15  0.80  0.25 1,680
+  19 AUTO_SHAPE ( tkax                     2.30  4.00  4.30  0.00 
+  20 TEXT_BOX (17 tknote                   2.30  4.45  4.60  0.50 tested levels (veh/h)  ·  fitted rule parameters, 
+  21 TEXT_BOX (17 ld_h                     7.10  2.00  5.60  0.32 Mean regret, leave-one-context-out
+  22 TEXT_BOX (17 ld0_l                    7.10  2.49  2.30  0.30 Fixed DTT
+  23 AUTO_SHAPE ( ld0_b                    9.55  2.45  2.15  0.36 
+  24 TEXT_BOX (17 ld0_v                   11.80  2.50  1.60  0.30 0.0302
+  25 TEXT_BOX (17 ld1_l                    7.10  2.99  2.30  0.30 One demand threshold
+  26 AUTO_SHAPE ( ld1_b                    9.55  2.95  1.34  0.36 
+  27 TEXT_BOX (17 ld1_v                   10.99  3.00  1.60  0.30 0.0188 · 37.8 %
+  28 TEXT_BOX (17 ld2_l                    7.10  3.49  2.30  0.30 Tree, depth 1
+  29 AUTO_SHAPE ( ld2_b                    9.55  3.45  1.01  0.36 
+  30 TEXT_BOX (17 ld2_v                   10.66  3.50  1.60  0.30 0.0142 · 53.1 %
+  31 TEXT_BOX (17 ld3_l                    7.10  3.99  2.30  0.30 Two thresholds (R2)
+  32 AUTO_SHAPE ( ld3_b                    9.55  3.95  0.43  0.36 
+  33 TEXT_BOX (17 ld3_v                   10.08  4.00  1.60  0.30 0.0061 · 79.9 %
+  34 TEXT_BOX (17 ld4_l                    7.10  4.49  2.30  0.30 Tree, depth 3
+  35 AUTO_SHAPE ( ld4_b                    9.55  4.45  0.43  0.36 
+  36 TEXT_BOX (17 ld4_v                   10.08  4.50  1.60  0.30 0.0061 · 79.9 %
+  37 AUTO_SHAPE ( same                     0.60  5.15 12.13  1.50 Same mean (0.00606) and maximum regret (0.11545), 
+  38 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Table 6, §4.5, §6.7. Elmachtoub
+  39 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 16
+=== slide 17 SECTION
+   2 PICTURE (13) divimg                   0.00  0.00 13.33  7.50 
+   3 PICTURE (13) overlay                  0.00  0.00 13.33  7.50 
+   4 TEXT_BOX (17 divnum                   0.70  1.55  4.00  1.70 03
+   5 PLACEHOLDER  Text 0                   0.70  3.35  6.40  1.60 Does it hold on contexts never seen?
+   6 TEXT_BOX (17 divsub                   0.70  5.15  6.20  1.00 So far one context was held out at a time: its dem
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 17
+=== slide 18 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 03 · CONTEXTS NEVER SEEN
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Harder test: hide a whole demand level
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Leave-one-demand-out: fit on two levels, choose on
+   5 TEXT_BOX (17 hg0                      2.15  2.10  2.12  0.30 no restriction
+   6 TEXT_BOX (17 hg1                      4.35  2.10  2.12  0.30 upper
+   7 TEXT_BOX (17 hg2                      6.55  2.10  2.12  0.30 central
+   8 TEXT_BOX (17 hg3                      8.75  2.10  2.12  0.30 lower
+   9 TEXT_BOX (17 hs0                      2.15  2.47  1.02  0.28 balanced
+  10 TEXT_BOX (17 hs1                      3.25  2.47  1.02  0.28 arterial
+  11 TEXT_BOX (17 hs2                      4.35  2.47  1.02  0.28 balanced
+  12 TEXT_BOX (17 hs3                      5.45  2.47  1.02  0.28 arterial
+  13 TEXT_BOX (17 hs4                      6.55  2.47  1.02  0.28 balanced
+  14 TEXT_BOX (17 hs5                      7.65  2.47  1.02  0.28 arterial
+  15 TEXT_BOX (17 hs6                      8.75  2.47  1.02  0.28 balanced
+  16 TEXT_BOX (17 hs7                      9.85  2.47  1.02  0.28 arterial
+  17 TEXT_BOX (17 hr0                      0.60  3.00  1.35  0.65 720 | veh/h
+  18 TEXT_BOX (17 hr1                      0.60  3.92  1.35  0.65 1,200 | veh/h
+  19 TEXT_BOX (17 hr2                      0.60  4.84  1.35  0.65 1,680 | veh/h
+  20 AUTO_SHAPE ( c0_0                     2.15  2.90  1.02  0.80 SP
+  21 AUTO_SHAPE ( c0_1                     3.25  2.90  1.02  0.80 SP
+  22 AUTO_SHAPE ( c0_2                     4.35  2.90  1.02  0.80 SP
+  23 AUTO_SHAPE ( c0_3                     5.45  2.90  1.02  0.80 SP
+  24 AUTO_SHAPE ( c0_4                     6.55  2.90  1.02  0.80 SP
+  25 AUTO_SHAPE ( c0_5                     7.65  2.90  1.02  0.80 SP
+  26 AUTO_SHAPE ( c0_6                     8.75  2.90  1.02  0.80 SP
+  27 AUTO_SHAPE ( c0_7                     9.85  2.90  1.02  0.80 SP
+  28 AUTO_SHAPE ( c1_0                     2.15  3.82  1.02  0.80 TECO10
+  29 AUTO_SHAPE ( c1_1                     3.25  3.82  1.02  0.80 SP
+  30 AUTO_SHAPE ( c1_2                     4.35  3.82  1.02  0.80 TECO10
+  31 AUTO_SHAPE ( c1_3                     5.45  3.82  1.02  0.80 SP
+  32 AUTO_SHAPE ( c1_4                     6.55  3.82  1.02  0.80 DTT
+  33 AUTO_SHAPE ( c1_5                     7.65  3.82  1.02  0.80 TECO10
+  34 AUTO_SHAPE ( c1_6                     8.75  3.82  1.02  0.80 DTT
+  35 AUTO_SHAPE ( c1_7                     9.85  3.82  1.02  0.80 SP
+  36 AUTO_SHAPE ( q0                       2.15  4.74  1.02  0.80 ?
+  37 AUTO_SHAPE ( q1                       3.25  4.74  1.02  0.80 ?
+  38 AUTO_SHAPE ( q2                       4.35  4.74  1.02  0.80 ?
+  39 AUTO_SHAPE ( q3                       5.45  4.74  1.02  0.80 ?
+  40 AUTO_SHAPE ( q4                       6.55  4.74  1.02  0.80 ?
+  41 AUTO_SHAPE ( q5                       7.65  4.74  1.02  0.80 ?
+  42 AUTO_SHAPE ( q6                       8.75  4.74  1.02  0.80 ?
+  43 AUTO_SHAPE ( q7                       9.85  4.74  1.02  0.80 ?
+  44 TEXT_BOX (17 fitlab                  11.15  3.45  1.60  0.70 fit | 16 contexts
+  45 TEXT_BOX (17 chlab                   11.15  4.79  1.60  0.75 choose | 8 contexts, never seen
+  46 TEXT_BOX (17 rep                      0.60  5.85 12.13  0.40 Repeated for each level: 3 folds.   Comparator: fi
+  47 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §4.6, §5.1 (E3), §6.7.
+  48 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 18
+=== slide 19 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 03 · CONTEXTS NEVER SEEN
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Beyond the fitted demand range, adapting backfires
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Leave one demand level out (3 folds). Mean regret 
+   5 AUTO_SHAPE ( axis                     2.75  2.00  0.00  3.95 
+   6 TEXT_BOX (17 g0_l                     0.60  2.28  1.95  0.32 720 held out
+   7 AUTO_SHAPE ( g0_t                     2.75  2.10  0.85  0.34 
+   8 AUTO_SHAPE ( g0_f                     2.75  2.48  1.19  0.34 
+   9 TEXT_BOX (17 g0_tv                    3.70  2.13  1.10  0.28 0.02456
+  10 TEXT_BOX (17 g0_fv                    4.04  2.51  1.10  0.28 0.03422
+  11 TEXT_BOX (17 g1_l                     0.60  3.25  1.95  0.32 1,200 held out
+  12 AUTO_SHAPE ( g1_t                     2.75  3.07  1.95  0.34 
+  13 AUTO_SHAPE ( g1_f                     2.75  3.45  1.95  0.34 
+  14 TEXT_BOX (17 g1_tv                    4.80  3.10  1.10  0.28 0.05633
+  15 TEXT_BOX (17 g1_fv                    4.80  3.48  1.10  0.28 0.05633
+  16 TEXT_BOX (17 g2_l                     0.60  4.22  1.95  0.32 1,680 held out
+  17 AUTO_SHAPE ( g2_t                     2.75  4.04  5.15  0.34 
+  18 AUTO_SHAPE ( g2_f                     2.75  4.42  0.02  0.34 
+  19 TEXT_BOX (17 g2_tv                    8.00  4.07  1.10  0.28 0.14856
+  20 TEXT_BOX (17 g2_fv                    2.85  4.45  1.10  0.28 0
+  21 TEXT_BOX (17 g3_l                     0.60  5.29  1.95  0.32 Pooled
+  22 AUTO_SHAPE ( g3_t                     2.75  5.11  2.65  0.34 
+  23 AUTO_SHAPE ( g3_f                     2.75  5.49  1.05  0.34 
+  24 TEXT_BOX (17 g3_tv                    5.50  5.14  1.10  0.28 0.07649
+  25 TEXT_BOX (17 g3_fv                    3.90  5.52  1.10  0.28 0.03018
+  26 AUTO_SHAPE ( lg1                      0.75  6.32  0.25  0.20 
+  27 TEXT_BOX (17 lg1t                     1.08  6.29  3.60  0.27 tree selector (red: worse than fixed DTT)
+  28 AUTO_SHAPE ( lg2                      4.75  6.32  0.25  0.20 
+  29 TEXT_BOX (17 lg2t                     5.08  6.29  1.50  0.27 fixed DTT
+  30 AUTO_SHAPE ( why                      8.75  2.00  3.98  2.55 1,680 held out | DTT is best in all 8 contexts, so
+  31 AUTO_SHAPE ( worse                    8.75  4.80  3.98  1.35 0.076 vs 0.030 | Worse than not adapting at all
+  32 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §6.7 and Fig. 4c. A fixed polic
+  33 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 19
+=== slide 20 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 03 · CONTEXTS NEVER SEEN
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 New runs inside the range confirm the value
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Independent campaign at intermediate demand, score
+   5 AUTO_SHAPE ( st0                      0.60  2.00  4.40  1.15 144  new SUMO runs | 1,080 and 1,320 veh/h · all 8
+   6 AUTO_SHAPE ( st1                      0.60  3.30  4.40  1.15 New seeds  8201–8203 | no traffic realisation shar
+   7 AUTO_SHAPE ( st2                      0.60  4.60  4.40  1.15 5  selectors frozen | on the 24 original contexts,
+   8 TEXT_BOX (17 nr_h                     5.45  2.00  7.20  0.32 Mean regret over the 16 new contexts (cost units)
+   9 TEXT_BOX (17 nr0_l                    5.45  2.57  2.65  0.32 Fixed DTT
+  10 AUTO_SHAPE ( nr0_b                    8.30  2.50  2.89  0.46 
+  11 TEXT_BOX (17 nr0_v                   11.29  2.58  1.60  0.30 0.0498 · 8/16
+  12 TEXT_BOX (17 nr1_l                    5.45  3.23  2.65  0.32 Two thresholds (R2)
+  13 AUTO_SHAPE ( nr1_b                    8.30  3.16  0.75  0.46 
+  14 TEXT_BOX (17 nr1_v                    9.15  3.24  1.60  0.30 0.0130 · 14/16
+  15 TEXT_BOX (17 nr2_l                    5.45  3.89  2.65  0.32 Tree, SP and DTT only
+  16 AUTO_SHAPE ( nr2_b                    8.30  3.82  0.75  0.46 
+  17 TEXT_BOX (17 nr2_v                    9.15  3.90  1.60  0.30 0.0130 · 14/16
+  18 TEXT_BOX (17 nr3_l                    5.45  4.55  2.65  0.32 Tree, with TECO10
+  19 AUTO_SHAPE ( nr3_b                    8.30  4.48  0.58  0.46 
+  20 TEXT_BOX (17 nr3_v                    8.98  4.56  1.60  0.30 0.0100 · 13/16
+  21 TEXT_BOX (17 nr4_l                    5.45  5.21  2.65  0.32 Lookup rule, with TECO10
+  22 AUTO_SHAPE ( nr4_b                    8.30  5.14  0.58  0.46 
+  23 TEXT_BOX (17 nr4_v                    8.98  5.22  1.60  0.30 0.0100 · 13/16
+  24 TEXT_BOX (17 nr_note                  5.45  5.85  7.20  0.28 “8/16” = contexts where the rule chose a lowest-co
+  25 TEXT_BOX (17 arterial1                0.60  6.25 12.13  0.40 Under arterial priority, fixed DTT is best in only
+  26 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §5.3, §6.8, Table 7. All 144 ru
+  27 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 20
+=== slide 21 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 03 · CONTEXTS NEVER SEEN
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 New levels narrow the switch, with one exception
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Arterial priority: interval where SP − DTT changes
+   5 AUTO_SHAPE ( gl0                      2.35  2.05  0.00  2.70 
+   6 TEXT_BOX (17 gt0                      1.90  4.80  0.90  0.28 720
+   7 AUTO_SHAPE ( gl1                      4.58  2.05  0.00  2.70 
+   8 TEXT_BOX (17 gt1                      4.13  4.80  0.90  0.28 1,080
+   9 AUTO_SHAPE ( gl2                      5.33  2.05  0.00  2.70 
+  10 TEXT_BOX (17 gt2                      4.88  4.80  0.90  0.28 1,200
+  11 AUTO_SHAPE ( gl3                      6.07  2.05  0.00  2.70 
+  12 TEXT_BOX (17 gt3                      5.62  4.80  0.90  0.28 1,320
+  13 AUTO_SHAPE ( gl4                      8.30  2.05  0.00  2.70 
+  14 TEXT_BOX (17 gt4                      7.85  4.80  0.90  0.28 1,680
+  15 TEXT_BOX (17 axlab                    2.35  5.12  5.00  0.28 demand (veh/h)  ·  bold = new levels
+  16 AUTO_SHAPE ( thr                      6.81  2.00  0.00  2.75 
+  17 TEXT_BOX (17 thr_t                    5.91  1.78  1.80  0.25 rule threshold 1,440
+  18 TEXT_BOX (17 rl0                      0.60  2.33  1.55  0.30 no restriction
+  19 AUTO_SHAPE ( old0                     5.33  2.25  2.98  0.46 
+  20 AUTO_SHAPE ( new0                     6.07  2.32  2.23  0.32 SP → DTT
+  21 TEXT_BOX (17 rl1                      0.60  2.95  1.55  0.30 upper
+  22 AUTO_SHAPE ( old1                     5.33  2.87  2.98  0.46 
+  23 AUTO_SHAPE ( new1                     6.07  2.94  2.23  0.32 SP → DTT
+  24 TEXT_BOX (17 rl2                      0.60  3.57  1.55  0.30 central
+  25 AUTO_SHAPE ( old2                     2.35  3.49  2.98  0.46 
+  26 AUTO_SHAPE ( new2                     4.58  3.56  1.49  0.32 SP → DTT
+  27 TEXT_BOX (17 rl3                      0.60  4.19  1.55  0.30 lower
+  28 AUTO_SHAPE ( old3                     5.33  4.11  2.98  0.46 
+  29 AUTO_SHAPE ( new3                     6.07  4.18  2.23  0.32 SP → DTT
+  30 TEXT_BOX (17 greylab                  5.65  5.12  3.00  0.28 grey: interval from the original grid
+  31 AUTO_SHAPE ( central                  8.85  2.20  3.88  2.30 Central restriction | DTT is already best at 1,320
+  32 TEXT_BOX (17 finer                    0.60  5.65 12.13  0.50 A finer grid tests the rule; it does not only refi
+  33 TEXT_BOX (17 balnote                  0.60  6.20 12.13  0.35 Balanced plan: margins positive at 1,080 in all fo
+  34 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Table 4, §6.3, Table 7. New-see
+  35 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 21
+=== slide 22 DARK
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 TAKEAWAYS
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 What this benchmark justifies
+   4 AUTO_SHAPE ( tk0                      0.60  1.75  3.87  3.75 1 | Commit to the right fixed policy first |   | D
+   5 AUTO_SHAPE ( tk1                      4.73  1.75  3.87  3.75 2 | Add two demand thresholds per signal plan |   
+   6 AUTO_SHAPE ( tk2                      8.86  1.75  3.87  3.75 3 | Declare the tested demand range |   | Outside 
+   7 TEXT_BOX (17 scope                    0.60  5.85 12.13  0.60 Scope: one synthetic 3 × 4 mesh  ·  one primary O–
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 22
+=== slide 23 CLOSING
+   2 PICTURE (13) closeimg                 0.00  0.00 13.33  7.50 
+   3 PICTURE (13) overlay                  0.00  0.00 13.33  7.50 
+   4 PLACEHOLDER  Text 0                   7.55  2.30  5.30  1.00 Thank you
+   5 TEXT_BOX (17 q                        7.55  3.35  5.30  0.60 Questions welcome
+   6 TEXT_BOX (17 who                      7.55  4.45  5.30  0.75 Mohamed Yessine Naifar  ·  Ahmed Frikha  ·  Nadir 
+   7 TEXT_BOX (17 conf                     7.55  5.40  5.00  0.30 IC TORS'26
+=== slide 24 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 BACKUP A1
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Why this cost, and do the weights matter?
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 “Is the result an artefact of the cost definition?
+   5 AUTO_SHAPE ( bk0                      0.60  2.00  5.92  2.15 Fixed references | Time and CO₂ are divided by the
+   6 AUTO_SHAPE ( bk1                      6.81  2.00  5.92  2.15 Weights barely matter | Time weight swept from 0 t
+   7 AUTO_SHAPE ( bk2                      0.60  4.35  5.92  2.15 Time and CO₂ nearly collinear | Within a context, 
+   8 AUTO_SHAPE ( bk3                      6.81  4.35  5.92  2.15 Congestion as a third criterion | Adding network s
+   9 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §4.3, §6.9, §6.10, Table 8.
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 24
+=== slide 25 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 BACKUP A2
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 How sure are the switch intervals?
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Switching margin SP − DTT (cost units). Negative f
+  26 TABLE (19)   tbl                      0.60  1.95 12.13  3.78 
+   6 TEXT_BOX (17 tn                       0.60  5.95 12.13  0.55 * new campaign, new seeds 8201–8203: not paired wi
+   7 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Table 3, Table 4, §5.5, §6.3.
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 25
+=== slide 26 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 BACKUP A3
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Could test information leak into fitting?
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 What is held out, what is refitted, and what each 
+  27 TABLE (19)   tbl                      0.60  1.95 12.13  3.72 
+   6 TEXT_BOX (17 tn                       0.60  6.00 12.13  0.55 Leave-one-context-out folds share most of their tr
+   7 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §4.4, §4.6, §5.3, Table 7, Tabl
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 26
+=== slide 27 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 BACKUP A4
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 The rule ladder and what the tree adds
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 Leave-one-context-out, everything refitted inside 
+  28 TABLE (19)   tbl                      0.60  1.95 12.13  3.15 
+   6 TEXT_BOX (17 tn                       0.60  5.30 12.13  1.10 What the tree adds: nothing on the 24 contexts. Pr
+   7 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript Table 6, §6.7, §6.8, Table 7. A
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 27
+=== slide 28 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 BACKUP A5
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 What do these results cover?
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 “Would these results hold on a real network?”
+   5 AUTO_SHAPE ( bk0                      0.60  2.00  5.92  2.15 This benchmark | One synthetic 3 × 4 signalised me
+   6 AUTO_SHAPE ( bk1                      6.81  2.00  5.92  2.15 What is benchmark-specific | The switch intervals,
+   7 AUTO_SHAPE ( bk2                      0.60  4.35  5.92  2.15 What transfers | The procedure: define pre-trip co
+   8 AUTO_SHAPE ( bk3                      6.81  4.35  5.92  2.15 Not covered | Partial compliance, en-route rerouti
+   9 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §4.1, Table 1, §6.11.
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 28
+=== slide 29 LIGHT
+   2 TEXT_BOX (17 chip                     0.60  0.30  9.00  0.28 BACKUP A6
+   3 PLACEHOLDER  Text 0                   0.60  0.62 12.13  0.70 Why is pure eco-routing outside the portfolio?
+   4 TEXT_BOX (17 kicker                   0.60  1.34 12.13  0.40 A route-ordering check applied before any decision
+   5 AUTO_SHAPE ( bk0                      0.60  2.00  5.92  2.15 Accurate on average | Selected-path emission forec
+   6 AUTO_SHAPE ( bk1                      6.81  2.00  5.92  2.15 Poor at ranking routes | The lowest-estimated rout
+   7 AUTO_SHAPE ( bk2                      0.60  4.35  5.92  2.15 Little to add here | ECO is outcome-identical to S
+   8 AUTO_SHAPE ( bk3                      6.81  4.35  5.92  2.15 Scope of this finding | A statement about this est
+   9 TEXT_BOX (17 source                   0.60  6.98 11.30  0.32 Source: manuscript §4.2, §5.2, §6.10.
+  25 PLACEHOLDER  Slide Number Placehold  12.15  6.98  0.60  0.30 29
