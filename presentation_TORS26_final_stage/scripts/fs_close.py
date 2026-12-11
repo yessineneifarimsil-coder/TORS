@@ -120,6 +120,23 @@ BK_SRC = {25: "Source: paper §4.3, §6.8, §6.9, Table 6.",
 def backups(SL):
     for n, t in BK_SRC.items():
         source(SL[n - 1], t)
+    # A4: the protocol in the same terms as A3 (selector refitted per fold; scoring references fixed)
+    k = find(SL[27], "!!Kicker")
+    old = k.text_frame.text
+    assert old.startswith("Leave-one-context-out, everything refitted"), old
+    set_runs(k, [[("Leave-one-context-out: the selector is refitted in each fold, decisions are scored with fixed "
+                   "benchmark references; regret in cost units", 15, GR, False, True)]])
+    nf = SL[26].notes_slide.notes_text_frame
+    t = nf.text
+    a3_old = ("In each fold everything the selector uses is refitted on training contexts, and the three seeds of a "
+              "context always move together. Only the scoring references came from the full benchmark; recomputing "
+              "them from training data gives 79.8 percent.")
+    assert a3_old in t
+    nf.text = t.replace(a3_old, "In each fold the selector is refitted on the training contexts: its parameters, "
+                        "internal scales, rule thresholds and the training fixed policy. The three seeds of a context "
+                        "always move together. Decisions are scored with the two fixed benchmark references; "
+                        "recomputing those references from the training contexts too gives 79.8 percent instead of "
+                        "79.9.")
     s = find(SL[27], "source")
     old = s.text_frame.text
     new = old.replace("Source: manuscript Table 6, §6.7, §6.8, Table 7.", "Source: paper Table 5, §6.7; new runs: "

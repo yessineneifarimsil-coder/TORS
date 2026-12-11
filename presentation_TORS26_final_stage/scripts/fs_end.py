@@ -36,77 +36,48 @@ def heldout_protocol(s):
 
 
 def heldout_results(s):
+    """At 1,680 veh/h held out, the comparator decides the verdict. One common scale; the fold means are secondary."""
     wipe(s, keep=("!!Chip", "!!Title", "!!Kicker"))
-    header(s, chip="PROTOCOL 2 · RESULTS", title="Only the unseen 1,680 level hurts the tree",
-           kicker="Mean regret per held-out level, cost units, lower is better. Three references on one common scale.")
+    header(s, chip="PROTOCOL 2 · RESULTS", title="At 1,680 veh/h, the benchmark changes the verdict",
+           kicker="The tree beats the training-selected policy. Fixed DTT achieves zero regret.")
     tracker(s, 3)
-    X0, K = 2.55, 4.55 / 0.60
-    band = shape(s, "!!HeldOut1680", 0.50, 2.02, 7.05, 1.50, prst="roundRect", fill=RDL, adj=8000)
-    ax = line(s, "ax0", X0, 2.02, X0, 4.98, NV, lw=12700)
-    tk = ticks(s, "hx", X0, K, [0, 0.2, 0.4, 0.6], 4.98, ["0", "0.2", "0.4", "0.6"])
-    COLS = [("hind", DTc), ("tree", TR), ("train", MU2)]
-    G = {"1680": (2.14, [0.0, 0.14856, 0.58020], ["0", "0.149", "0.580"]),
-         "mean": (3.66, [0.03018, 0.07649, 0.22359], ["0.030", "0.076", "0.224"])}
-    grp = {}
-    for g, (y, vals, labs) in G.items():
-        items = [text(s, f"gl_{g}", 0.60, y + 0.20, 1.85, 0.80,
-                      [[("1,680 held out" if g == "1680" else "Mean of", 16, RD if g == "1680" else NV, True)],
-                       [("" if g == "1680" else "the 3 folds", 16, NV, True)]], anchor="ctr", align="r", spc=90)]
-        for k, ((nm, col), v, lab) in enumerate(zip(COLS, vals, labs)):
-            yy = y + k * 0.42
-            inside = v * K > 2.5
-            t = lab + ("  ·  TECO10" if (g == "1680" and nm == "train") else "")
-            b = text(s, f"b_{g}_{nm}", X0, yy, max(v * K, 0.03), 0.34,
-                     [[(t if inside else "", 15, "FFFFFF", True)]], align="r", anchor="ctr", fill=col, ins=0.10)
-            items.append(b)
-            if not inside:
-                items.append(text(s, f"v_{g}_{nm}", X0 + max(v * K, 0.03) + 0.08, yy - 0.03, 2.2, 0.40,
-                                  [[(t, 16, NV, True)]], anchor="ctr"))
-        grp[g] = items
-    lg = text(s, "legend", 0.60, 5.36, 7.0, 0.62,
-              [[("■ ", 15, DTc, True), ("fixed DTT, best over all 24 contexts (hindsight)", 13, GR)],
-               [("■ ", 15, TR, True), ("tree, fitted on the two other levels   ", 13, GR),
-                ("■ ", 15, MU2, True), ("fixed policy chosen on them", 13, GR)]], spc=100)
-    # the three folds, compact
-    XS, WS = [7.80, 8.95, 10.25, 11.30], [1.10, 1.25, 1.00, 1.43]
-    hdr = ["held out", "fixed DTT\n(hindsight)", "tree", "training\nchoice"]
-    tb = [text(s, f"th{j}", XS[j], 2.02, WS[j], 0.56, [[(l, 12, GR, True)] for l in hdr[j].split("\n")],
-               align="ctr", anchor="b", spc=90) for j in range(4)]
-    tb.append(line(s, "th_rule", 7.80, 2.62, 12.73, 2.62, "C3CBD8", lw=9525))
-    ROWS_ = [("720", ["0.034", "0.025", "0.034 DTT"], 1), ("1,200", ["0.056", "0.056", "0.056 DTT"], None),
-             ("1,680", ["0", "0.149", "0.580 TECO10"], 0), ("mean", ["0.030", "0.076", "0.224"], None)]
-    trows = {}
-    for i, (lvl, vals, best) in enumerate(ROWS_):
-        y = 2.70 + i * 0.50
-        cells = []
-        if lvl == "1,680":
-            cells.append(shape(s, "tr_band", 7.78, y - 0.03, 4.97, 0.46, prst="roundRect", fill=RDL, adj=20000))
-        if lvl == "mean":
-            cells.append(line(s, "tm_rule", 7.80, y - 0.06, 12.73, y - 0.06, "C3CBD8", lw=9525))
-        cells.append(text(s, f"tc_{i}_0", XS[0], y, WS[0], 0.40, [[(lvl, 15, RD if lvl == "1,680" else NV, True)]],
-                          align="ctr", anchor="ctr"))
-        for j, v in enumerate(vals, 1):
-            on = best is not None and j - 1 == best
-            cells.append(text(s, f"tc_{i}_{j}", XS[j], y, WS[j], 0.40,
-                              [[(v, 15, TT if on else NV, on or lvl == "mean")]], align="ctr", anchor="ctr"))
-        trows[lvl] = cells
-    tnote = text(s, "tnote", 7.80, 4.75, 4.93, 0.55, [[("At 720 the tree is slightly better than DTT; at 1,200 they "
-                                                        "tie.", 13, GR)]], spc=95)
-    v = text(s, "verdict", 0.60, 5.98, 12.13, 0.80,
-             [[("The tree beats the policy chosen from the training levels: 0.076 vs 0.224. ", 15.5, "FFFFFF", True),
-               ("Hindsight DTT is better on average, but it was named knowing the held-out level.", 15.5, ICE)]],
-             anchor="ctr", fill=NV, prst="roundRect", ins=0.22, adj=10000, spc=95)
-    source(s, "Source: paper §6.7, Fig. 4c (tree; hindsight fixed DTT). Training-chosen policy recomputed per fold "
-              "from the archived per-level regrets.")
-    auto = [(ax, "fade", 0, 300)] + [(x, "fade", 0, 300) for x in tk] + [(x, "fade", 0, 300) for x in tb] + \
-           [(x, "fade", 150, 300) for x in trows["720"] + trows["1,200"]] + [(lg, "fade", 150, 300),
-                                                                           (tnote, "fade", 300, 300)]
-    c1 = []
-    for x in grp["1680"]:
-        c1.append((x, "wipe_l" if x.name.startswith("b_") else "fade", 0, 500))
-    c1 += [(x, "fade", 300, 300) for x in trows["1,680"]]
-    c2 = [(x, "wipe_l" if x.name.startswith("b_") else "fade", 0, 500) for x in grp["mean"]] + \
-         [(x, "fade", 300, 300) for x in trows["mean"]] + [(v, "ascend", 600, 500)]
+    X0, K = 6.10, 5.30 / 0.60                      # common scale for both groups: 0 to 0.6 cost units
+    band = shape(s, "!!HeldOut1680", 0.50, 1.92, 12.33, 2.30, prst="roundRect", fill=RDL, adj=6000)
+    h1 = text(s, "g1_h", 0.75, 1.98, 7.0, 0.36, [[("1,680 veh/h held out", 17, RD, True),
+                                                  ("   mean regret, cost units", 13, GR)]], anchor="ctr")
+    ROWS_ = [("hind", DTc, "Fixed DTT", "best single policy on the full benchmark", 0.0, "0"),
+             ("tree", TR, "Tree", "fitted on the two training levels", 0.14856, "0.149"),
+             ("train", MU2, "Fixed TECO10", "selected on those same training levels", 0.58020, "0.580")]
+    g1 = [h1]
+    for k, (nm, col, lab, sub, v, vt) in enumerate(ROWS_):
+        y = 2.42 + k * 0.58
+        g1.append(text(s, f"g1_l_{nm}", 0.75, y - 0.04, 5.25, 0.56, [[(lab, 16, NV, True), ("  " + sub, 13.5, GR)]],
+                       anchor="ctr", align="r"))
+        g1.append(shape(s, f"g1_b_{nm}", X0, y + 0.04, max(v * K, 0.04), 0.40, fill=col))
+        g1.append(text(s, f"g1_v_{nm}", X0 + max(v * K, 0.04) + 0.10, y - 0.02, 1.0, 0.52, [[(vt, 20, NV, True)]],
+                       anchor="ctr"))
+    h2 = text(s, "g2_h", 0.75, 4.36, 7.5, 0.32, [[("Mean of the three folds", 14, NV, True),
+                                                  ("   720, 1,200 and 1,680 veh/h held out in turn", 12.5, GR)]],
+              anchor="ctr")
+    g2 = [h2]
+    MEANS = [("hind", DTc, "fixed DTT", 0.03018, "0.030"), ("tree", TR, "tree", 0.07649, "0.076"),
+             ("train", MU2, "training-selected policy", 0.22359, "0.224")]
+    for k, (nm, col, lab, v, vt) in enumerate(MEANS):
+        y = 4.76 + k * 0.33
+        g2.append(text(s, f"g2_l_{nm}", 0.75, y - 0.02, 5.25, 0.30, [[(lab, 13, GR)]], anchor="ctr", align="r"))
+        g2.append(shape(s, f"g2_b_{nm}", X0, y + 0.03, v * K, 0.22, fill=col))
+        g2.append(text(s, f"g2_v_{nm}", X0 + v * K + 0.10, y - 0.03, 1.0, 0.32, [[(vt, 14, NV, True)]],
+                       anchor="ctr"))
+    ax = line(s, "ax0", X0, 2.36, X0, 5.80, NV, lw=12700)
+    tk = ticks(s, "hx", X0, K, [0, 0.2, 0.4, 0.6], 5.80, ["0", "0.2", "0.4", "0.6"])
+    note = text(s, "note", 0.60, 6.22, 12.13, 0.56,
+                [[("At 720 veh/h the tree slightly beats fixed DTT. At 1,200 they tie.  ", 15, NV, True),
+                  ("Fixed DTT is named on the full benchmark, held-out level included.", 13.5, GR)]], anchor="ctr")
+    source(s, "Source: paper §6.7, paragraph “Demand-level transfer” (0.58020 and 0.22359 reported); also reproduced "
+              "from the archived per-level results.")
+    auto = [(ax, "fade", 0, 300)] + [(x, "fade", 0, 300) for x in tk]
+    c1 = [(x, "wipe_l" if "_b_" in x.name else "fade", 120 * (i // 3), 500) for i, x in enumerate(g1)]
+    c2 = [(x, "wipe_l" if "_b_" in x.name else "fade", 0, 450) for x in g2] + [(note, "fade", 500, 400)]
     set_timing(s, [{"auto": True, "stages": [auto]}, {"stages": [c1]}, {"stages": [c2]}])
     set_morph(s, 1000)
 

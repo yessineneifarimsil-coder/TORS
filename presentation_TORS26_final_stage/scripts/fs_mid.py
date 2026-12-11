@@ -68,12 +68,14 @@ def intervals(s):
 
 def congestion(s):
     wipe(s, keep=("!!Chip", "!!Title", "!!Kicker"))
-    header(s, chip="WHY IT FLIPS", title="SP's extra time is mostly waiting to enter",
-           kicker="Journey time, SP minus DTT, mean over the 8 contexts of each demand level (s per vehicle). Positive "
-                  "= SP slower.")
+    header(s, chip="WHY IT FLIPS", title="Entry delay accounts for 441 of SP’s 555 extra seconds",
+           kicker="At 1,680 veh/h, compared with DTT")
     tracker(s, 1)
     X0, K = 2.55, 8.10 / 554.9
-    ax = line(s, "zero", X0, 2.05, X0, 5.05, NV, lw=15875)
+    cap = text(s, "chart_cap", X0 + 0.12, 1.86, 9.9, 0.30,
+               [[("Journey time, SP minus DTT (s per vehicle), mean over the 8 contexts of each demand level. "
+                  "Positive = SP slower.", 12.5, GR)]], anchor="ctr")
+    ax = line(s, "zero", X0, 2.16, X0, 5.05, NV, lw=15875)
     text(s, "zero_t", X0 - 0.30, 5.08, 0.6, 0.28, [[("0", 12, GR)]], align="ctr")
     R = [("720", 2.25, 0.0, -17.9), ("1,200", 3.20, 18.1, 102.8), ("1,680", 4.15, 441.2, 554.9)]
     labs, rows = [], {}
@@ -110,7 +112,8 @@ def congestion(s):
               "(speeds), §6.1 (insertion delay). Decomposition, not causal proof.")
     b1, b2, v = rows["1,200"]
     c1, c2, cv = rows["1,680"]
-    set_timing(s, [{"auto": True, "stages": [[(ax, "fade", 0, 300)] + [(x, "fade", 0, 300) for x in labs]]},
+    set_timing(s, [{"auto": True, "stages": [[(ax, "fade", 0, 300), (cap, "fade", 0, 300)]
+                                             + [(x, "fade", 0, 300) for x in labs]]},
                    {"stages": [rows["720"] + [(b1, "wipe_l", 0, 500), (b2, "wipe_l", 450, 300), (v, "fade", 600, 300),
                                               (facts, "fade", 300, 400)]]},
                    {"stages": [[(c1, "wipe_l", 0, 500), (lg, "fade", 0, 300)]]},
@@ -142,13 +145,23 @@ def loco(s):
     for n in ("!!Protocol", "test_cell"):
         remove(find(s, n))
     header(s, chip="PROTOCOL 1 · ONE CONTEXT OUT", title="Train on 23 contexts, test on the 24th",
-           kicker="Everything is refitted on the 23 training contexts. The three seeds of the test context stay "
-                  "together.")
+           kicker="The selector is fitted on 23 contexts. The held-out decision is scored using fixed benchmark "
+                  "references.")
     tracker(s, 2)
     for x in s.shapes:
         if re.fullmatch(r"cell\d_\d", x.name):
             code = x.text_frame.text.strip()
-            set_runs(x, [[(code, 12, GR, True)], [("• • •", 11, MU, True)]], align="ctr", anchor="ctr", spc=90)
+            on = code == "D009"          # the context that will be held out: identifiable before the click
+            set_runs(x, [[(code, 13 if on else 12, NV if on else GR, True)],
+                         [("• • •", 12 if on else 11, RD if on else MU, True)]], align="ctr", anchor="ctr", spc=90)
+            if on:
+                sp = x._element.find(P + "spPr")
+                for ln in sp.findall(A + "ln"):
+                    sp.remove(ln)
+                ln = parse_xml(f'<a:ln xmlns:a="{NS["a"]}" w="19050"><a:solidFill><a:srgbClr val="{RD}"/>'
+                               f'</a:solidFill></a:ln>')
+                fill = [c for c in sp if c.tag in (A + "solidFill", A + "noFill", A + "gradFill")]
+                (fill[0].addnext(ln) if fill else sp.find(A + "prstGeom").addnext(ln))
         elif re.fullmatch(r"hs\d", x.name):
             runs_size(x, {11.0: 12.5})
         elif re.fullmatch(r"hr\d", x.name):
@@ -161,11 +174,11 @@ def loco(s):
     set_runs(fl, [[("train on", 14, GR)], [("23 contexts", 17, NV, True)]], spc=95)
     geom(fl, left=11.15, top=2.78, width=1.70, height=0.80)
     ch = find(s, "chlab")
-    set_runs(ch, [[("test on the 24th", 15, RD, True)], [("its 3 seeds together", 13, GR)]], spc=95)
+    set_runs(ch, [[("test context: D009", 15, RD, True)], [("its 3 seeds together", 13, GR)]], spc=95)
     geom(ch, left=10.95, top=4.80, width=1.85, height=0.70)
     rep = find(s, "rep")
     set_runs(rep, [[("Every context takes its turn as the test case: ", 17, NV, True),
-                    ("24 folds, each refitted from scratch.", 17, GR)]])
+                    ("24 folds, the selector refitted in each.", 17, GR)]])
     geom(rep, top=5.78, height=0.45)
     # the moving cell goes on top of the grid
     el = cell._element
@@ -267,9 +280,8 @@ def per_vehicle(s):
 
 def rule(s):
     wipe(s, keep=("!!Chip", "!!Title", "!!Kicker"))
-    header(s, chip="THE SIMPLE RULE", title="One threshold per signal plan is enough",
-           kicker="Rule R2: SP at or below the plan's demand threshold, DTT above. Two thresholds in total, fitted on "
-                  "the 24 contexts.")
+    header(s, chip="THE SIMPLE RULE", title="One threshold per plan matches the tree",
+           kicker="Across the 24 original contexts. Rule R2: SP at or below the plan's demand threshold, DTT above.")
     tracker(s, 2)
     yb, ya = 2.42, 3.62
     bal = rail(s, "rb", yb, 960, "Balanced plan", "green 26 s / 26 s")
@@ -288,8 +300,8 @@ def rule(s):
     ax.append(text(s, "axlab", RX0, ya + 0.92, 9.1, 0.30, [[("demand on the primary flow (veh/h)   ·   white dots: "
                                                              "the three tested levels", 12.5, GR)]], align="ctr"))
     note = text(s, "fitnote", 0.60, 4.95, 12.13, 0.34,
-                [[("The thresholds are fitted parameters of R2; the observed switches are intervals between tested "
-                   "levels (slide 10).", 13.5, GR)]], anchor="ctr")
+                [[("Two thresholds in total, fitted parameters of R2; the observed switches are intervals between "
+                   "tested levels (slide 10).", 13.5, GR)]], anchor="ctr")
     v = text(s, "verdict", 0.60, 5.42, 12.13, 1.36,
              [[("Same mean regret as the depth-3 tree: ", 22, "FFFFFF", True), ("0.00606", 26, "5FC4D3", True),
                ("   (fixed DTT 0.03018)", 16, ICE)],

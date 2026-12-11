@@ -9,7 +9,7 @@ import fs_notes
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "work", "stage.pptx")
-OUT = os.environ.get("FS_OUT") or os.path.join(ROOT, "build", "TORS26_Conference_Final_Stage.pptx")
+OUT = os.environ.get("FS_OUT") or os.path.join(ROOT, "build", "TORS26_Conference_Ready_to_Present.pptx")
 
 prs = Presentation(SRC)
 SL = list(prs.slides)
@@ -53,7 +53,8 @@ for n in range(1, 25):
     else:
         set_fade(S(n))
 
-prs.core_properties.title = "Context-Dependent Selection of Urban Routing Policies (IC_TORS'26)"
+prs.core_properties.title = ("Regime-Dependent Selection of Urban Routing Policies: Decision Value and Generalisation "
+                             "Limits in a Signalised Network")
 prs.core_properties.author = "Mohamed Yassine Neifar, Ahmed Frikha, Nadir Farhi"
 prs.core_properties.last_modified_by = "Mohamed Yassine Neifar"
 fs_notes.apply(SL)
@@ -72,6 +73,10 @@ def fix_content_types(path):
                 if 'Extension="jpg"' not in ct:
                     ct = ct.replace("<Default ", '<Default Extension="jpg" ContentType="image/jpeg"/><Default ', 1)
                 data = ct.encode()
+            if item.filename == "docProps/app.xml":     # stale slide-title list: the cover now has the official title
+                data = data.decode().replace("<vt:lpstr>Context-Dependent Selection of Urban Routing Policies</vt:lpstr>",
+                                             "<vt:lpstr>Regime-Dependent Selection of Urban Routing Policies: Decision "
+                                             "Value and Generalisation Limits in a Signalised Network</vt:lpstr>").encode()
             zout.writestr(item, data)
     shutil.move(tmp, path)
 

@@ -34,15 +34,18 @@ def cover(s):
                                                "logo_eiffel": "Université Gustave Eiffel, COSYS department logo"}[nm])
         x += w + gap
     text(s, "event", 0.70, 1.62, 6.0, 0.32, [[("IC_TORS’26", 13, "5FC4D3", True)]])
-    sh_t = text(s, "cover_title", 0.70, 1.98, 7.3, 1.50, [[("Context-Dependent Selection of Urban Routing Policies",
-                                                               40, "FFFFFF", True)]], spc=88)
-    text(s, "cover_sub", 0.70, 3.52, 7.0, 0.42,
-         [[("Regime Effects, Decision Value and Generalisation Limits", 20, ICE)]])
-    text(s, "credit_presenter", 0.70, 4.42, 7.6, 0.55,
+    # official title (IC_TORS'26 programme, submission 769337) on two typographic levels, broken after "Policies:"
+    assert fits("Regime-Dependent Selection of", 38, 7.35)
+    sh_t = text(s, "cover_title", 0.70, 1.94, 7.45, 1.30, [[("Regime-Dependent Selection of Urban Routing Policies:",
+                                                                38, "FFFFFF", True)]], spc=88)
+    text(s, "cover_sub", 0.70, 3.30, 7.45, 0.86,
+         [[("Decision Value and Generalisation Limits", 24, "D6E4F0")], [("in a Signalised Network", 24, "D6E4F0")]],
+         spc=92)
+    text(s, "credit_presenter", 0.70, 4.40, 7.6, 0.55,
          [[("Presented by ", 17, ICE), ("Mohamed Yassine Neifar", 28, "FFFFFF", True)]], anchor="b")
-    line(s, "credit_rule", 0.70, 5.12, 3.40, 5.12, "5FC4D3", lw=19050)
-    text(s, "credit_sup", 0.70, 5.30, 7.0, 0.36, [[("Thesis supervisor: ", 16, ICE), ("Ahmed Frikha", 17, "FFFFFF", True)]])
-    text(s, "credit_cosup", 0.70, 5.70, 7.0, 0.36,
+    line(s, "credit_rule", 0.70, 5.10, 3.40, 5.10, "5FC4D3", lw=19050)
+    text(s, "credit_sup", 0.70, 5.26, 7.0, 0.36, [[("Thesis supervisor: ", 16, ICE), ("Ahmed Frikha", 17, "FFFFFF", True)]])
+    text(s, "credit_cosup", 0.70, 5.66, 7.0, 0.36,
          [[("Thesis co-supervisor: ", 16, ICE), ("Nadir Farhi", 17, "FFFFFF", True)]])
     return sh_t
 
@@ -260,6 +263,15 @@ def decision(s):
         set_size(find(s, n), pt)
     for n in ("!!PillSP", "!!PillDTT", "!!PillTECO"):
         set_size(find(s, n), 13)
+        geom(find(s, n), top=4.40)
+    bd = find(s, "B_d")
+    set_runs(bd, [[("one policy for the whole episode", 13, "C9D6E3")]])
+    geom(bd, top=3.20, height=0.32)
+    assert fits("→ Choose the lowest predicted cost", 14, 3.15) and fits("Predict time and CO₂ for each policy", 14,
+                                                                          3.15, bold=False)
+    flow = text(s, "sel_flow", 5.25, 3.56, 3.20, 0.74,
+                [[("Predict time and CO₂ for each policy", 14, ICE)],
+                 [("→ Choose the lowest predicted cost", 14, "FFFFFF", True)]], spc=100)
     lit = shape(s, "lit_bg", 0.60, 5.30, 5.95, 1.48, prst="roundRect", fill=PN, adj=8000)
     lit_t = text(s, "lit_t", 0.85, 5.40, 5.5, 1.30,
                  [[("PREVIOUS STUDIES", 11, TT, True)],
@@ -270,11 +282,12 @@ def decision(s):
                 [[("THIS STUDY", 11, "5FC4D3", True)],
                  [("Can the operator choose the policy from what is known before traffic starts, and what does that "
                    "save compared with one policy everywhere?", 15, "FFFFFF")]], anchor="ctr", spc=95)
-    source(s, "Source: paper §1, §2.1, §3.1. Falek et al. (2021) J. Intell. Transp. Syst., doi:10.1080/15472450.2020."
+    source(s, "Source: paper §1, §2.1, §3.1, §4.5. Falek et al. (2021) J. Intell. Transp. Syst., doi:10.1080/15472450.2020."
               "1732205; Xie et al. (2014) Transp. Res. Rec. 2466; Rice (1976).")
     g1 = [(find(s, n), "fade", 0, 400) for n in ("B_arrow",)] + \
          [(find(s, n), "fade", 250, 400) for n in ("C_arrow", "C_bg", "C_h", "C_t", "C_d")]
-    set_timing(s, [{"stages": [g1]}, {"stages": [[(lit, "fade", 0, 400), (lit_t, "fade", 0, 400)],
+    set_timing(s, [{"auto": True, "stages": [[(flow, "ascend", 900, 600)]]},
+                   {"stages": [g1]}, {"stages": [[(lit, "fade", 0, 400), (lit_t, "fade", 0, 400)],
                                                 [(us, "fade", 0, 400), (us_t, "fade", 0, 400)]]}])
     set_morph(s, 900)
 
