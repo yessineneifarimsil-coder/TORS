@@ -82,6 +82,21 @@ for i, s in enumerate(SL, 1):
     if flag: bad += 1
     print(f"  {i:02d} clicks={nclick} auto={auto} notes={nc} advTm={adv} morph={morph}{flag}")
 z = zipfile.ZipFile(f)
+for part in z.namelist():                         # official spelling only
+    if part.endswith(".xml") and re.search(r"Yessine|Naifar", z.read(part).decode("utf8", "ignore")):
+        print("  old name spelling in", part); bad += 1
+hidden = [i for i, s in enumerate(SL, 1) if s._element.get("show") == "0"]
+print("hidden slides", hidden)
+if len(SL) == 30:                                 # zoom navigation: Thank you <-> backups (non-sequential Morph)
+    for k in range(6):
+        nm = f"!!ZoomA{k + 1}"
+        both = {n for n in names[23] if n.startswith("!!")} & {n for n in names[24 + k] if n.startswith("!!")}
+        tl = [SL[j]._element.find("{http://schemas.openxmlformats.org/presentationml/2006/main}timing") for j in (23, 24 + k)]
+        static = all(t is None or not list(t.iter("{http://schemas.openxmlformats.org/presentationml/2006/main}spTgt"))
+                     for t in tl)
+        ok = both == {nm} and static and "p159:morph" in SL[24 + k]._element.xml and "p159:morph" in SL[23]._element.xml
+        print(f"  zoom 24<->{25 + k}: matched {sorted(both)} static={static} ok={ok}")
+        bad += not ok
 p = z.read("ppt/presentation.xml").decode()
 print("custom shows", re.findall(r'custShow name="([^"]+)"', p), "slides in show", len(re.findall(r"<p:sld r:id", p)))
 print("sections", re.findall(r'section name="([^"]+)"', p))

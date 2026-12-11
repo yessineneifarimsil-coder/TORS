@@ -6,7 +6,7 @@ import re
 P = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
 
 SCRIPT = {
-    1: "Good morning. I am Yessine Naifar, from the University of Sfax and Université Gustave Eiffel, and this is joint "
+    1: "Good morning. I am Yassine Neifar, from the University of Sfax and Université Gustave Eiffel, and this is joint "
        "work with Ahmed Frikha and Nadir Farhi. The talk is about a choice that route guidance usually takes for "
        "granted: which routing policy to run. Let me put you in the operator's seat.",
     2: "You operate this network: twelve signalised junctions, and traffic from O to D over three corridors with "
@@ -98,8 +98,6 @@ SCRIPT = {
 }
 
 EXTRA = {
-    1: "[IF ASKED] Names and affiliations are spelled as on the cover. The project files use several spellings of the "
-       "first author's name (Yessine/Yassine, Naifar/Neifar): confirm the official spelling before the talk.",
     2: "SOURCE: manuscript §4.1, §4.2, Table 1, Table 2, Fig. 1.",
     3: "[IF ASKED] Both margins exceed two standard errors over the paired seeds: m = cost(SP) − cost(DTT) = +0.4196 "
        "(SE 0.0334) balanced, −0.0954 (SE 0.0129) arterial. In this arterial context (D016) TECO10 assigns the same "
@@ -145,9 +143,13 @@ EXTRA = {
         "\nSOURCE: Table 4, §6.3, Table 7.",
     23: "[IF ASKED] The fallback is the paper's practical recommendation; it was not itself simulated. Scope: backup A5."
         "\nSOURCE: §6.11, §7.",
-    24: "[IF ASKED] Backups A1–A6: use the buttons at the bottom right (cost, intervals, leakage, rules, scope, "
-        "eco-routing). Each backup has a '↩ Thank you' button that returns here. Custom show 'Backup A1–A6' runs them "
-        "in order.",
+    24: "[IF ASKED] Backups A1–A6 are hidden slides: advancing past this slide ends the show, so they never appear "
+        "by accident. Click a button at the bottom right (cost, intervals, leakage, rules, scope, eco-routing): it "
+        "zooms into that backup. '← Thank you' at the top right of each backup zooms back here. Without the mouse: "
+        "type the backup's slide number (25–30) and press Enter.\nQ&A MAP (type the number, then Enter): 2 network and "
+        "policies · 3 the flip at 1,200 veh/h · 6 benchmark · 7 cost and regret · 9 preference matrix · 10 switch "
+        "intervals · 11 why it flips · 13 one context out · 14 regret by fixed policy · 15 79.9 % · 16 per-vehicle "
+        "gains · 17 rule R2 · 19–20 held-out demand level · 21 new runs · 22 new levels · 23 takeaways.",
 }
 
 WORDS = lambda t: len(re.sub(r"\[[^\]]*\]", " ", t).split())
@@ -180,11 +182,11 @@ def apply(SL, total_s=840):
     for k in range(6):                                    # backups: how to reach them
         nf = SL[24 + k].notes_slide.notes_text_frame
         t = nf.text
-        t = re.sub(r"\|\s*linked from slides? [0-9, ]+", "| from the Thank-you slide (A buttons); ‘↩ Thank you’ returns",
+        t = re.sub(r"\|\s*linked from slides? [0-9, ]+", "| hidden slide, opened from the Thank-you slide (A buttons); ‘← Thank you’ returns",
                    t)
         if "Thank-you slide" not in t.split("\n")[0]:
             first, _, rest = t.partition("\n")
-            t = first + " | from the Thank-you slide (A buttons); ‘↩ Thank you’ returns\n" + rest
+            t = first + " | hidden slide, opened from the Thank-you slide (A buttons); ‘← Thank you’ returns\n" + rest
         nf.text = t
     print(f"notes: {tot} spoken words, {rate:.0f} words/min, plan {fm(plan[24][1])} with Thank you")
     return plan

@@ -15,7 +15,7 @@ import notes_deck
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TORS = os.path.dirname(ROOT)
 SRC = os.environ.get("TORS_SRC") or os.path.join(ROOT, "work", "stage1.pptx")
-OUT = os.environ.get("TORS_OUT") or os.path.join(ROOT, "build", "TORS26_Conference_Deck_Animated_Morph_Final.pptx")
+OUT = os.environ.get("TORS_OUT") or os.path.join(ROOT, "build", "TORS26_Conference_Deck_Animated_Morph_v2.pptx")
 
 # ------------------------------------------------------------------ palette and type of the chosen deck
 NV, GR, MU, PN, LN = "0F1B2D", "52627A", "8592A6", "F1F4F9", "E6EAF0"
@@ -402,7 +402,7 @@ for k, (a_, lab) in enumerate(BK):
 for k in range(6):
     s = SL[24 + k]
     assert sh(s, "chip").text_frame.text == f"BACKUP {BK[k][0]}"
-    bb = text(s, "back_link", 10.93, 0.22, 1.80, 0.36, [[("↩ Thank you", 11, TT, True)]], align="ctr", anchor="ctr",
+    bb = text(s, "back_link", 10.93, 0.22, 1.80, 0.36, [[("← Thank you", 11, TT, True)]], align="ctr", anchor="ctr",
               fill=PN, line=LN, prst="roundRect", lw=6350, adj=50000)
     bb.click_action.target_slide = s24
 
@@ -414,21 +414,81 @@ cell.runs[0].text = ("pooled 0.07649 vs fixed DTT 0.03018 (hindsight) and 0.2235
 for x in cell.runs[1:]:
     x._r.getparent().remove(x._r)
 
-# ================================================================== custom shows: talk and backup
+# ================================================================== v2.1: official spelling of the first author
+OLD_NAME, NAME = "Mohamed Yessine Naifar", "Mohamed Yassine Neifar"
+for s in (SL[0], SL[23]):
+    for x in s.shapes:
+        if x.has_text_frame:
+            for p in x.text_frame.paragraphs:
+                for r in p.runs:
+                    r.text = r.text.replace(OLD_NAME, NAME)
+assert NAME in sh(SL[0], "authors").text_frame.text and NAME in sh(SL[23], "who").text_frame.text
+prs.core_properties.author = f"{NAME}, Ahmed Frikha, Nadir Farhi"
+prs.core_properties.last_modified_by = NAME
+
+# ================================================================== v2.2: one motion language for openings
+# The cover and each chapter divider collapse into the header of the next slide: number -> chip, question -> title,
+# subtitle -> kicker. Every header carries the same !! names, so all Morph pairs keep it fixed.
+HDR = {"chip": "!!Chip", "Text 0": "!!Title", "kicker": "!!Kicker"}
+COVER = {"conf": "!!Chip", "Text 0": "!!Title", "subtitle": "!!Kicker"}
+DIVIDER = {"divnum": "!!Chip", "Text 0": "!!Title", "divsub": "!!Kicker"}
+for n in range(1, 31):
+    mp = COVER if n == 1 else DIVIDER if n in (8, 12, 18) else {} if n == 24 else HDR
+    for x in SL[n - 1].shapes:
+        if x.name in mp:
+            x.name = mp[x.name]
+for n in (2, 9, 13, 19):
+    hdr = {x.name for x in SL[n - 1].shapes}
+    assert {"!!Chip", "!!Title", "!!Kicker"} <= hdr, n
+    set_morph(SL[n - 1], 1200 if n == 2 else 1000)
+for n in (13, 19, 20, 21, 22):                    # the protocol tag holds its place through the Morph pairs
+    sh(SL[n - 1], "protocol_tag").name = "!!Protocol"
+
+# ================================================================== v2.3: backups zoom out of the Thank-you buttons
+# Each A button on slide 24 and a full-page card at the back of its backup share one !! name: the Morph on the backup
+# grows the button into the page; the Morph on slide 24 shrinks it back when '← Thank you' is clicked. The backups are
+# hidden slides: advancing past Thank you ends the show, and only the buttons (or slide number + Enter) open them.
+tm = s24._element.find(P + "timing")
+if tm is not None:                                 # static Thank-you slide: nothing replays on each return
+    s24._element.remove(tm)
+for k, (a_, _) in enumerate(BK):
+    sh(s24, f"bk_{a_}").name = f"!!Zoom{a_}"
+    s = SL[24 + k]
+    card = shape(s, f"!!Zoom{a_}", 0, 0, 13.333, 7.5, prst="roundRect", fill="FFFFFF", adj=1200)
+    tree = card._element.getparent()
+    tree.remove(card._element)
+    tree.insert(2, card._element)                  # behind everything (after nvGrpSpPr, grpSpPr)
+    set_morph(s, 900)
+    s._element.set("show", "0")
+set_morph(s24, 900)
 pres = prs.part._element
-rid = [x.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
-       for x in pres.find(P + "sldIdLst")]
-old = pres.find(P + "custShowLst")
+old = pres.find(P + "custShowLst")                 # hidden backups replace the two custom shows
 if old is not None:
     pres.remove(old)
-cs = parse_xml(f'<p:custShowLst xmlns:p="{NS["p"]}" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/'
-               f'relationships"><p:custShow name="Full talk 15:00" id="0"><p:sldLst>'
-               + "".join(f'<p:sld r:id="{r}"/>' for r in rid[:24]) + '</p:sldLst></p:custShow>'
-               '<p:custShow name="Backup A1–A6" id="1"><p:sldLst>' + "".join(f'<p:sld r:id="{r}"/>' for r in rid[24:])
-               + '</p:sldLst></p:custShow></p:custShowLst>')
-anchor = pres.find(P + "embeddedFontLst")
-anchor = anchor if anchor is not None else pres.find(P + "notesSz")
-anchor.addnext(cs)
+
+# ================================================================== v2.4: alternative text
+# The photos carried local Windows temp paths as alt text; screen readers read them aloud.
+ALT = {(1, "hero"): "Aerial photograph of a city street grid at night (decorative)",
+       (5, "agimg"): "Operator in front of traffic-control screens (decorative)",
+       (8, "divimg"): "Abstract light grid (decorative)", (12, "divimg"): "Abstract light grid (decorative)",
+       (18, "divimg"): "Abstract network of lights (decorative)",
+       (11, "qimg"): "Queue of cars in heavy traffic at night (decorative)",
+       (24, "closeimg"): "Aerial photograph of a city at dusk (decorative)"}
+for i, s in enumerate(SL, 1):
+    for x in s.shapes:
+        if x.shape_type == 13:
+            cnv = x._element.nvPicPr.cNvPr
+            if x.name == "overlay":
+                cnv.set("descr", "")
+                ext = parse_xml('<a:extLst xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:ext '
+                                'uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}"><adec:decorative xmlns:adec="http://'
+                                'schemas.microsoft.com/office/drawing/2017/decorative" val="1"/></a:ext></a:extLst>')
+                if cnv.find(A + "extLst") is None:
+                    cnv.append(ext)
+            else:
+                cnv.set("descr", ALT[(i, x.name)])
+            assert "\\" not in cnv.get("descr", "")
+prs.core_properties.title = "Context-Dependent Selection of Urban Routing Policies (IC TORS'26)"
 
 # ================================================================== notes
 notes_deck.apply(SL)
