@@ -122,15 +122,15 @@ def congestion(s):
 
 def route_strip(s, active, dark=True):
     """Bottom route on the dividers: three stops; the active one lit. Labels are !!Trk1-3 (Morph -> tracker)."""
-    y = 6.42
-    xs = [0.80, 2.95, 5.15]
+    y = 6.28
+    xs = [1.30, 3.50, 5.70]
     line(s, "rs_line", xs[0], y, xs[-1], y, DKL, lw=19050)
     for k, x in enumerate(xs, 1):
         on, done = k == active, k < active
         shape(s, f"rs_dot{k}", x - 0.12, y - 0.12, 0.24, 0.24, prst="ellipse", fill=DTc if (on or done) else DK,
               line=DTc if (on or done) else DKL, lw=19050)
-        text(s, f"!!Trk{k}", x + 0.20, y - 0.17, 1.85, 0.34, [[(TRK[k - 1][0], 14 if on else 13,
-                                                               "FFFFFF" if on else ICE, on)]], anchor="ctr")
+        text(s, f"!!Trk{k}", x - 0.95, y + 0.16, 1.90, 0.34, [[(TRK[k - 1][0], 14 if on else 13,
+                                                               "FFFFFF" if on else ICE, on)]], anchor="ctr", align="ctr")
 
 
 def divider(s, num, title, sub, active):
@@ -219,6 +219,7 @@ def regret(s):
               anchor="ctr")
     clone_anim(s, find(s, "!!ZoomFrame"), zl)
     g = find(s, "gap")
+    geom(g, left=8.25, width=4.48)
     runs_size(g, {11.0: 13.0, 12.0: 13.0, 10.0: 12.0})
     source(s, "Source: paper §6.4: fixed SP 0.31825, fixed TECO10 0.20757, fixed DTT 0.03018, tree 0.00606; "
               "0.31825 − 0.03018 = 0.28807 = 9.5 × 0.03018.")

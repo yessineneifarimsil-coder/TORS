@@ -55,7 +55,7 @@ def takeaways(s, src):
     wipe(s, keep=("!!Chip", "!!Title"))
     header(s, chip="TAKEAWAYS", title="What this benchmark justifies", dark=True)
     mini_network(src, s, 0.56, 0.60, 2.35)
-    text(s, "mini_dem", 0.30, 2.62, 1.35, 0.32, [[("1,200 veh/h", 12, "FFFFFF", True)]], align="ctr", anchor="ctr",
+    text(s, "mini_dem", 0.45, 2.02, 1.35, 0.32, [[("1,200 veh/h", 12, "FFFFFF", True)]], align="ctr", anchor="ctr",
          fill=DK2, prst="roundRect", adj=50000)
     k = 0.032
     for j, (lab, ew, ns, y, res, col) in enumerate((("balanced", 26, 26, 4.45, "→ DTT", "5FC4D3"),
@@ -85,7 +85,7 @@ def takeaways(s, src):
         rows.append([(bg, "fade", 0, 400), (c, "fade", 0, 400), (t, "ascend", 100, 500)])
     sc = text(s, "scope", 0.60, 6.02, 12.13, 0.70,
               [[("Scope: one synthetic network · one primary O–D flow · three paired seeds. ", 14, ICE, True),
-                ("Outside the studied range, falling back to a fixed policy is a strategy still to test.", 14, ICE)]],
+                ("Outside the studied range, a fixed-policy fallback is still to be tested.", 14, ICE)]],
               anchor="ctr", spc=95)
     source(s, "Source: paper §6.4, §6.7, §6.10, §7; additional campaign E5 (extended version, §6.8).", dark=True)
     set_timing(s, [{"auto": True, "stages": [rows[0]]}, {"stages": [rows[1]]},

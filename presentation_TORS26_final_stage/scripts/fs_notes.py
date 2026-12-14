@@ -15,9 +15,9 @@ SCRIPT = {
     3: "Picture yourself as the operator of this network: twelve signalised junctions, and a main flow from O to D "
        "over three corridors. Before traffic starts, you switch on one policy for that flow. [CLICK] Shortest path, "
        "SP, takes the shortest route. Dynamic travel time, DTT, takes the fastest route on recent travel times. "
-       "TECO10 takes the lowest estimated CO2 route within ten percent of the fastest. [CLICK] Why does the route "
+       "TECO10 takes the lowest estimated CO₂ route within ten percent of the fastest. [CLICK] Why does the route "
        "matter? Distance, stops at signals and waiting in queues shape travel time, energy use and emissions. We "
-       "measure two of them: journey time and tailpipe CO2.",
+       "measure two of them: journey time and tailpipe CO₂.",
     4: "Here is one situation: twelve hundred vehicles per hour, lower corridor restricted, and the balanced plan, "
        "twenty-six seconds of green each way. [CLICK] DTT has the lowest cost, clearly ahead of SP.",
     5: "Now I change only the green split: thirty-six seconds east–west, sixteen north–south. Same demand, same "
@@ -35,7 +35,7 @@ SCRIPT = {
        "configurations, the three policies plus three checks, with three paired seeds: eighteen runs. A seed gives "
        "every policy the same traffic. [CLICK] Four hundred and thirty-two simulations, but only twenty-four "
        "decisions: each context is one choice, and its runs are the evidence.",
-    8: "To compare policies we need one score: equal weight on journey time and tailpipe CO2, each divided by a fixed "
+    8: "To compare policies we need one score: equal weight on journey time and tailpipe CO₂, each divided by a fixed "
        "reference. Regret is the extra cost of the policy we chose. [CLICK] Run fixed DTT everywhere: the mean cost "
        "is about 0.845. [CLICK] Pick the best policy in each context with hindsight: about 0.815. [CLICK] The "
        "difference, 0.030, is the regret of fixed DTT: all the room a selector can win.",
@@ -65,7 +65,7 @@ SCRIPT = {
         "share of decision regret, not a cut in time or emissions. [CLICK] The gain comes from seven-twenty and "
         "twelve hundred; at sixteen-eighty, DTT was already right.",
     16: "What does it mean physically? [CLICK] About thirteen seconds less journey time per vehicle than fixed DTT, "
-        "around three percent. [CLICK] And about thirty-one grams less tailpipe CO2 per vehicle. Real, but modest: "
+        "around three percent. [CLICK] And about thirty-one grams less tailpipe CO₂ per vehicle. Real, but modest: "
         "fixed DTT is already a strong choice.",
     17: "Do we need a tree for this? Under the balanced plan the rule is: SP up to nine-sixty vehicles per hour, "
         "DTT above. [CLICK] Under arterial priority, the threshold moves to fourteen-forty. Two thresholds in "
@@ -94,7 +94,7 @@ SCRIPT = {
         "thirteen-twenty, below the fitted threshold.",
     23: "Three things to remember. One: on this network, the signal plan alone can reverse the best routing policy. "
         "[CLICK] Two: knowing the demand and the signal plan is enough to recover most of the gain on the original "
-        "grid, about thirteen seconds and thirty-one grams of CO2 per vehicle versus fixed DTT. [CLICK] Three: new "
+        "grid, about thirteen seconds and thirty-one grams of CO₂ per vehicle versus fixed DTT. [CLICK] Three: new "
         "demands confirm the value and show one identifiable limit, at thirteen-twenty with the central restriction. "
         "This is one synthetic network, one main flow and three paired seeds; outside the studied range, falling back "
         "to a fixed policy is a strategy still to test.",

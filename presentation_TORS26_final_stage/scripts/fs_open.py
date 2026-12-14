@@ -304,7 +304,7 @@ def benchmark(s):
         return text(s, name, x, y, W, h, [[(num, npt, numc, True)], [(lab, 15, NV, True)], [(sub, 12, GR)]], spc=88)
 
     def op(name, x, y, sym):
-        return text(s, name, x - 0.38, y + 0.02, 0.36, 0.60, [[(sym, 30, MU, True)]], align="ctr")
+        return text(s, name, x - 0.62, y + 0.02, 0.40, 0.60, [[(sym, 30, MU, True)]], align="ctr")
     ya = 1.98
     rowA = [block("a0", COLS[0], ya, "3", "demand levels", "720 · 1,200 · 1,680 veh/h"),
             block("a1", COLS[1], ya, "4", "restriction settings", "none · upper · central · lower"),
